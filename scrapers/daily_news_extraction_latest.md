@@ -1,456 +1,258 @@
-**Extracted Data**
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| New pizza restaurant | Spencer County | Opening | Not specified | grand opening | A new pizza restaurant held its grand opening in Spencer County. The article announces the opening event. | https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXR2VkZUdUQwaEUxVWgwbmlCaktRRjUwR29KamRWOVd1R3Ata2lkLWFFY0gwal9FeTdIYUZacGc5ZVZtNmJ5ZUNPck9pbUdWWGktbV9tSGZZUnd0ZzJrNHEtT3h0ZkdsTUhkUEV0dm9ZX0RJUG1HeUthaFBZRDhHUm1jelltZmZac25aOFEyTWppRTFX?oc=5 | 2026-11-28 20:33:00 |
+| Beloved Pa. family‑owned clothing store | Address not specified | Closing | Not specified | closing | A beloved Pennsylvania family‑owned clothing store is closing after nearly 90 years of operation. The closure is announced in the article. | https://news.google.com/rss/articles/CBMisAFBVV95cUxQZExaMHIyaHR6VzRqQzk0QTBhMWRZMjkwaXBNVHhPV2phZmdZX3RmMHM4ajluQ0hMVFB1TnFCd1k4U19QcW40blZBT2paWWZYRjFoUHlyeWtpSmwtaFV2ZTh0aWkwazEyUTNZN0FpTklJR3ktaFZxTHlnUnBBRS1lamQwdDNIVFdDdXpOZ1dJSnF0UFFEWjZfRXBHNk9kYmxqSmh0eGRoblBjUXg5Y1BRNNIBxAFBVV95cUxQa2lsTnpYVjJtTlBhcGpHQzFfRU5XN1dzS1ZYcEFwc2hoSTBndmM2UzZndzBsVGpLdzBCQ0RlUTF4N1BNdXNlbTYtWWxCMElnTUZNaFREOElqNlRqM0RTR25yVEdvbUFiQXU5dEFvUXlpQllSRjhBTFhRRFZtRnBONkV3M3FPTkt5VGVWSl84Q2thRnJ2MEtfYlZuRjZYZW0yWDFqbThaVHZoRVFWd09wWW94Z2wyVzNnVVFmUUMyRjlDLXN0?oc=5 | 2026-11-27 21:54:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article expresses gratitude that all the mentioned restaurants remain open for business. No specific opening or closing is detailed. | https://news.google.com/rss/articles/CBMihgJBVV95cUxQdDZxRUYxakl0bE9kNlprS1R6eVkzU1JiNVA4RnJVX3l5SkgyT0NTdzR0YnExanczVnVmeHRiYmVPWmJoOTBRejA2Qk9mZ1g1cmdBVVpQTXdhTHZaTGFuUG9IZDMtRGJOdHZLcE9aSFAtcUg5U2V2S1VHWE55MHVCdnpHSk5hbnJxNUcweWF1RmNLQkFBWGxaWDJBRUVEZEluTlZkbV9CaVlWT2RmaUdkUmxVMVhYZE56NzcyWlFib0NjUG81NkVvNnRPWU9QWXRYMnJOWWVNU1phYmV2R2dMMUNJalIteGs1OEJ5TEJHSkZzNUxaS2lfYkVVa2ZzaHRicS1mdkZB?oc=5 | 2026-11-27 11:10:01 |
+| No qualifying business found | N/A | N/A | N/A | N/A | Nominations are closing soon for the 2027 York County Music Hall of Fame inductees. The piece does not discuss any store openings or closures. | https://news.google.com/rss/articles/CBMingFBVV95cUxQTHNRX2tIbFpmemQ5a2FuY2dUWmkxcHd3LWNqUE9kbE1Gai1JRGRNdERiX0tINndhV1E0UmdfbDZINGVCcGd5OHJFOUtsSVE2cGM3TER4V2FXQ2FsUmhrUGFWMFNjMS05cnZSMW1vTm5kMXlHTnpVemNrejJUeGJKSFczQWZ3aVlGcHpYcWx0em9pdXJiM2xRYzA1OFpvdw?oc=5 | 2026-11-29 03:57:02 |
+
+
+**Extracted Business Openings / Closures**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMid0FVX3lxTE81Tm1qcHRaR2E1bHJEZWFMbFpuWDRfQ3BneVZ3SHU0Tjl3UHFBUGZXdW1UeGlFR080M0FBMnIxdGVwbEtUYXJWMzhlNXpoQnp3eDZlbVR6WGhodExWcmdBQ3FzTVZBWldyUDdETVdsOXFjb2JfUjNr?oc=5 | 2026-11-27 13:45:28 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxQN29nalkteEtOb1ZtMExSb2g4eHRNd1V0U1NWUzN2QVk2XzF6U1gyM1ByLXVaak1qUVdRM3hHTjVpeGdIQzUwdDB1X3VjSDFCNzFIUFFBVFlzV053X3JEUUlac3Z6dWlXelJlRk5JaG9meG9ZZDhMN0NKMXZkaGZIaHB2RzhrczBYakF0aVVwQWVrMWdLYkZ3?oc=5 | 2026-11-27 08:09:12 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMia0FVX3lxTE5qZXhOejhBS0VDcUY4NWtIS3BfdWU4VURpY3JSVWdpbzg3SjRfdkd3ODB0dW5LYkU1MGlKVDJZWmpha0hhdERSNmRCOEVEU1RHOG8zUFlULXlqbXJkRVNWUnAxUG1QM0tRVmkw?oc=5 | 2026-11-26 08:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0ZBWVVLQi1JYVZZOGJyVTJ6d2xWeGVHaWlBb2RDaWN1d1RocHdTQTlNeG8xdUh6MzBybGxNMUNudjVGYTByaW5MWGlvcVRVT2tBazliRl9NeHdRWERYNmhtSk13VFFtSHhRN3l0Z25MRGJGN2xxLTVZODk2NTRtbTRFaWJJLUlNRmhwNEduSWs?oc=5 | 2026-11-26 15:59:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUJlSTJkTlZNSWtCeURZM0tuY05kSmU1Q04tNVhmVzlwUC11eGlYSlVxM25KZXExS1RHNUZsZS1YVlhVUXlkOXpOa0ZPY2R5MWN3MGRaRTExcDlaUWRLaFdFSW9KZUpBbDNWcE9DZnh1clVjZXBYX21IRW1rYXphcXpLanZJcmkwUnlLM1pIU3dWYTVnaEF6LUdDMWIyUzM2a2c?oc=5 | 2026-11-27 19:44:10 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 1 — Reason: text missing / could not fetch article (503 error)
-- Article 2 — Reason: text missing / could not fetch article (503 error)
-- Article 3 — Reason: text missing / could not fetch article (503 error)
-- Article 4 — Reason: text missing / could not fetch article (503 error)
-- Article 5 — Reason: text missing / could not fetch article (503 error)
-
-**Extracted Information**
+| Fat Zach’s | Tacoma Mall | Opening | Not specified | opens | Fat Zach’s opened a new location in the former MOD Pizza space at Tacoma Mall. The article announces the opening. | https://news.google.com/rss/articles/CBMisAFBVV95cUxQYmhmTk82b2pqM2x4QVlzVnhpVWxKU2pmTjNGa1lWdFBCWHFtSlZHTWx0Z3JlYXZNTDM5YlQ1SmpLQ2g5MWREMUJubWE5dVRneXVZbG9TMVJJczN6Y29QV2psTUVkSkE5akZjTjZkelhGLUNtYnVrUWJBcHlyUXJ5NVkwUkxwbmJoVjgzZ1UyWk45dXlhdF9CWXAybHFWWjY5eUdHVnJzYURVV1pJeDdBcg?oc=5 | 2026-11-29 02:35:31 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilgFBVV95cUxPQkZTMVotaWFnUTJDZHlYRXdyeXVpbG5ZcGYtXzdvZ3VuOTJ0Mmk0VWRQWGNpVVVfeWxtdDZ6MkNwTHljSWlWZnpTQjI4T0oyTVlDd0tGbGlKODdOdXFRZ1pJemtqckg2ejNoSURPNmRrR1F0aG5yRUR3Tno0LU03bGY3RGhob2hwRy1IUjA3azNOeWNjNUE?oc=5 | 2026-11-29 01:01:15 |
+| Trader Joe’s | California city | Opening | Not specified | set to open | Trader Joe’s is set to open a new store in a California city. The article reports the upcoming opening. | https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUNFTkxaaVJwNk1yWXJNTy1BSWE3Y1JZc2tscUpxcVlKaGp3Z25Lc01qaGhVSHdTQ0k1bE1oc3gtZEV2RGJyaTBYaktkQXdDZnlfMWxGUnBxMWhmcWdodDcwNV9VdU8yT1UyTHlicm82d1hTZEFvQU9ld2JyZDZPNmtR?oc=5 | 2026-11-28 21:53:19 |
+| Huey Magoo's | Port Wentworth | Opening | Dec. 8 | Grand Opening Set for Dec. 8 | Huey Magoo's opened its first Port Wentworth spot, with a grand opening scheduled for Dec. 8. The article highlights the upcoming event. | https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2FSSGo3bU5EWFRLV2o0aURKN01KcU5oQ3dnSGxZNVNwdHh3Y21RNlJRYUM0eE9ueE9rb1IzYjI0X0xfZkFmVHpPTWk2MVhSVVJUVUdYQ2ZwYWN4dGFYRzQ4Ni1oNjJqVUJtNjI0NDM2SmlxQlZzcEd0ZnBVM0JfQ3JqMFBjVW5IQjc2ekF6dG5lM1hWSHg2Zl9OMUFZNFlCWko0Qg?oc=5 | 2026-11-28 15:17:37 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmJkdTVFNVlRSlhPUkRQYi1xempHdk1CNEtYMnc5ajZ2d1RU
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxOel93b3RHd3JCR25ha0ZKc1FNclN1WFNJLUNqM1JxOTZrZnZ5V2lHOXZRYllHZWxnRVpsODdhWXp0TEV0LXl4bzZ2bktxSm1VMENURXN6LTJISGtZV2ZrZ1lRMXRRdFVLUmpFdW5yYlVnWFd6eUtKQTJBQUdEemgtYXJ4MFpMbkhJdHFZVnpIYmE0UQ?oc=5 | 2026-11-27 19:19:40 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmlnZU5fLUxIeVlXVzQ0UHF1NmhJX0RSZnN2QkRxRjcya0Q5LXBUeEsxR3dGa2NlRXA1RHhaMlhaeUNlYTVPaGQxdXpEUkFzTFhaek1PazR4WmVSOXJDYmpQOWFwYzhPRFJfNjduT3lta19jbm5tbkhTcjFJdWowTDJmZ0FLV0pwb1g2aS1UcDJfbmctcFN2bnRqYUk0WU0?oc=5 | 2026-11-27 19:11:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2RJbXhuNEU2MGlwTWNsaENKR24yNS15aGZrZEtWQU0wRE9KSlktTm92NVFEa3QyUWlaSDA1UXJ6dzN6VHMzTkdaMDBLQm95LVNsV2NMTUk5bFczQm1vSkRtTXBwUzNhdVV6cFV6WHBidHpzQmM0eVpIdkdiUUtJMXloY2JsaE5XVFNBbVR2WQ?oc=5 | 2026-11-27 17:35:55 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFRjMVdTeHVLTVAxZm1tOUpxcGlhQ1NydUdGMzA4Y1ZxUlhmekFucGVkX2pVSFY1UmpnQzlZdEplYXdhbEFKbzk0R1N4QW14eFZyRHpKa25MYzlLV0JuNEl3VVcxVGRLcjFsMXRSeE1BeFdqTWFLeXd5eTFwYmN2VE1hNjd5cmtjTTEzRXc2RERhT2Rpd04xN0lkcTg2R2RMZm5tY01UYnlzdTdPUEl6dVdR?oc=5 | 2026-11-27 17:20:16 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlktZnZEUmhyaXlPNkNlbXNFWl9ZMy1SZUdPaVI1ajg3VFNPZDloWXF4MlFhblFRdkJvcjhtcjdsNFpCblZIcGVVTTNIWXNyV01mZWRhaTdlQlRGYWJmRi1iNktudHdQVW9MUU8wczVSTnNUU1hNN3ZDTEFyOV96Z1BqTERhRU5FMDR2dnU1M2lITXU3Zkw0aHl6R2tQSmtaeEt4WHdKNkdDR19EOE9ySVZ5YndkMzFIVjMw?oc=5 | 2026-11-27 16:40:00 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 6 — Reason: 503 Server Error: Service Unavailable (article content not fetched)  
-- Article 7 — Reason: 503 Server Error: Service Unavailable (article content not fetched)  
-- Article 8 — Reason: 503 Server Error: Service Unavailable (article content not fetched)  
-- Article 9 — Reason: 503 Server Error: Service Unavailable (article content not fetched)  
-- Article 10 — Reason: 503 Server Error: Service Unavailable (article content not fetched)  
-
-**Extracted Data**
+| Name not specified | Tacoma Mall | Opening | Not specified | now open | A local pizza chain that offers wood‑fired pies and wings has opened a new outlet at Tacoma Mall. The opening was reported on November 28 2026. | https://news.google.com/rss/articles/CBMicEFVX3lxTFBoU29GVzZzd1RodjBrOTc2WHFzQy1EUWdkOG0zQnFDcE0tMjFmZEh6XzdxMVJqaDg0TnVuMUZpeWhmMzRkYktIdjBVUXdMUXEtSWJYeUNkR0dOVkpiVXE2TXhQMnNHQWh4ZFQyWGFGQTnSAXBBVV95cUxNT3hBZFRPYlllUG0zVzJNVzZHSjJoRlY4eVdvV0tlOVIxUWRwUnJQRE02eW1hRElRT2dpcS1YQVdXSlZNdjB6b09KNUF1NjNkb2JLc0Y5T2RSZm5SSnE1ODVIanlVd0xtb2lHRGxENDFu?oc=5 | 2026-11-28 13:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0JFUVliNlJzZ3M1VllONEdTVVE1UURKRC1UYzZULUJiTlRhS2Y3Sm9CczQ5djg4dkJaWkZibGxFVDk1ME94OUM3U0pBbDJjc3dXVDBsVXh3TExPZkNncDNjY3ZBbXd1U1JSY1EwbnM1TC1HYVZ0amN2WHhDUkRSanRodWRCZUlWanpVcU04THQ1T25tTkZCc0Q2cE1JLWdScnNtQVJfaUxDNVBmZ0RQYnFR?oc=5 | 2026-11-28 08:28:33 |
+| Philz Coffee | San Juan Capistrano | Opening | Not specified | Planning To Open | Philz Coffee announced plans to open a new store in San Juan Capistrano. The article notes that the location is still in the planning stage. | https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmtEOGstOE9GVmxfUzJRcF9weUJRV3NkWk9faEpXc0daMjhFSGVVT2NEbWtsaFM2TlV2eG1oelpoLXVPTUQ5dWQ4bU53OG9NRzFJeUlEbGRfYjJHQTBHelpXTWlKT0NQbDRQVXBlUzc3NTlHcUUyQlNWNXFDZzYwVjNjT0xNZno5aFYxSGFDanlUZGYyOWFuVEVsRGNtclY0RFNWcFlHaHBxWDB4dDR5VlRR?oc=5 | 2026-11-28 08:10:31 |
+| Wendy’s | Polaris area | Opening | Not specified | opens | Wendy’s launched a vintage‑inspired restaurant in the Polaris area. The opening was reported in the article. | https://news.google.com/rss/articles/CBMivwFBVV95cUxQdjFlUnN0WW1jZkxMZnVJcVZ1QzhVRV84MTB6TGt1a1l1WXF2TkJaLXR4WjdqaGFlcEZ6aFBuWkJvTF90LTNSMUxONTd2M3MzNkh3MEhyZFkzOUNaYnUzNjRwWGh2SUt2ZmlRSHM4U0wwb3pTelplUzBWUnh4QU1mMUlTXzkyaktGd1dwNUpYR3FROFlqd2hnLU5EMHpMVDBvOXQ0VmlQR0x2ck5abmJpQXkxVjBrVGxHM0Z4MXVHYw?oc=5 | 2026-11-28 07:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivgFBVV95cUx
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjJQSlJ3Tm9PRUNUWm5TMUR6NEZNUDkydmVrZ0pIV1N3NnpxWXl4dFBPUmM4WjY0Z1B1eWlZMVcwZC0tLUFuTkFGblNRT3gtMzE4SER6UE9aak02ZHR2SkJQYmJ6b1ZRWldmTl9xWWR4b05VZEdoNTBPakVYWm1JbHFFZFNQUVRkQmhTSTBLWXNnb0Z0UnRBcDJGX3dMNEl5aF9JUjVqWEo2VWdCUFhHYmd5Qnp4MzJuV2RpcmFDMTNTLV9CaGZoQnRKSEZ1d2l6Tl9NQUVvTTJSeEJMVkxlc204dUY1Zw?oc=5 | 2026-11-27 16:00:33 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihgFBVV95cUxPWGdvd1VIdTRaa25oeUMwNWFISF93RnRRVm1RTl9fSVdtS3F6SzNrdEROTGROWnEtYlJDUVY5SjNiVUQyaG56cHpNUkRDSjNDWjBGN2FVYW1iN2J2bEk1UHFRWS1CQ0pEcEp6YVJIUkRLdDM5RnQ5YzdaVm1sbHlYanhKTjhwQQ?oc=5 | 2026-11-27 14:36:09 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2VZQjdDa1FZcmRmNkVKZlQySGVaRlFYZlNHRUp5dGFoSlhIc0ZmeENTREJQa2x2anV2VDhQazZ0ZFVtdDhoTlZOUlRXbmRVNEFWSjU0U3dUSWlBNEdIeDN3QmNTTjd2U2tGRFRsbGw1THctVGVQYWdJY0lQMGowT1dIRlp1Q1ZVQ0VLbkJjVVdad0c4dGE4cEI2RGpOb3FTY3kybTFXZktwN1VUZG9Ial95QWdTOTB0V3RoSnlUbHcwNFpXRVB4bGdmalF5Z0FiUnl3a2pKUjlaYkxrVUhNQTY3UlM3NVE0?oc=5 | 2026-11-27 14:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHY5N1U4dzgyMkhEZG1SbVFQTTVEV2xjRWFVdXNqVkxNSnBWcXlQb2QxdWZrYk11Ui05TktRYm4yU3IyWVRNdTBOWGVST094eVlGcmc1OFVZRVVSOHd4eW1GRVpfendZcUNzQUNraHo3T0U4a3RmUkNmWXcycjd2ZnVYdzZXbjhSTFoxdkcyMURMZ2Y0TTNfbS1SVXc?oc=5 | 2026-11-27 13:30:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWZjV1kydC03Umxfd2JqNmdMM2psWXBhNUQ2S2dGWTZkaG44UkZYYzVMYXVvTVJoWjVjYzZwcjlEbzFmRV9sZUQ4dzY1N2pCQ3RNWXZEWEFJcGJVZUtDQzlPZEZrd1RTNHhYRUNrZUYwQVJ2czQ3XzZGTDVFdXlfT0xrQTVUU1dtbV9Qdi1MWW5ZREU2MGs1RUozMHBLTzA?oc=5 | 2026-11-27 11:12:36 |
+| The Public House | McCormick Creek in Nappanee | Opening | Not specified | now open | The Public House has opened at McCormick Creek in Nappanee. The article announces the new opening. | https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlQ5ODQ0RkRTdV9pNU84T0dlMVhhN3VIX2FwMW9lT0ZZckJpTU12ZTNsLU9QOVdCd0ZRc0JJX3pLTC1zd2Q2eHFYSXIwcXNjZDhtTXhpM1k5QTJhRm1hUXZMa2dQZy00MGVZbUdaLVkwVHBpZjhqRjdYaHVudGxURUV3REZJLUkwazN6X3RWZGdIR2F2UXB4eFV0ellDTlhwXy1EZE8wOXlUNG1QQzdVYVpROEN5Njh4M2o1S0cxNVpPdGYxOGZySWdDOEtQcXgxeE5kRg?oc=5 | 2026-11-28 00:00:00 |
+| Lidl GB | Address not specified | Opening | Not specified | is opening | Lidl GB announced that it will open 36 new stores between now and the end of February. The article highlights the planned expansion. | https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGFEUl9sYzlWM3pQckZlQ1JOOWotbUExbmlMMjFOWHZ5eHNCc0tkdnRTcjcxOHI3LUFxN1FQR1lrSndmZlVUSEl6Z3pSUHVCZXhTYjY1SFpOWGZBT2YySEtUNWJJWVFvVER3aXROV3FUd1hoNWlncFNpLTZRdG4xd0ZQc2tCaWpTLWd1X2VqUVlFZmI2U3hseUppVVE3T2ZrSUszWGhrazJKN1I0bEZHRkVvZUhOekwwSU9B?oc=5 | 2026-11-27 21:18:10 |
+| LBI | Address not specified | Opening | Not specified | Is Open | LBI is open for business and activities post‑Thanksgiving storm. The article reports that operations have resumed. | https://news.google.com/rss/articles/CBMinAFBVV95cUxNNEdoZThhSGNOLUxsT0Z4LVpZRDlhVVIzRUk0M05WZV9GaWhzSlhXdkh2dWVPV2dQakxhSHZKRnlHd1lGamFHcEwxNlB6T2NsUlJqVGhKUDd3VVVkVTdfVGxPZnNSaWRXUk1tWlQ3NGozQ0c0aWRyUG53SWdSeFVXWEU0cFFXbnFSdjhMU1M4em5TVkZmem9GcjlSNVM?oc=5 | 2026-11-27 19:44:10 |
+| Texas burrito chain | Address not specified | Closing | Not specified | quietly shutters | The Texas burrito chain’s first‑ever location in the state quietly shutters. The article notes the closure of the new outlet. | https://news.google.com/rss/articles/CBMiigFBVV95cUxPVXRuU0xWNV9XODZfNWlVaDNpS3c4SW1INkVNaHc0QmhIT2d5NG93LVMta2xZUFBZUjlDbXFkT0xmZV9NbWszaFdwaFdtYmFjZTRZSk5nemJoZEEtMFN0QVpTMjU0YW8wNFJaalpTbzc0OExYV0VtTFZqaXhoR0hpTWU3TjlxTHlyblE?oc=5 | 2026-11-27 19:01:37 |
+| mega market | Mississauga | Opening | Not specified | now open | A massive 176,000 sq. ft mega market is now open in Mississauga. The article announces the grand opening of the large retail space. | https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWtKa2dzN3Joa0puN2RVS2g1M2pHMGxMTzktTnI3YUhzSml0NThDSnYteldOOWNjdk1UanJRVFlpa0MyNm9HektuRTFXSThzRW9YVVRxcENXekVPUmdhTmF1V1pUdnBTUkdSdHNqeEZuUkhqQUkzYjFHdTY4WUFNLXg4cHZOQks3?oc=5 | 2026-11-27 15:57:00 |
 
----
+**Non-working or unusable articles List:**  
+• None
 
-**Non-working or unusable articles List:**
-- Article 11 — Service unavailable / could not fetch article
-- Article 12 — Service unavailable / could not fetch article
-- Article 13 — Service unavailable / could not fetch article
-- Article 14 — Service unavailable / could not fetch article
-- Article 15 — Service unavailable / could not fetch article
-
-**Extracted Data**
+**Extracted Business Openings & Closures**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeGJLN1YzYWIzbmM2SDJPV29WOERUVV9ZSjhsSnVkbGZ2SGxkemFRek5OSjc3UzhmMklsX2lVQ3puNEpjTzlKX0FUczI2RXBYbVBWbkd5NV9YWk4zb0hTU1dqNzZ5ejdQODVJUmJ6Q0FWanlsaS1oYzVTRkhDekZpLXE3Q25aYms3LWEydWU4WWVNTDNOY05RTFZfUlEwNTFNNDZCZXNBZ3NQX29zTTdrV2otRS1SMHhZUXowYlVqdFM3MVR2MXhBTGtTc0JXN29zYW9V?oc=5 | 2026-11-27 11:11:57 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMizgFBVV95cUxPR0xGa0VETkxvRDFEN2U3emdSNjc5TVpVVGRuNnFJVXNudWp2V1BXTjhhM2J6RnRnZmFWRVFTRUY3NGNrdFNqVVdScElwa3QwZFRhdGdVVVAwWHpOM05jc1R0ZzRvSUxDRHFTWHhKekdvcWl5Z3dYMEczYVdVd3VpRVR4am8yWWVOS09fcmNCQ1pxM21LQ2pHRlBWdUl6b2hfejlZeG1mYXJJUHJqSzFPdDNOcWVIejRhOXNpNDVKWlFfTTI2MHl5dzNKQW5hUQ?oc=5 | 2026-11-27 07:15:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdk0wN3hSUW5XVmdvclpENi15bE9COHBaTER2WDhaUHBLd1lCbEk1dUhQSUlnendPTDltSDZiR3l4Y25QeWkyaERpdkNBREZCYUpINWFYQl93UGFROE1xVWN5RnN1Qnh
+| Popular fried chicken chain | Lakeside | Opening | Not specified | set to open | A popular fried chicken chain is planning a new store at Lakeside. The article indicates the upcoming opening but provides no further details. | https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzRUalJ2UVNreXFTSExUY1hVbndHZlRPMGFDZlNUdGRRSEUtOGRJRVFITHNjc29ueGVpd293cEQ4eDZySjFTZU9tXzZIWWZGSHQ0TmwtNU9TNW01TWxsYnc5TGFHeVhvX2ZUS1Z0cGdqRnpuUXZrckdmSE92MGdzZW9DRmFpYWo1Qmd3eWZOeVXSAZYBQVVfeXFMT0d1UmhGQTU3X0I0WmVmUm51N21fT0xjaUhtbUpHMW1pd0xZWnRfdEJqZ3JWQmxrb2Y0eFJYb1FDWUtURDNLSHNkLTNNY2tCNVhJM2ktZklPbnc0OTBLSDRlbFRPeG52VG5xZlZURW5tWmJvMm0zeXN2QXZXdEVjbFZ1dWdJQldfWW1qalR3TDZtU3ZYcnpR | 2026-11-27 14:54:39 |
+| Duroflex | Gaur City Mall | Opening | Not specified | new store | Duroflex is expanding its presence in NCR with a new store at Gaur City Mall. No additional information about the opening date is provided. | https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2YzSEdLam5uRTJISU5qMy1yTmh3OTE2azltZmJ6UXdNOVNEbjFCSnhHdURsWVNmdEVBcmhkcVk3bjM0NTJsbHQ5UlVSMVFrdmVNLUotMndrYkcwem1mZVlrVk9MamMyZFhHYW1KTnhTUGw3RjZNbkxkckVZRXdSdVlicFZqYjVKcnRkUXFoXzlnOTNhaVU4bw?oc=5 | 2026-11-27 12:21:42 |
+| Tony & Nick's Steaks | Address not specified | Closing | Not specified | shutters | Tony & Nick's Steaks is shutting down, as reported in the article. No details on the closure date or location are given. | https://news.google.com/rss/articles/CB
 
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMigwJBVV95cUxNUDE0MURQVzdnMDFicjRNUE5qbVlTTWRib0Y3d3lhYmtUdUtxTVREV05vbG9XUlg3djVZOUtySUNuaU5NR19YZlZGTDdmOXEybUc2b0FZbk1BZlBPMjJCOFlEdFdpN3IxaVRTOVFkckJ3LTAyMndGOW1COUUxNHpKOW9qNFkzZDU4NjdMQlBSYlJsRjBmYWl5VEN4d19ZQlgwb2luYXdCMmc3aFBtcnJHT3k0LUhGUGJFWWdrVWtUdUtKVC1pS3pPcjNoNnpEMVFQa0ZBSFpJOGNqUHZjcjUwU1FXS0R6SlZBVEEwU2I2aksxZ19iR19qb2gwWnlLUUVNTnow?oc=5 | 2026-11-26 09:06:04 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMigwJBVV95cUxOekVoOVg5RVdLUUpab25wcFhjcklRTnhLUUlkTi12XzFIM0JvWFI1S0xsVHVld2g3LWhhR3dwWmxpdFYwa3pwcWNlSW02QjFmU2Qzc1AxTXVjR1dqaHB1VVM3Q3NWR241VHJzcmFmcjBPd001TWxFenk1a3g0SnNSUzJDQkJhVFpKMVpWZ0xFbDRoR1UwMjdZaHpfdUJ1RFpVZGNid0V0Nmx3V2FObzc1TzZsN3lrS1AtelEwY1F3N0xfaFhQdFlWSzZma05oZ2ZRS014a0Q5T2oybm1Ed3hsYmU0NHhzcThGZ0ozVXpBamppV2t6T1NyT19uOTlxM1FpMjk4?oc=5 | 2026-11-26 08:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1djTVVRdkh0eVR0c2EwbGNqZG5aOXIwRFphSE94Q1NLaGVER25ETlpMQnhaY1NGMWRfS2lHUDZpZGsyTWpQaTlDQ1YwanMybTBfa29OdmVhSmZkMWZVVkt0UHNsTlUyeUQ4SHF1OGhHallNYmkyaFdKNEt4YVpybUowWHAxQzh6N3JQVlZibHAxSU1na1VOSFpEVlQ2TW1ZMmNfMGpXcw?oc=5 | 2026-11-26 07:10:22 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1doeXctNEZrNFhQeHQxZG51SzFndE10ODN3SVJOU3lNb01tdzNJVzB1dGJ5T1JFanp5Q1BSeTFzYWxrbmlmeTM2aTQxV3hLUWVkc3lmclA2U2EzcjREVUtZb1k2NzRxWWdmczNYNE9rS1VtSGRZTTh1Yi1kQWxCdXg5QXZUVE1uWmh3dVE1TzBHQzBNMTcyWFNhVHA?oc=5 | 2026-11-28 01:43:52 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUdoMm5saTUzQkVIWVNaYUJacG9CbVE2MklCbGRDOWVzeExhTlVKdGtKS201Z2xMbThtVGNXYjdwQW5TN3l1cy1xRnpBZDJ1MWVybHVNaGdVZ3dWQXFlU2Zfc2tKc094MkZmT21LcjB2N0p3ZXFmY2ttdlRHcFNpbnFLdWtnQdIBmgFBVV95cUxQZFpwVjNWbDV4THNHaGdDclhzRURTM29NN253WENBVDBuaVlPNTItNzBfdUdOR1ZYaGJUVnRHRWpCQWhRUFRVWXJPRnIydnJYRkFYSGIwMGNFQzJfaloxOU40YzdZalBmWmM4RWRYWS1kUGxZZm5YcmFSWDMtWC1MTlpzY3FRTkF3UU8tLTFzd3pxOV94YmRLR3JR?oc=5 | 2026-11-28 00:58:00 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 21 — 503 Server Error: Service Unavailable
-- Article 22 — 503 Server Error: Service Unavailable
-- Article 23 — 503 Server Error: Service Unavailable
-- Article 24 — 503 Server Error: Service Unavailable
-- Article 25 — 503 Server Error: Service Unavailable
-
-**Extracted Business Opening/Closure Data**
+**Extracted Business Openings & Closings**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMigAJBVV95cUxOZEQwUEpaS3pYS2paZXo5T09BMDBUUG1sZ2JtTU1Ma1A1aVpOeWZXemxVRW9Zc3dQc0h2X2FISmVSc3Nrb2hOc1E5bHpPczNWdzUxR2I0WEM5aXJsR2JnMVJIc2ZOYVlWblNiNXdhY2xVdG5FSlF6dEg1UUFSX2dnTkFFemNCVTFKZWJCb19hSmM2ZmJWNkdPbmNPbGRfRlRvLXd1ei1ic0JBMy15SGtha2g5UENhSnNZZWZfUWI0dzRacVFXcWxJa1p2UzBDQjRucnRja09aNjVPSWcwbTVUTllsNEF5Nk9jdWgxSE03QXNtZmNjSlhRYTE3Ty0zY0t1?oc=5 | 2026-11-28 00:34:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWkNfaHVRa2FLVVBGWkNMSVpSZ0JiNlBadEUxM1RMMnhWZi1Bc1ZlNGNBbEk2blV6V1F6U0ZNVXl0WXEwa1Q4VmFZYzJMc3lZMlBEVldrVHhoRTZyeGdJMGJVcExMNkJUVTdEU2dNdC1qVTVSRmhLMmVsd3l3VUxiSFcxemRsNFFEdEVJWXZLNlBIb2RyUHJiOTNkSXBVanBCUkpvdUdZYXV4Vmo1bDlEME4xb0g1d3VHMFAzRnhHRFRzTUo2MUloLVNpZUZ5QjRIaEVYemhCSDd4UEpSNzdiV0JULTRXRHV3bEFkanV4czhuLW1oWUNXSGdRYWY?oc=5 | 2026-11-27 23:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMingFBVV95cUxOcW5KalRIR3ZxcDBzXzdCbGFpazRzS0dSRXVTaXpfNFMzNnRuYl9nWTYzSUNoUGJvUGw5RjRZcGl2V3hWcjdNVzMwN2VZOUZuZUlPVTBXX3VTd3BNNGZxNkc5ZGMxWUFZZzdRbnBUNFBiUWp4cGpEcGpsYmZqTTk2QkJ3Tl9kWTZEMU1sYnVaX1I4OWtrQ2VuejZFYTN6Zw?oc=5 | 2026-11-27 21:57:04 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkxmVUhoWkhaQzNSQkYxQzUyYVRHR0hCRUtEX0pONDJzNmltUV90QTNxZl9lbXR6Q1FlakFCZHF0V29yaHN0aDBWSThyZ1gtRnFOc01fMlk5M0I4QjhYWVNaLWxNSVh0MFlFRWRMRzFra1pPTV92aHg4UjhPZlpzS29QNkQ3Q1pQY3M4bE5lX1BZa3RYOTBIZ2xUbTJCSVZIcl9rNW5KM3R1M2FGMlF3SmwtUy16cG9Q?oc=5 | 2026-11-27 21:36:50 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlYtY1VXTHU5ODZKSXhjVVVGUm5Tc1lmcXp5SHVFdlYyYkluWWpndEE5alIzU2lxdnVURTEzVkNLejlVUDlJeXpvYjVzSVBqOHBYclpaRUV6cGQxVzBJcUVYem9Eb09kNGw2NUdRempVeVlGQTJOcld2WnJHX04wNzBaSW9uUVVCcFhDdF9taF80aHB3aGg0Ty1vN0hNanhhU2hjVk9kbUVHV205NHk2bTczLWRkYzA?oc=5 | 2026-11-27 21:07:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article provides a historical overview of a Texas‑born Southern Comfort food chain that once had 130 locations. No specific store opening or closure is mentioned. | https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2xyYjZ6Tk5pZ3lsNlRXS1dWdUhUbXFCcUUySFRZa0k0aHAwMFRKTEhsMlRFc1hxZHhmU2FWUW5QWHRrRFZUaTJIODk5MzctVlIwSkNaQVVMeVA3YVc3S1hPLVlZeVJ0bDFwQzhlM3BScUNDaXl4Z181bjZzWHN6SjBNME90SUFqTWVCNFF3 | 2026-11-29 01:30:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article lists a convenience‑store extension among Stockton Council planning bids, but no specific store name, address, or opening/closing date is provided. | https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWdMd3I2aWltRjRQemc2bXVXcjdHMXJ4Wm4xTjAxaFdDVFZ6bFhIWTZIR29MaU9lX2VZR25xZFNKRldjRTEyUXNIWTdlV3MxRk9oamN4UHVMRkI5OGJvSEFzSzlVdkhmZkJvNVhSX0tVTkVhWEVDTDdEaDB2bW44ODBpNmd0QTduNkhVdw | 2026-11-29 00:01:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article reports that a Michigan Latin‑inspired restaurant is closing after four years due to rising costs, but the restaurant’s name and address are not given. | https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWkpQampWUWtYb2lQOFZNeFVIZnd4WTB2d3lXemwwbmJ1MF9Uc0RlRFl0SGRaQXRGSHpmTWVmR1JZTXYwWldNZldXUmxyVzE5RTRwWWZ5TXptMW9Xc3A5WXp3YzJINlcySUtjSWtsSUNlX2ZsbTZlT01fUllKT0M0RUYtRFI5VkRQMF9OOGNkTzBNLUswd2NfcnZ0NV9VLTNpcU4xQnNUOWgwNXdYZVQxaEhjS1dKMWVJazRDUl9TaVJzcTAyWTBiUUNmc3Jua3RmeHlxVV9sbWYwODJLMnlSc2FJSjYtTHhCaDhPSGh3 | 2026-11-28 22:33:59 |
+| Kinney Drugs | Washington Mills Location (address not specified) | Opening | November 30 | to Open | Kinney Drugs announced plans to open a new location at Washington Mills. The store is scheduled to open on November 30. | https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMDdMSGhYUnJORi1lZGViSFFraDNQTkVxa3pJRmdmZDgtRjNoa0ppeXJncXZEcnFBQV9aajFpckxQSHZtTTd2RXA5M212S1RQZmJxWUk4OEU5SVJfYWgwdkFVM2dPcnhSVUNfRGdQWW0xc19iZW54X3B2LW5QZjM3S1NtMUc5N25tRFZQWXUyYlVZTWt2SFVNUHpRbVJJZ0FTZVZWSE5UMDh2RWxsWVlQLURIUURsZlB5c2lySDdtY1lhOWRRenJuUU9Qbm1mTjY1SHVvbjRQUHg3cnBISGtZaWZKUG1yTUk?oc=5 | 2026-11-28 22:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article lists eight department stores from the 1980s that no longer exist, but does not mention any specific opening or closure event. | https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDVjMjlBdEdacDJpX2QyVzRNanJIQTAzVUF5UlViXy1ZUG9oQmpEd200ZDREZk52dWE2anhLWG1kQy1GbkdBYmZOV2ZGOVZ0WV9jS3ZhSjZKLVFYNHBma0tfSU9tdHRJNWtuMTVqRHN3SUpaRGlqYlpxUy0xUFR5NGY0dURDTzBWQUswME5fT0JwaG9IRC1UTW5nRzhsMlhiQnphYk5BSGtoLUJVdDJVR0lIdEhPcUg5NjBnMkZNYUF
 
----
+**Extracted Business Openings & Closures**
 
-**Non-working or unusable articles List:**
-- Article 26 — Reason: 503 Server Error (Service Unavailable)
-- Article 27 — Reason: 503 Server Error (Service Unavailable)
-- Article 28 — Reason: 503 Server Error (Service Unavailable)
-- Article 29 — Reason: 503 Server Error (Service Unavailable)
-- Article 30 — Reason: 503 Server Error (Service Unavailable)
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Night Heron Wine Bar | Former Hyde Park Bank Branch on Cornell | Opening | Not specified | N/A | Night Heron Wine Bar is moving into the former Hyde Park Bank branch on Cornell, as announced in the article. | https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTFqTTVCSXlUU255TFZHal96ZzQ0elFETmk3alF3dWFfLWRubFFGRXltbTFpS2MySng3dmhzRHBaSXBjR3dDdjdMd1c3aFdldHNGNVdvS0EwTXMwaWtLbnJLQVhpRjVaV29peXk1XzlkNWItQlc3Slo2Z2F3dVFNdTdzZ2U1eVNGVEpWbGZfUmE4UE9jX0VnYXBkOWt1NllURXNv?oc=5 | 2026-11-28 21:13:11 |
+| Mandarin Oriental Kanai | Mexico’s Riviera Maya | Opening | 2028 | will open | The Mandarin Oriental Kanai resort will open on Mexico’s Riviera Maya in 2028, featuring a pool for every room. | https://news.google.com/rss/articles/CBMikAFBVV95cUxNWG41SFA0UlV4SG9hcVduX0RIZk9ua0RvdzRiYVAwWHdhT29uM3FuOGlHclM2b2g4VXEtcmFPUkpZTWhWVjFPellnbFhQM1NOSVo1Tkc1WWNYdVRBZjhyVUlLbkVzR2NrQ1VWRW5KNHA5cmZNQWkweDNlMlBXTE1wekRpRWNaNHNmV0VnNkk3anM?oc=5 | 2026-11-28 21:05:04 |
+| Proa Restaurant | Address not specified | Closing | Not specified | closing-out sale | Proa Restaurant is defending a closing‑out sale as shareholders seek court intervention. | https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQy1Vb3BraWV5QU9LUmptcF9BSndxNm4yWWFJVFhIeEd6eFdiS0JoaE4yVXRBR2lFMTEwX2lTZGFJVmZlajBVeXRCRTZWU19hUjRRZmp3eWhaT0I1UnU1NG5aMWtMSGExOEd2QjQ4U0tkVC01T0p2bHRsSWo0ZV82N2Z2TE5RSFZrdjhLQVc0ZGZiS2FhOTZlWGFOSkZ6c2FGaDFIUGRFX1RSVFBTZk9XOERwdF82MGVsV0VuR0JKSHVqczBnME1XcnRtaFJ3NHhCSVJxNUZqM2xKenNUWk9BMjJNSGt1ZG5SaHY4VERGczU?oc=5 | 2026-11-28 21:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzZ0bTZHX25DRTBYckVybzVJUGplRXNLVVV0aUgyTkJpQlB5RzJYNEV4aVVzX1lqejB3OWdWUlZ4dDREektZU2o0bHh2MzVKaDNvNTJDVHRUeThhNGhFYlRTbWt2OGV4V0o4eWdGMUVocXhkMERSbEVxYU5TdkhyQ21MXzRvamZwdnFKd1BXOWFoNDd1eDFQM1prcw?oc=5 | 2026-11-28 20:48:42 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUMtS1RXaUJ0dkxhLWFmaW1ZQy1sWFo4SzZwWnU3aXFyd0llaVNEYlVCZ18wdEdVa1VtbElqRkNVM0xiU2NHSVlTdU9GcWRPVUJjWkpsNU5ncUEwQjFRZVVna1VCS29jU2Y3UU1IZ2xma0NPOTVTd29uQllyR3dkUlpxaDBQM3hHcGQxa3R1dUVPTmxoSzJZaWFMc09QUHcwUTZzRlBSaV9xejFmaml
+
+**Extracted Business Openings / Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| No qualifying business found | N/A | N/A | N/A | N/A | The article mentions six restaurant chains opening on Christmas Day, but no specific names or locations are provided. | https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUxuandMeHJzZmJpZy1sMHBPRWl0dF9GWDhBbXZpZFQwaDljdDE0OUYwQmpMT2JYTUFQWG92cjFSMkRvd0w2Vkg3bDBKcnpLS2lfYnRIMEFKMTR1NDNRSFBKd2N5TlVYT3hsSW5rX000bS1XWF8xQ184Wlphc3JkUUVR?oc=5 | 2026-11-28 19:33:07 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article reports a New York grocery store closing after nearly 100 years, but does not give the store’s name or address. | https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYlRvbDlBWk1sS1pQV0hONEhWdWZWZVBOeEhCa1ZsMkg4Qkg5UE53X3otX0NkTFYxX1JpSldYV1BueVNvWUpNN21hMGdiQXFIakRCaHhTOWdpTWJ1U3ZVMEFab0lyeG8zaGpmWXZOMzZNMk84V1BKMzhkLW93NVlKakQ5TF81UEVxMU9oNGNGQzVaOG9YWGtpdGVlMHIzM1l4SGVaT0hnbWhWdHNsb3kwc05aZHFIQVNLUGx1V2JMaWdnVm5ndTBrU0RWaVVpaVlwZmc?oc=5 | 2026-11-28 18:55:30 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article lists 16 new South Carolina bars, restaurants and businesses that opened in November, but no individual names or addresses are given. | https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJ5a05yMTFYaHZQM09Fa1BUQ2x0OVc5ZURzdVZ1MzVZN01kRDU3Z1FrN1ZxbTlFaER5X3V5R0VaNmk3UnkyNWRqUHBjUlFmUWFfYndranpIRWJGUjBVdF9pVzU5bWFQaGlvY1BfQm9ubzlMYWtMM1hZQTRjd3YyYzhfQTdyTkJoTVRPM3JfTWFBdGdxR05hNE5n?oc=5 | 2026-11-28 18:12:34 |
+| Impact Gymnastics | West Valley | Opening | Not specified | Expands to the West Valley | Impact Gymnastics is expanding to the West Valley. The company will take over the former Flames Gymnastics location. | https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjR4cGk4Zms2WDRRTkJJWmMxbllsc19CQ3Vqd0NPVjhVWXBRcUFMU0gzRngtX2cwbVN3aTFkS2RyNTI1X1d1QV9FeThlNjlsT1hxWDJuNHV2VEl5UjFpTGRtNWJnY0FEdHVFcEp4d2VyWnVSSTRwN0REQXM4SzN6OEtXelRkRE1YVjJoRFlQakRBWFNCQVJ4Zi01a2dlTmdu?oc=5 | 2026-11-28 17:42:04 |
+| Publix
+
+**Extracted Business Openings & Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Italian restaurant chain | Address not specified | Closing | Not specified | closes all locations | The article reports that a 48‑year‑old iconic Italian restaurant chain is shutting down all of its locations. No further details are provided. | https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3ExWm96cnRYT1Itb0p2RVB0Vk5nZE5UbV9HNXR2M0FmSWIwc2ZXZ09YSkpObHQzZUp6VDJ1QWlHTlRXR1IxVWM1MllueDJqeFd3b25KS3ZhQTl4anQ5RXpzeHgzbENDSjNHdGZpczhtM1ROSG5HQ3B4N2twSHV1Unp0MGkxS1hpREY2Q0tYcWplQjk2V0dNQlNOdWI2VGlFTEdF?oc=5 | 2026-11-28 14:47:00 |
+| Publix | Patriot Parkway, Sumter | Opening | Not specified | signs lease for store on Patriot Parkway | Publix announced plans to open a new grocery store in Sumter after signing a lease for a site on Patriot Parkway. No opening date is provided. | https://news.google.com/rss/articles/CBMi_gFBVV95cUxONm02R3NFWUxPZ2VQZEVNUW1tYk1ZQ2dxWVBjbmVmR2diTHFpMkhJQ0N3M3lLS3JDTkZoY29aSjRqSkNoLXNndkVEZzJmMmxURGpQMkVIVDQxOVBLTExFT05WX3hrSUxzblJRZ0R3cVJ4WE1Kc21GT05qdGtfdnAwQ0oxUHZoYlRrWVlraEtRamFNSG9MVk51SXZoSjBIUHBWbXVsaDhtWHM0dk9pdElNb0k5eGpDSVJfY2JZLWhyRjl3Y3VwNUJmWkt2M1ZkYlNtRWdqVnY1OTN0SHFCeXE4bzNqQzFqM0l6WGhEdXpGZ05iTDF3SDJIVDcxNFFaUQ?oc=5 | 2026-11-28 14:09:00 |
+| Volo Lounge | Farnborough | Opening | Not specified | to open | Volo Lounge, a new restaurant, will open in Farnborough offering vintage sofas and all‑day brunch. No opening date is given. | https://news.google.com/rss/articles/CBMingFBVV95cUxQLXdBeHVfM3ZJd1Q0Xy1wWG1CMk5UREpVQnVMbHp6dldUQlhhdDdadWJZSEFLWGhhT1RJdzFPeVVWQjFOYlFEblVhOThDaFc5Z2otZzVWTFg4RFdJTUgxQi1iS1VoeV90cmxTMDhGNWxXYWdYb0RFUWtrOUF2dWdocWY5UVZXM3E0WW14OFd5VFdmRXFQa21zWU5jOW9CZ9IBngFBVV95cUxQLXdBeHVfM3ZJd1Q0Xy1wWG1CMk5UREpVQnVMbHp6dldUQlhhdDdadWJZSEFLWGhhT1RJdzFPeVVWQjFOYlFEblVhOThDaFc5Z2otZzVWTFg4RFdJTUgxQi1iS1VoeV90cmxTMDhGNWxXYWdYb0RFUWtrOUF2dWdocWY5UV
+
+**Extracted Business Openings / Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Silverback Gym | Address not specified | remodel | Not specified | renew plans | Silverback Gym has renewed its plans for a Tain expansion. No further details such as location or timeline are provided. | https://news.google.com/rss/articles/CBMilwFBVV95cUxPT2YzUFJ4aU8zU1VwTy1hc013R3JsNFJsbzgxXzdJdEg3MHg4UV9NeFJaRTdHdzBJVEdHVF83RE0yYXo0b0YtRnYxV1V2WTNxWHJTLVdFbk0xWllDV2s5d2xkckZNRFRCckF2ZGNiWVkzZzE1WUhlRk5VRkJEYlN4RHBweTBhbGVPNXhiX1Vieng3Y19wbFNr?oc=5 | 2026-11-28 08:42:00 |
+| New Supermarket | Former Aldi Location | Opening | Not specified | Opens | A new supermarket is opening at the former Aldi location after about seven years. The article does not specify the supermarket’s name, exact address, or opening date. | https://news.google.com/rss/articles/CBMidEFVX3lxTFBQNDlNRmpfYzhNMWdNRjBHNkEtYWtrOUtvWi1DRTZRdXkydWRGWDI0d2t1RG93U3RYY2ZwMEE1N2RmQUo4QkdxZC0zVnh1cVZHSXFoMkxPeTVSNzZGaTdFcnA1M1dMcnZzLTdjbnhTQlJvNnNf?oc=5 | 2026-11-28 08:00:00 |
+| Seasurf Fish Co | Irvine | Opening | Not specified | Preparing To Open | Seasurf Fish Co is preparing to open a new restaurant in Irvine. No address or opening date is mentioned. | https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWxiTnlINHIxSHpDSXczbUhZcFFMcXd3MndNcTJhbkg3RDNOczVMNkFEa0tvd3cxRzNkR0lOdF9fOWVFOHBJM1ZJUE9LNUJ4ZTVLdzJCSVo4dkN5c25ONktra2IxWjRaZnJreUo2c3BVSDIzMGt1NERRNHhncDJ1NW9oOGsyaHN4S04wTEVLSnlZSHJfNGJ
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Subway | Clevedon | Opening | December | to open | A new Subway restaurant is scheduled to open in Clevedon in December. The announcement highlights the upcoming opening of the franchise. | https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTZ0SUVTWXg3aVF2ZUtnMzc5ckIyaDB1WnBTNHpPT21lem9RaU1TcmFoZ2tkY1A3U2tSVThXZDRDamswSlF4bUFEOVlPdkpaS2x0cFNFdktFcXZHZ19obl8tRTVVcURjWkhMVlhPdXlXTklkb2Y5NTNsOU5EcEgwNG5ibGl1WnlaUkZtV0N1Rmp1dkNTamhLUVVPT0lVWi1sbmlBc1ln?oc=5 | 2026-11-28 05:00:00 |
+| Subway | Clevedon | Opening | December | to open | A new Subway restaurant will open in Clevedon, offering free treats and special offers. The article promotes the upcoming launch with promotional incentives. | https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFRienAwWG5WRTV1cjJRb3RZSlRGaFE4UTdPUFc4YUcxeUlWb0R3bTBEREhhU3NiWUw3MzBENlBhbU9jVzJPNnExazhPbndPMElqdVZyWDllQV81QWRUUHJxSVF3NXhyMFgxa1dhUGxqMnRHOVRJYjl6UFVqVGxzb2RzeXFvT2N1SXk4VlZ6bDhWVlJvZ0FVa0dwTk1BdjA?oc=5 | 2026-11-28 05:00:00 |
+| Hartford Grocery Store | Address not specified | Closing | Not specified | permanently closed | Hartford Grocery Store has closed permanently. The report confirms the store’s permanent shutdown. | https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3FlXzM0dGJJeXQ4Um8weFpfVWlGbldZVmp3SUhtT2FfczluSWM1ejR3YjgzRUp
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1VqN1B5c242STFvMlc4bHBjT3VYY1lvMEIxWVk4d2hFOVFPUmJWYU1QSll2MkpzX0VyVEJxV2J4LTg4STNnMjZnRS1wbDQ0cTBQS3Fad1o1ZWptTG5VcUxQUHZGSjR5dkRWNE54Uk1ESy11ZzRycjVPa3NJeHBqQXF2Rm1SRFZURUhfU0hTM2VtazE5eDBLR29SZVcyRXczOTREVDA0SVlTSmhzbWVTQS1LOGxCM1pYTUE3Ty1GLVBTSHhybXlhVA?oc=5 | 2026-11-27 21:05:07 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnJMZ19ROVV5R0M4dWhHLXRmb0ZRamJaTi1YX21HUWtOaHRadTNzY1RxQlVNMlJhRllFRmRaMVpLUElxazFIUEhJM3dRNm1nZHQ2akZpeGZMYjNIN1lPbHJQcFZ1NjRxaVJMaF9MbVBuVkZ5OS1FamNZa1lWOVJWV2JrYTZIUF8tUGFpbXFjMmNZX0pkaWtEcnpfbnNnYkt6Z2YxMFBvUUJaX1hkYmhqdjNEUXJkR2RsOFdNN1JWTVBNNVN3bFp5QUY2dnVfbU9TdWc?oc=5 | 2026-11-27 20:48:43 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzhoaEhCNDdLdDBFajFfQTlpZzN0RHhWakltVDdpN1RiaGFUbXI2QjQyb2RwQnU0VUlRRTcySGQ1WFpKbHdFSzVPVC1xYVdNUkxmZ1ZrSmtEaGZTZklLWkxScWpYbzJIQ1JXZElOc3doZ253QzFyczcyOVZBcE04NUhldlFDTHFkNkJkdVZSdFVyWnZaQ2tiQmhQeHNFNi1WdDJMNU5iRU9xa2FrV1JzNw?oc=5 | 2026-11-27 20:38:26 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMieEFVX3lxTE10dm93cXN1T2hqdThuWk0zckQ4ODZlWHhJMWNDa3BpeWVJbkZpNk8xa29WQXVIcHRKMzR1OWNVdDFPU1czeUFrMFVqdklncG5KUllER0VLYUFDZ1ZFWjdqc1NoMzBCVmp4T2EtSEkzTnNldmhiaGh1bA?oc=5 | 2026-11-27 20:14:21 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaTU1OGMtZ25Nb3R5bHBMOWliNzMxVFR2WlM4Wms5NmdkMHRjamJwX2tkTjZ0aTN1aDkzTzdaaVFvMlgwQVFzUHhDbUg2NTFrWG9zay1zNko0R19oS0dYSzlrcXF4QVZIQmxOak9xNFFlVzdRa1cwU3NGazhHVGtCV092UWFhS3ZqQ0l2Z0ticW93bmp0NWZyUmdoTmozSkY0QldwUzdkN1BnZmc2aGU1b3huaF80RG1IaVdtTUV0d1k3NS04N1RwdA?oc=5 | 2026-11-27 19:00:55 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUlOX0otTktBTHNPa0U4UE1WdjRNUkVUbkpJSHVwaExfN1kzR1ZxT2FOT2xKRUpmTm5HTlpNeDR4cS05bGhydkFoQ3RDZE52WTRjbTBJbjNRZUtkak8ydkphUTRRdXYzek5hdGtDZmtTcXg2ZVlLTTNtbXJnc2Rjc3JQZlFHcC1nRks2NUVJOGt2Z0dKRHlZeHAxVlE5azdsdVNKc1hVQllDc3BPeDhLVnZ3?oc=5 | 2026-11-27 17:30:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTh3aElGM1FFMVl2Mm0wNEotcW5kZUhYUktsR3dtWW02OC1BQ0N5M21QSnpvbVhwTWt4LUpZN045
+
+**Extracted Business Openings & Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Gold’s Gym | Address not specified | Closing | Not specified | to Close | Gold’s Gym will close locations in four states. The article does not provide specific locations or dates. | https://news.google.com/rss/articles/CBMiggFBVV95cUxQckNaNlhDZTl1MkloWnVzRmRPVTJBNUNrVnV4bjd0Mzc3blREbDFVbVQwSXZTYmdCZHJmT0NfNlZBdDgtQWdmNDF1eV9OMTcyRkY4aDZUSDhMaDlISzd0T2NJTGFGWWZFWm5QYXoyUlIzbGVmTGUxNlotTGotUFhERF9n?oc=5 | 2026-11-27 15:50:28 |
+| Turlock jewelry store | Turlock | Closing | Not specified | is closing | A jewelry store in Turlock is closing after 25 years, with sales rivaling Black Friday. No further details such as exact address or closing date are given. | https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVkt0N3VCbVZhbnhYeUxCdER2MjQtUVFkN0NfVGh0dUsxNGExVnVkeUJVSHk1NWxJc2ZZNGhIV05NandxVFFCaTQ4Y0hyNUlrNUpXMGN6dnNHNlY1RFc0aDhwNXFscFYtTnluNGxZdUE5TDdwVzJhbzhla0lZdVdEbTVxTGtITlRlSlRB?oc=5 | 2026-11-27 14:00:00 |
+| Restaurant in Eastbourne | Eastbourne | Closing | Not specified | to close | A restaurant in Eastbourne is set to close after three years of operation. The article does not list the restaurant’s name, address, or closing date. | https://news.google.com/rss/articles/CBMiyAFBVV95cUxPem9maFBHS01Nc0YwNFpLRGxsaXRsTEtPa0hTX1RUcHBVcndTTGpYNnRVWTd3RTJBdWp0cnZXWUpqU0hTajZicGdNMERnNGZqbDNTMm81WkhpNVpCcTZMamhHSVFLelZTanhBVkJPZTdnYkh5Wmhlb1FVYl9Qd1VQM1RRVjhfYzc0bDE4UDg1TmMxVzkycVRxbE80T21pX1RRRDI3Wjd5ay1UdlowMUVpY2I3bDBMVWR2OG9fYVV0UnhrXzZpN1FFSQ?oc=5 | 2026-11-27 13:56:00 |
+| Katy and Fort Bend restaurants | Katy and Fort Bend, Texas | Opening | Not specified | opening
+
+**Extracted Business Openings/Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitwFBVV95cUxObWprZk85N1VXN2d1OHZPdnBVOS04MmdITFFMdTBDdHk5elF5VnZGTXktOXN6a05pUEN5ZkIwZlViMXg2OWRLODdwS2p3TmpOdlBJdlozZHpEaXh6elZpcmVsV1hNemY3RkE1bnlUN2hPVjkyRlZtWU5lQTFadzNzdFA4akpnVHZqbUVVc09YT2ZQSFBuU29HZkF4czk1eEVWWWpPX2ZYWWRfSVlUajY3bS13RDNuRzg?oc=5 | 2026-11-27 07:24:28 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMid0FVX3lxTE42NlQ4cXdQTjRwQkJLNkhaVi1vSk1QLVlvQ1lwZHk0ZnYxQW9hd2haVDhEdzJQM2pHSHV1NGcyWC1qaklLTGotQ1FQR1JhZ0xCUEpGTEhIOVdKNUlLQ05ienpreUM0Ym5na0JiQ2U0YTVhc1kxQWFB?oc=5 | 2026-11-29 00:14:05 |
+| Great Greek Mediterranean Grill | Middleton (address not specified) | Opening | Not specified | Opens | Great Greek Mediterranean Grill opened its Middleton location. The announcement was reported on November 29, 2026. | https://news.google.com/rss/articles/CBMisgFBVV95cUxQcG5Ec0Y0amF6WS1UYlNrMGlEMzljMXlMckxqc2RNTnRpcHZudUxxckM5N2ZqSW1NaDhhdTZBemx0bTd4bVVYWVoxT2taaG5CMmpiZVBsQ3MzcktkUUlpWU5fVG9zRDA1RDdmeXlNT3pQQXdzX09lRWNIRUhucHFoS1V2VXVEQzQ3VEJPcFJxSk0xcmszbm1vR1dEMGFUQUh0VnctLWxfaVNpbWxIOVhIUTFR?oc=5 | 2026-11-29 00:04:29 |
+| Sofitel Rio de Janeiro Ipanema | Rio de Janeiro (address not specified) | Opening | 1 December | to Open | Sofitel Rio de Janeiro Ipanema is set to open on 1 December as the brand's first Latin American flagship. The news was published on November 28, 2026. | https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUDNxZ2dmbHR2UFFIdUNaWWYwMUFVMktkOERrNkh4dEVBX1Zka19oNFpZaXlaSm1CN3V1U0FKazAwR1lzY3RnTzZrZ0dXSGl5SThiOXhtdkdMVEpJQnhBSWI1cjdieTR3enJTeWt1Rkk4MkVwVE16TjBUTUVHdGNZUWpFdm9uamhXb2JpZVVWemVVS29tSlFTSUdkWGhvN1hJWk9nakV3MTRvQm1iVW90UGtlekh4djYzQkNmVld1bUk4YU8wMGNaa2w0OE1HM1FuSG1nRWg3WU1tRlJt?oc=5 | 2026-11-28 23:03:22 |
+| Aubuchon Ace Hardware | West Deptford (address not specified) | Opening | Not specified | Opens | Aubuchon Ace Hardware opened a new store in West Deptford. The article highlights the broad selection in the big store. | https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXNta25zMFFTVlFLRnFWRy03WDB3Z3NkY1FiZzdTOE1IeHNvNDJBR0JMTHk0blN4VDJReFp5WHBSYlp3NS1wUnptbFlYRTBndmVQdDhPTDA2dlFMM21Qa0ZhMk9YWkY3bUtsX1RvcGpUSTFxRzNuWm52OHIxaWtNRUI2blZQWUJ2Wmx6NzhHSkNfc0NuQ09ZbG9zZ1FCMDB2TUxlNUJn?oc=5 | 2026
+
+**Extracted Business Openings/Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijgFBVV95cUxNcW5xSDhxSVNxR0hxYkdhWHZMb3d3WUNRejZyZ0M4NFdnenNUTTRKZUhEbWxLSDdCTVNoWksxaTNrakVzWGdDa0hiUUJ3N0Jud1owY0ZMY0QyR2hXQWU3Q0l4bGZsUU9MNEZGU3doU2o3Ry05OWtfdmM5RlBPcE9xWXFWa1hLM3B5dHhVZmVn?oc=5 | 2026-11-28 20:53:07 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWhPWWJyVVVZd1BwbjlLWjFKM3RXR2s5a0VZamR1QXBuVGNPTjFqZTBfSlpsdWpacmh4OTBxSkVmcjQ4Z2NfN0lCOU1qQ1pFanUyUmZWN0pQdzhCS1lhTHBEX2VuZ1Rja3dZdzBkcXpzemxuemVha1gzQjBVM204dWFyeVFGSEhGenJFWEp5RXo2bk5Ja1BfanFtLVZLbEt0alA3VXpGQkFHdWZYbzlGdw?oc=5 | 2026-11-28 20:45:56 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMib0FVX3lxTFBpWVh6WnZkM2I4b0poMXR3V1pKcDRfQ2hFcnVtYVFlWURHd1FBUkpHaGdmM3JlMHFJSkpWMkg0N3VBdFJpcGRqd09RbG1hd3pCOW9aMkF4MjE2NmliaFB5N3BNTERPSms4YVdkVGlpd9IBb0FVX3lxTFBpWVh6WnZkM2I4b0poMXR3V1pKcDRfQ2hFcnVtYVFlWURHd1FBUkpHaGdmM3JlMHFJSkpWMkg0N3VBdFJpcGRqd09RbG1hd3pCOW9aMkF4MjE2NmliaFB5N3BNTERPSms4YVdkVGlpdw?oc=5 | 2026-11-28 19:46:21 |
+| Zara | Address not specified | Opening | Not specified | Sets Opening Date | Zara announced the opening date for its new 38,000‑square‑foot, two‑level store in Maryland. The article does not provide the exact date or address. | https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUnA5X2NGUUFkMnc4dTAzYV9xVzMyMmxrU0haRU53NGtwZE5UQWJRVWR3TlY3UzBkNThBUmV6V2Y4VFdzVE5kb0szdjZRcmZVQkMzWGxCVHBiUjlYeC1xR3JoR25FY3VnNnlKZ2NVekswUzNWZFN6cG1xYl9qSWU5emI3emItM0syajhxMnN1aUxiUG1adjJlY1hCdjZLenE0ZXpna3ZOd2VMZw?oc=5 | 2026-11-
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| 7-Eleven | Address not specified | Opening | Not specified | Opens | 7‑Eleven has opened its first new store in Georgia since 1988. The opening marks the chain’s latest expansion in the state. | https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUxmdjJvSkRNU2VaVkFlYmhSSFR2X0FIMUJldDB0SmRfc21BYkMxUWJWeFRvM2lrbk1NOFpVT3VobmprN2tRWE9uekZ4ckFEUm56UFQwbjNJWEMwVE5qRXAzLWh5TUhrVnhDVklTNnhNc0NtX0tJeHY2bDR2bEZSQzVndG5GZVZjVnJoQWhn?oc=5 | 2026-11-28 16:29:24 |
+| H Mart | Address not specified | Opening | December | announces December opening | H Mart announced that its new store in south Sacramento will open in December. The announcement details the upcoming location in the southern part of the city. | https://news.google.com/rss/articles/CBMikgFBVV95cUxOYndFSEFnaDQycWx0NVhtSnBYaXY4Yk1QUUtVX3ZSRXgzanRCX0RVWkVHQWxnRnkxLU0zLWFVVGlISXlERkRNU1gweExadDRxTWwxem9tMktXbmhoeE9fRWhjbVM0YTNCQ2FmSDJNN0Y3RkR3Z0tDcHJkTHBjUzh4SFZETGw0OXRGSHFyMnA3SkNIUQ?oc=5 | 2026-11-28 16:24:00 |
+| Toys R Us | Address not specified | Opening | Not specified | Opens | Toys R Us has opened a boutique store inside Rimrock Mall. The new boutique expands the retailer’s presence at the shopping center. | https://news.google.com/rss/articles/CBMimgFBVV95cUxPX29OVnctMi1aQS05bm5TY3JkOGRWM2JuelNZNkpGTTBpa0NHeXZPNFBxQWFhWE5RZjI2cmxNTURhVmhjOWw2elBjME5FeGRqNjg4Q2JUVFJHa2psbjE2Z3NBUFI4ZjRfZ1d2YTFvUVpvSExWWTFLb1NvcldKWUQ4OExYaWNrREdqSGw2ajREUlotN3l4ZmNnNzl3?oc=5 | 2026-11-28 16:23:58 |
+| Beyond Juicery + Eatery | Address not specified | Opening | Not specified | opening | Beyond Juicery + Eatery, backed by a famous rapper, is opening five new locations in Florida. The expansion adds both juice bars and eateries across the state. | https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0dzRzJGSEJtRkFPWkhDLUczY3o0ekpuVHJyNFNmemlvSzh0YjZySnB0VXBHSTJRVnF4VUFNM2cxSm5wUkRiNGFYWEtUbDdLYVNudk8weW92bmpUT1RLNGJQT2NNQ1FGM3VKelNvcHVyRXp0MkgzVkgwX1ZvbU1jOHJlbEltazJMdmxZNk54NHAwQnN1MjdwdzAwQi1xU196WGx4QzliOV9yUzhldTUyb0NzMzRSR2lUSEhVSXphRDJBS3JiQXY0X1dYVWlQM2loOTRMSEwwaGFxbklE?oc=5 | 2026-11-28 16:21:10 |
+| Fat Zach's Pizza | Address not specified | Opening | Not specified | Opens | Fat Zach’s Pizza has opened a new location in Tacoma Mall. The new outlet brings the pizza chain to the mall’s food offerings. | https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXI3bHhudDFMUHhPMGhweFhibURydkE2LTI0WjM4ODdoSV9qdDg5R0V4dWhRMGRuNEduQkRObnBwUVMwX0FaVjJ1S0tBR3Q1LTN3NW9JRTVmcUJqVzVqRURhWS1TVzhzRHhraHpubFhwRkQ2ZDF1RlJuTGVVNjBGOHdZdmNQUUxZQnpweWpBZUcyLVNpYTdQVmp3?oc=5 | 2026-11-28 16:03:23 |
+
+Non-working or unusable articles List:
+• None
+
+**Extracted Business Opening/Closing Information**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| 7‑Eleven | Address not specified | Opening | Not specified | opens | 7‑Eleven has opened its first store in the state after a 40‑year absence. The opening follows the company’s sale of all its previous locations to a major rival. | https://news.google.com/rss/articles/CBMieEFVX3lxTFBQSjB3ZS00eGRaZGttOUg5elR0V0ZqaWZ5Z0xKMGdSQ29JeTFyNlk5alhYR0RPekd2RmYxQkRTLS1CcjNMTWxSSWhvbzBZRGgwdFpqUUhObDZQeXlhU0tyZnlhWWZ0N29oX0YwWUJUaHQzdl9SMjRNbg?oc=5 | 2026-11-28 15:33:06 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article reports that a high‑street chain is launching a closing‑down sale at a south Essex shopping centre, but it does not name a specific store or give a location. | https://news.google.com/rss/articles/CBMimgFBVV95cUxQQmY5RTh1S0R4Z0hjT1dCbHQyel9fejFpSGFNalhLSjBtS05yNlYtbk1ReHFaOFl0TGFYbjBhQlZxcXJiQUZYd2FPNHRETWJvdVUtal8tek1WZVBMeWNpc2FWMV9qMWUtWkJwdEo0Qy0tWFBDNlFpbFZ4THo0dEVnSmtnTUcweko1eHRjOGJ5OUY4TzNOMTR0aEt3?oc=5 | 2026-11-28 15:11:54 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article announces a massive luxury expansion for Cancun’s iconic La Isla Mall, but it does not mention a specific store opening or closure. | https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDZFT2VKVmNyY1JJRFpEdWo5VTAxa25RLS1tX1dqcG9HcGVZTFA0Y0NhX256Sk9RRnEzZmtWWmZzQXE1UnpRWWl4aHN6Ym45b1MwV3RFcVpxWEFkS3BCLU5TU1B4TklJcm1DSGs2X1BBTVBoZ2ZmLXpQaE1pdHBURWZnVFNYY05HS2ZKWVJDZHpGdWZodFE?oc=5 | 2026-11-28 14:52:44 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article reports that a Tennessee brewery will close its original taproom because of rent increases, but it does not provide the brewery’s name or a specific address. | https://news.google.com/rss/articles/CBMizAFBVV95cUxNcXRCaXBINU03eHdWVUtpRGt2S3RjR1VIZnJjVWxYdGxLT1J1SnJpeTM3RGFsNmdRSzNWMXJQS1VsR2RHQXRoM3VBOW4tVWp6VFk5Q0VjOEY3a1NkQjNTb0VrcUdVaXp2NmsyeENYVE9ndXZpLXdOS0lQOVJZZ2dxSXVYSGRidllvdVhLSmhfc1R2RTlIdDBHYUZLZGlHQVBjZ1FSeXQySFF6bTQ1V1M4WTN2SzBLekF6QmRocnlhZzk0cDlhTWgtc3JYREM?oc=5 | 2026-11-28 14:44:10 |
+| Upper Pittsgrove Super Wawa | Upper Pittsgrove (zip code not provided) | Opening | Early December | Sets Early December Opening Date | Upper Pittsgrove Super Wawa will open in early December. The store is planning opening‑day festivities as announced in the article. | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ2FuYlphX3V2bG5KUGdDZmxMbnl4R2kzSzdXaEZ0aVl0WUdpbGpNTHQydU9pRDJZUTZNS3BUdXFTMDh4QVROTWsyTjZjelYzVEZHUEtnN21Odm5NSTJyalRfa1hLMzlROFNmRm9DYm
+
+**Extracted Business Openings/Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMia0FVX3lxTFA0SkMzd1JFMUV2c1ZWZklNaUJON05WaGlkMm1pTlhvSGwtckJ2ckJ1UzMtWEJxdTN5QkhkWWlGMURPNjBwQ0JRM1htZ3N1UmVYMXBtZXgzdEpjUDdPaXh0ZlBTREJaVEJoeVI4?oc=5 | 2026-11-28 14:00:00 |
+| Four | Address not specified | Opening | Not specified | Opening | The vlog by Sistrology covers the opening of Four's second branch. It highlights the new location's launch. | https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFo3bXZvdEMyWU1Cc3J2SFdiV1l2Yy1GN0xTcVMtXzV0NEtDdlZJN0NDR0FMaWc5ZFd0MHpmSU5jdVF5eS1kbEx2cVdBVmVzNURhNFlBejgzbzRVSkZsSjUxQUU5S292ZDlMdFN0cVU4SU13TEdfa3JEdE5jcFl1c3c3SWxSdTYzd0F5U3NvMk1JaUxXSi1WRlQwNA?oc=5 | 2026-11-28 12:47:06 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkN5UGNaTjF0UkpMSWh0WHJKWjN0c1ltb1hRQlNLR3RjU2JYdWE3dUtWWmljNTlDWkdXTGREYllWZ1lWcXVVVDdTZW5nc2hQclk3SDRGWmdGTENEeVotTVdPemNid2pmcENoNy1CdlFCR1IwZ3ZEUHUwZ0JCNDhaUk9pR19tS2lS?oc=5 | 2026-11-28 11:30:20 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiWkFVX3lxTE83SlFfV2REZ2U3VnNEX3RSYXlVQlRSVUlZOFgtRjJCemRLbzVBWklVbUd0QnhRWTY3eFVrZkNac1o2V1BPdFBvYlozUi04RUFjWllzc2JncW1pZw?oc=5 | 2026-11-28 10:07:55 |
+| Ozarks meat company | Address not specified | Opening | Not specified | opens | Ozarks meat company opened its second storefront in Springfield. The new location adds to the company's presence in the area. | https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlYwV1QtclFoOXlQQnF0WW5uMmZNTGY4YnN2S3NiQzZnSUwxQVE3eXNBMWh5SkgyNHBEa2FlX282bWg4aktuckpHckpUMXFtcmREY015NXpIOEg1ZDUwN21KQTFyWlFiM29seUJhdTlNNVZPVWdDQkRkR25vS2c1VUJGb0I3X002Q2RlVjctMGpuS3hzTzNHNk81SjlzTzVWVXBMZnNfcGpwaU5HcjJuQm1EekJ2Zmp0bUJjYW5Ga1BXUWZPUHdSTHhqLW5uZw?oc=5 | 2026-11-28 10:03:00 |
 
 ---
 
-**Non-working or unusable articles List:**
-- Article 31 — Service Unavailable (503)
-- Article 32 — Service Unavailable (503)
-- Article 33 — Service Unavailable (503)
-- Article 34 — Service Unavailable (503)
-- Article 35 — Service Unavailable (503)
+**Non-working or unusable articles List:**  
+None
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Club Studio Fitness | Corona | Opening | Not specified | to open | Club Studio Fitness announced plans to open a new location in Corona. The article does not specify an opening date or exact address. | https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1BLMWRSUS1KOFVMa0hnVVVlZnBZWktZbVM3SlRFVloydDJwSlhNR2VYWS0tekVETVJ1Z1V6RlJ5YXJMVmVqNXNYM3ZFbXA4NnEycGN3SHBCZHVxM0RHc3l6TUVaalV3cEk5dkliNGhDMTlhN2hFX3pmdmlZaWVkeTdkcEZBOUpkMEU3ekVKaGRrTzVianRVWmtOd1Zwc1M2SldaazN2Um8?oc=5 | 2026-11-28 08:55:25 |
+| Club Studio Fitness | Fontana | Opening | Not specified | to open | Club Studio Fitness announced plans to open a new location in Fontana. The article does not specify an opening date or exact address. | https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1BLMWRSUS1KOFVMa0hnVVVlZnBZWktZbVM3SlRFVloydDJwSlhNR2VYWS0tekVETVJ1Z1V6RlJ5YXJMVmVqNXNYM3ZFbXA4NnEycGN3SHBCZHVxM0RHc3l6TUVaalV3cEk5dkliNGhDMTlhN2hFX3pmdmlZaWVkeTdkcEZBOUpkMEU3ekVKaGRrTzVianRVWmtOd1Zwc1M2SldaazN2Um8?oc=5 | 2026-11-28 08:55:25 |
+| Romford cash and carry | Address not specified | Opening | Not specified | to open | A new Romford cash and carry is set to open next to Primark, featuring free gifts and special offers. No specific address or opening date is mentioned. | https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEQ1T0dkUWxmdUhYbWJRaXh6V0tFWGZZX0JwZEdIRTdXQVplNVFSVk82ZVJIYk9MOXNfM2JBSWlTM0VxU0h1bU4ySk83b0hPYW
+
+**Extracted Business Opening/Closure Information**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| No qualifying business found | N/A | N/A | N/A | N/A | The article discusses shoppers queuing for a first look inside collectables stores. No specific store opening or closure is mentioned. | https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzNyTUN3SWtJM0l0TTREZmdDNmxBMllrdW9KNzlYdUd0aDVQZmwwT2N4V2Z4YXZLcHpRemtjYXVBcDZXZ183WjJnZDJKWFJ0ZXRQUUZkOG5weEhXMWVNYTN2T0xOWnozdXZhOVBmTi12TUt2amhER25oUTJqa1haVXM0STAxU1ltNnRQaUNvMGVRZ1VlVmNpZVRocE5ENUdTOTVHRmF1SmE1T0VveldtdEl1eEQ?oc=5 | 2026-11-28 05:10:37 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article describes time capsules buried around Toronto and when they will be opened. No specific retail or restaurant opening or closure is mentioned. | https://news.google.com/rss/articles/CBMiakFVX3lxTE96Um5Kc3c5VkVXY1BFd2M2UjFKNTVSR3FUeTlnQ05wVjlQOFdDMHpvWlpHRFVVRUtuY0lSZzdUMTllUXB6dzZoM3VUbGNaejlzbWRwbjAyU2U5UmdCWkJNVFpfWUc0YVBuNHc?oc=5 | 2026-11-28 05:04:57 |
+| Sprouts | Edgewater Commons plaza | Opening | Not specified | sets opening date | Sprouts announced it will open a new location at Edgewater Commons plaza. The article mentions the opening date will be set, but does not provide the specific date. | https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb0JiSjJjelNQYklkQjNxZ2dFdjExcFlmNi1NVmZHT1ZuZzJ3QkxTZURPRzhqQVBrdGI2VDZYUFNmT01ubTN1bW9YWHBNVEZhRGdxWFg4eDRBbW4yS2dFZnd1RUY0TmozamN5Y1RlMi14d3VSelJaOVpXdGJ4OHVFcDZPb3RCaldsNWJNLVRLd0RIc2RVS3pBUFZOV3JpUjN6QmExMmo3cUlNbGNTUnZNanEweXNXX0VROWQ0ckJEN0tZZEpJSkN5X3g4bXFfbmt5Q25ZejREdjFsLXkySDBrOWZpMFRQTkItbE4xNDBER0dOTEtCemVZ?oc=5 | 2026-11-28 04:18:00 |
+| Brandon’s Bistro | Miramar Town Center | Opening | Not specified | to Open | Brandon’s Bistro plans to open a new restaurant in the Miramar Town Center. The article does not specify the opening date. | https://news.google.com/rss/articles/CBMikwFBVV95cUxQbjViZk1QOGNjdzRwUUJyRHNkZk9QM1hnSXc2UjlBdXNmVGZKaElUdDFqcC1qUVZLbTYwZTBtTm9Pc0N5cjVRdnRENzdPYTB4OFhVWm4talpDV3drZGNoWHlkcU4xelJfRDNCVnlTeXFHX3FTVjlObkhXMjR0S2RjYTc1eVp0eWpCRHRnRTJMZldLdzg?oc=5 | 2026-11-28 04:04:45 |
+| Sergeant Keroro☆ Pop-Up Store | 19 Locations | Opening | December 7 | Opening December 7! | The Sergeant Keroro☆ Pop-Up Store will launch at 19 locations. The opening is scheduled for December 7. | https://news.google.com/rss/articles/CBMijAFBVV95cUxOWlhDMl9BQ1Jib1JZdHdXVT
+
+**Extracted Business Openings & Closures**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Bosso Ramen Tavern | Newtonville | Opening | Not specified | to Open | Bosso Ramen Tavern announced plans to open an all‑day cafe in Newtonville. The news was published on November 27 2026. | https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1hnV21mZXJHdkI0SERzZTNLem9idmQ5NlRtRW9rNTU4R1p5VHhIcElXcll0ampob1Y1RVEyVU1YSm9FQ3drbmNueVhtMlo3Z1RrVDBxWTZVbmI5aGRyRkZtWUFZRmNWSjZ6eThNa2JaaG5ROEJfa2p1ZDZJcXdadkVpcVpRLWhMcnBaTXRfa3FWTGpESGMtR3cyX1c0dUhrdGlKN3NBOVBEUHNUWGc?oc=5 | 2026-11-27 23:42:56 |
+| H Mart | Sacramento | Opening | Not specified | sets opening date | H Mart’s first Sacramento location has set an opening date, according to the article. The announcement appeared on November 27 2026. | https://news.google.com/rss/articles/CBMiZkFVX3lxTE05MERoakFCS2otbTE0YS1iTmNMQklOUl9xWVdkUWc1d2R4S3lMTjR5UVpubU83NldFN2c3WDFJNTl1d3F4UmJwaWdVdnBiejJlbVM2RmNYNDdYRTZNUDZCRUVXT0NqUdIBZkFVX3lxTE9kVHNjdVFBdGVRUlprX2hmRVhkUUttcElNY3JCa1Jid09ieFFHNXItWHAxSHFKekpHMVNscnhLaV9VdW85V2lPZU4ycnhwTmFQekYwcEpLTGRwVXBmN0hBbWc3ZVJodw?oc=5 | 2026-11-27 23:00:00 |
+| Soraya | Downtown Detroit | Closing | Not specified | to close | Soraya, a sushi spot in downtown Detroit, is slated to close. The closure notice was reported on November 27 2026. | https://news.google.com/rss/articles/CBMivwFBVV95cUxQTXBZQjg0R0VLUG1ncGRHX3hNSGJreXNvQWVLZGdzS1MwZG4xVXJWY3Y4UU5CbFE4Y2R1V1pqdW9DZUhNMThjU0loVTNINFFoOWI1bUltVXBTZGVhbkVjNEg0dXA2dm1RemJmbXpBZTlkTjJjNjRhWE13VDJKVDc2T2VmWnhHNDM4T2lKSU50N0wwRmpfV2NqRjFWX19TaFBlcTdFZnVWSUlLdm5jX1pQWnVhLXEtaktFVzRBdFB1cw?oc=5 | 2026-11-27 22:11:00 |
+| Livra Books | Address not specified | Opening | Dec. 6 | to Open | Livra Books will open a second location on Dec. 6. The article announcing the new store was published on November 27 2026. | https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDE4UVZ5QnlCWHBMM1VQSXNyRk9WejlyREVMVHVicnR0cnlSU1dHZTlCaVpaMmgyUTR3VFppclVGZnh3VzI2ZDgzdXY0bF9qVG1VTHVReUVpRjFPb2wwZ24ycFIwQ0E1NEZSd2VwZ0h2WTV0a2JrVVVzbmptaGE3WEdFTU9zZTNDN25PS0JPOA?oc=5 | 2026-11-27 21:14:03 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article announces that nominations are open for the 2027 Fraser Valley Cultural Diversity Awards and does not mention any business opening or closure. | https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHV0czhCQUlYdEFXeHVCbUhaSVlpOG5iRTBieHBEZXBWcjY2bU55c0FpbkhJbkJBVkFrMzdubUhJSzdPSWNBb05NVzVSUUtzNF9DUTN6bjlZX3d6THZWbTNoZnhkaVZCSDJOc0RLVG9WRzVpLW16eXMzLTExZTI2RlF5dkxDUXVucTZTYzVObGd0b3Rldmppb0tyZ1U0ZE5LNVlN?oc=5 | 2026-11-27 21:03:44 |
+
+---
+
+**Non-working or unusable articles List:**  
+None
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| Fitness Store by Bella & Co. | Frisco Rail District | Opening | Not specified | Opens | Fitness Store by Bella & Co. is opening in the Frisco Rail District. The article announces the new fitness store opening. | https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3pBUFNKVFE5OVdpb2dRbTB5aGdaZlpGLVZOOGxlM1V6MFJKQ1FXSUdxRUZIcjRLc0VuTGdzVTVicWUxbkE1eDRRRTBFdndac3JPLTVUTlRwOG0wLVFyS180THQxNDQyNGtyanlWOUNzNzk5emtsYnl5NE9xdFNtZG5hZ0F0Z1ptZGtkcGh0S05nVDhpbHR0Q19mMzNOU1JNckNJNExkZFFqRjBhMmV3dVo1cWZvbGc?oc=5 | 2026-11-27 19:22:36 |
+| Aldi | Address not specified | Opening | Not specified | will reopen | Aldi confirms that its closed store with a rat infestation will reopen. The article reports the planned reopening date is not provided. | https://news.google.com/rss/articles/CBMingFBVV95cUxOY0pVeFZOU2FPWm4wUEpYRTdjckM3Yzc1anNXZi1HcXp1WEF5UUxVMUNMcWRnajFCYktlcFNLYWRVNmxNa090Y3pMb0I2V0plckdRTVZkbVhVMHhRSktsY0Zub0RpdWpRX1JSY2ZQOWJ4MVV3d3VOU3RRb3ZEVmQ3NTFsd3NpMXplUkZYTmFadHFLMl8wLXU5LUYtNThyZw?oc=5 | 2026-11-27 19:18:00 |
+| Dillard's | Boynton Beach Clearance Center | Closing | Not specified | to Close | Dillard's plans to close its Boynton Beach Clearance Center. The article notes the closure details without a specific date. | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmNZQjl3QXlmNFV5NUp3V25fM0hqRHJVbmZ4MWFjeTZkVzNqc3dNNnFwNXBVYXFta2xDRW5EM040ZkhpMHFOSkdNY2kzMEVHdlFKWFAwYVl3dFc0Zk9Qczk5Yzc5bWVnZ2s0bkNnekx0QTJHRklhQWcxRjlsWTdFYTAyMUhQQmMtZk95T0Fzc2QzTGRjb0xiUm1jcGNBRjkxYTRQYkRYSVpzUQ?oc=5 | 2026-11-27 18:48:09 |
+| New Vancouver Kebab Spot | Vancouver | Closing | Not specified | Shut Down | A new Vancouver kebab spot was shut down by health inspectors after one week of opening. The article reports the closure but does not give a specific date. | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KRHp6TGZ4Wkk1bmtDV0RyTHJ4ZEJoN3NmU0wyYjZYMGpzMV9aWmVnUWYwZTREcFU2MnlFTjdDWjRoUU4xcTY2TGN1NGJtcmpQOWhXcGZxSExFaGl5QmpKempRbjk2U00?oc=5 | 2026-11-27 18:45:00 |
+| Beloved Toronto burger spot | Calgary | Opening | Not specified | to open | A beloved Toronto burger spot is set to open a brand‑new location in Calgary. The article announces the upcoming opening without providing a date. | https
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2xIeU5vWmJLaGRNMzJMOTQ2ejBYNlZoXzVaTWhnZ1FIcGZ3X2kyRGlYQ2RfTFczeDd6LTB2RnJyY1RpVDhYWVg5OVF4X2xWZ21BM2R5MEVHVHJQVVhnWXdQXzV1N2pCS0QtaDJCYWl4Q251blZGcXJLeG13b2xMMGpMbXVSMExwQURBRmJHNHlEVmI5cHU00gGwAUFVX3lxTE9HZ0t0akEyVGZPZF8teExtR0dNRW04aHRrMnR1NVA5YW5pVS02YU1pUVNoZmpFLVNtTWZVRnozbnJ5NWlaX0ZvWVpQeDBmVmkzWW1yNmNkMkZ1RmhNSE9VbEZXUldXNFJWYWZQaERubXNTblFqb0doSW54bEJrTkpJMDVjcWtwWG9ZYm9qSEZQRnBkbEVqVDhvaEdOdFQ4SldFTTJxdFpHNHQwdldQYzVD?oc=5 | N/A | N/A | N/A | N/A | N/A |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMieEFVX3lxTE5senFkWWVHdGQwTmM2YzN2b1BQcUhsZ0RqRGxoRFV4RmhkR3N4OFVIR2ZuVzMyZWNsYno2Q1F4aXl5cUFwSDRPYW11OC1HZ0p3UXU2R2dKc1YwN3N0N3V3VUN2dUVHbGxDbnpxRnRNbjBBSDVEWHdwaA?oc=5 | N/A | N/A | N/A | N/A | N/A |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiigFBVV95cUxPWDRETHg3ZXZ6b05zNlJ0QjVLZm5KaDExb2xIQUN2ZHBvUTFva3ZjUzhFbnUwSFA4eGhNNjRzb0JMZFZqMVBLMGNVNm9DWnptOUdKUjBzVmlySzF6VzJTZDJNWURmS19pVVJ5N3U5Zkdsa2FpTUxLX3Fld0tXV3kyN2ttUjl1d3F6ZVE?oc=5 | N/A | N/A | N/A | N/A | N/A |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMirAFBVV95cUxNZktsdlBEUHZIZGJTYXZkVnZuenVTWVhRd1hzeEpDakVOQ3pLOW5hTzA4OVZZRVZWS1JLTmNhM3VwRVJKeVFWZXJvV0RmeF8zSzV4ZzBuRTdwam1UMFh6VUdSOUF5NUxUSkdleTQxS3JPVlgxLU1lWDBQMFdKX3Rlc1Iwd3Q1NlAyRS13RUFkWE9sQ3htOHBLUjJFM09fZmNIcThQMURqUjRtNEtY?oc=5 | N/A | N/A | N/A | N/A | N/A |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHV1U0E2MjVERjBqUGhOMC1rV0lyTjFYNVB6VFA5T3p5am91ckxTYmQ3ME9mSEhnWlF0YUYzZUdYSGxTMG5iU25BRWZvcjJuREZsa0JfREROLVlyc0JXR0hRNEo4a0xNTE5CU2VaQVc4QTVJd0lKN3lzckF4RWkyMDhrN2FZeWZWTElKVA?oc=5 | N/A | N/A | N/A | N/A | N/A |
+| Post Oak Barbecue | Denver (address not specified) | Opening | Not specified | to Open | Post Oak Barbecue plans to open a second location in Denver. The announcement indicates an upcoming expansion of the brand. | https://news.google.com/rss/articles/CBMilwFBVV95cUxQdEJtZVhlOXhLcFBuNWlEMGVNMURDb0VvcTJYT3ByT3d4dGFGcDB1UDJqVUtqNWRPdUZucksxd1dQeXdTUDF6RzNKTEVBd0VTdWpyZ0l4LXN0dTV4aGE0eEt0U1RaMTFieHlOanNpRWttV2NIaGxBQml0UENyQ2RwZG1ya0Vaem4tXzRkWGdXakxrTUlLckZ3?oc=5 | 2026-11-27 18:28:21 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikAFBVV95cUxQUDNhM3JPR1RhTmlWbjcxZmxEak5fS1dmWDAzWDJianVQOXZWeWVWWUl4dktKb3FHbi1KaHp1dmhBZmpXX2FWQ3pGOHVZS0ZKSzJsRHRrdzVpeF9KaFZwZXVhbnZTYW9EczhiQW1icUJmeGZLd2psaXBBTnpTR2JlYzhDNEZrSFFRZHl3aTQ3NmE?oc=5 | 2026-11-27 18:21:26 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk9FSE1WU1NwODB1SWtMX3hXZTZhNm4zRHYwVkFucGw5X1lYcFVsSkh5dWpKN2dGWXRMYmFDVjJxMlo3Q1lOZ0Zfd0pWZ1dDMDMyQW45bnNPOENvQzVDSmhqb2paajcwMWJFYzNJMVNUeGpLTHk4N3lVZjQxV0Nnb0ZXdXlqT2YzYU01LTZTWjUzNU5LTkRXa3FoUkkzSUphTVVPMkZkTVVhVEh3eGfSAcMBQVVfeXFMTXNwRi16cXozM00tWElodGpPQURhbUdJWTJ2cEtGbVN3SndtWk05OWdFcHZ6eno4djdfNTJENndyRWZZZXdTOWRQVVJmOGhHakZVX1BRcXpLenJLdGtCTGJjck5JQTl6N1otUXVfaXBhemc4cXVGLUxYQUFIR3BQNnVOZm92SXF5SFBfWkROSEY1Y0JLY3ZZbDlqZ2VOTGU2QzhCNEF1QXdncUZCUkFZZm81SDZ6NnpjcHM0SVI0eGV0cnRB?oc=5 | 2026-11-27 18:20:28 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjVMZmZLTW5lRzFyUDZxVGs4Y25VRE9fV3dEWHlNdE9ZODFVWjZtTEx5UDJmR2dwSk9vb1BNempWcTNkV2ZBdlk4eHRodXVJaXB2cExBUVBtZlRBeGlMSV83VUUtNWVLeWRRNV9PZnYxdFRXT0FRNk5UTm1fMkw1YTJJZjZqb00zU3RlYmIxdW0?oc=5 | 2026-11-27 17:52:32 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbTBNTFJPbF9hTlduMHcwaUVuX01CZGM4R0RYbm5ZemFPR2o0TGhnRjFFRGxVay1lT3p1NU9yaWI2MDdSa1dFWHFqOUk3dFhDZFFlWngyRXFsdWh0RXhnRk1WOVpJRTVjblAwWHhKSWdsZDFUNEs2WA?oc=5 | 2026-11-27 17:05:14 |
 
 ---
 
-**Non-working or unusable articles List:**
-- Article 36 — Service unavailable / could not fetch article
-- Article 37 — Service unavailable / could not fetch article
-- Article 38 — Service unavailable / could not fetch article
-- Article 39 — Service unavailable / could not fetch article
-- Article 40 — Service unavailable / could not fetch article
+**Non-working or unusable articles List:**  
+None
 
-**Extracted Data**
+**Extracted Business Openings/Closures**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijwFBVV95cUxPOFE0WXNidU5YQWpfbzJlQ2Mwc3M1bHM2dkhVc3ozaTF3cWhXLXY0Sl9Ma3M0VFRjdVV2VHNpbUlYNFpfQS1kcXNKUzFjeHBETGZtS29ZbldMRVNVaklJelV2cVFBWE5JRGoyU1duVW9rbGZDdVo3OFNEZWV3WndxUmlVQnQtNWsyOHlrczVqZw?oc=5 | 2026-11-27 16:30:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMic0FVX3lxTE84V1BvUFplRjFzN1U2WmpCTFFZeXZVd1h1ZnNFVzM2NEVrQXE5b3dNaGhETWRsU19BNVJXQ1E1N3d2c2hmRmI1MFFUNGxGSXZQS0l1TEg3UU51cW85Q0Z1RzBKc2RvSXJoN1RSYTZ4cF9FZ1XSAXNBVV95cUxQeGZKRjVWRWxwVTV1Yk1rdmV2OHpqa21rS0Y4TkowN294Y3VibXRrQjZRTFRRZ0xmSllKaGFUNDVJMTQyZm04Ym82VUhrMllJellUOHU3LWREWjRIUGF4MW05ampreDBKY3pfUHpmNjE5OTlJ?oc=5 | 2026-11-27 16:14:33 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUm9lNVpINVFWSC1SME8xVkdvRFROQkVNNjVPUEQ3MFNZZ2tibDdob1JMRGtPWXUwSjREQ3RfNkNFZ1J0RDlOMmRfUm1Xc0Q5bjd5M19SaGJtOVZWdzhUcVBFajJzYmxoekF1U3RQUGdpUTZyaU9rT2l1TEY1bk9qWmVfSDl6WjlpOHdvMEJfaWM4bngtOG5OcmxYQmNKWjBMMDM3SXlzLUF1Z2xRSENBX1NIS1FJcUk4ZDB3?oc=5 | 2026-11-27 16:01:21 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMieEFVX3lxTE9ocVhPUXM0SVJSMlU3QTZKM1JhV2FNUk9fOUlOWUJuUURsUTVTUGpPVWo5czBxWU5VbEVsVm5aa0E1SVI2MXRVTWRiYWNtdG8yUGNjUVJZS3BEdUphQjU3NWwyUkZEbkM0NWMtVlB2cEVvWnp4eHlmYQ?oc=5 | 2026-11-27 15:55:57 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxQWC1CRXJsRXc4Mi1jWHpOcUQ1QXdwdHBSZm0ySmw0Rm92M0s5MkJGTzlZUTRPMHJPSElrRldwazZ0Nnd1RXQ0aUNEOElsS3lKbGFKZFpmLUJ3MUI2ZHFuemlLNVktWFIzMFlKMXBPbjFtOWdCTEhwWkEtbFVNNS1HMHlYRHV2Z0kxdEx6bHM1RzE3TEdxZi1R?oc=5 | 2026-11-27 15:00:00 |
+| Culver’s | Sugarcreek Twp. | Opening | Monday | to open Monday | Culver’s is planning to open a new location in Sugarcreek Township. The opening is scheduled for Monday. | https://news.google.com/rss/articles/CBMilAFBVV95cUxOWm9kalM1UjlOWG1FTkpMeUg1bk5VdEFtcFpCMDZCNWdTVWttanh4azlFb25OWFVldkVkOVlFSXZMQXpoVDdfaWJ4VE5MaFJkV2VtQ1ZkeDBTYml3WXhCSDZpaTM1Nnd1M29SSXZya3ZiMkcxMXFMV1NuNjRjYTNFVzBXUGw5UC1icTZ3NHlzNko0ZUJn?oc=5 | 2026-11-27 16:55:32 |
+| Nigel’s Bananas | New Braunfels | Opening | Spring 2027 | targets Spring 2027 Opening | Nigel’s Bananas aims to open a new store in New Braunfels. The target opening period is Spring 2027. | https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDJMaUQyWDdEbUJHWmFjblhBc1pKeGxGbWNIWnNBWE83SjVQZEJrRVBvdVdpTDFUa2x1U09DVHk1VmxNS1hRdTVwRmpRaGtUTDkwWHJKUDk3VFpkaHl6VFhSeXFhallDNHhMLVZsZ013U1BuQ2RmQ2NacXRkaENHQlJ3M2s0ZHdTLURJZ0NOS015b1Aza1NZNzg3SU0wb1RVRnJVQnZfQQ?oc=5 | 2026-11-27 15:51:42 |
+| Legacy Gyros | Westroads Mall | Opening | Not specified | Plans Second Location | Legacy Gyros plans to open a second location at Westroads Mall. No specific opening date is provided. | https://news.google.com/rss/articles/CBMimgFBVV95cUxQcWhMWFZsX0hSdWpETkR0bWhDcGJNZEd0UWE5MFZ3Zkx5ZmZVaGZCWlZsaFVYeHFvNWtCd1RtVElRUjVZOTRvdFk2SGpnX1htRVozOHlTVmFqZ0x2SUE3SERfZzRJSmVSN0ZyaGJZNlpQVksxTjBCQWg3S1pGMnZkUWpweUlmUFJyYnh2LWVIODN5bk1hTnFDQ0FB?oc=5 | 2026-11-27 15:48:42 |
+| Comic Shop Chain | North Carolina | Opening | Not specified | Opens | A comic shop chain is opening two new stores in North Carolina. The article does not give exact locations or dates. | https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2tKVVNOaHZpcC1mWkV1TUZSaWZGaDRJUzVaOU12d0dwU2hpWFpUXzdtWVg5UzAzeFh3VExWSEdTcFRHWWxLLWl2UDdFcDd5TWFJelpUVjBDbjFZZGdJQ3kxOC1QakUx
 
----
-
-**Non-working or unusable articles List:**
-- Article 41 — Reason: text missing / could not fetch article (503 Service Unavailable)  
-- Article 42 — Reason: text missing / could not fetch article (503 Service Unavailable)  
-- Article 43 — Reason: text missing / could not fetch article (503 Service Unavailable)  
-- Article 44 — Reason: text missing / could not fetch article (503 Service Unavailable)  
-- Article 45 — Reason: text missing / could not fetch article (503 Service Unavailable)  
-
-**Extracted Data**
+**Extracted Business Opening/Closing Information**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi9wFBVV95cUxNelNIeEpqWHF4dTFqV0pKVVYtbW84d3RQZmYydjdMSWEzdmp5dHBTSVBwMEdUT3NLUzJ4aElVMWZ0c1hsR3lBNXR6QW9aT3ROQmc4amxYb0NpR0JYZVlaZ2J5X2NSRlFsMmF4a2lLQVEyME5Jbm5ldVpHV0QzcDQ4YUxGNEF5YkZKSkdCSHNUZml1UmlIWWpRNk5JQjE2NDVUT0IwZkpYZldKUEpOR3JqV09UZHAxLU1UcHZodVV0TXpBTVNTaHdFXzIxX1lQLVNaVHdsUVNXRlJERGExQ25uQW9yaXBTUDJ4SEg1aDNETml0QkNFY2sw0gH3AUFVX3lxTE16U0h4SmpYcXh1MWpXSkpVVi1tbzh3dFBmZjJ2N0xJYTN2anl0cFNJUHAwR1RPc0tTMnhoSVUxZnRzWGxHeUE1dHpBb1pPdE5CZzhqbFhvQ2lHQlhlWVpnYnlfY1JGUWwyYXhraUtBUTIwTklubmV1WkdXRDNwNDhhTEY0QXliRkpKR0JIc1RmaXVSaUhZalE2TklCMTY0NVRPQjBmSlhmV0pQSk5HcmpXT1RkcDEtTVRwdmh1VXRNekFNU1Nod0VfMjFfWVAtU1pUd2xRU1dGUkREYTFDbm5Bb3JpcFNQMnhISDVoM0ROaXRCQ0VjazA?oc=5 | N/A | N/A | N/A | N/A | N/A | 2026-11-27 13:30:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGlBQXpIdFJwRDk2WTVQYndlbTVjTHdWclRZbWd6V3BManE5dmVLbFk1dENrSnVVX2JTVGpYbVozTVJOQnpOV3ZXUTZESFdsLVJ0QVRfVUtCNlF0Z2F3cl9CeS1DM3F4SUVRNENzZl9tU0VJNFJVdTJoRWxKZFNGRE83RDV0NU1lY1VpWG55ZDdkekJJc3lWdTdUX2Qxb1BjU2VQWmJSOUx4ZHZvd1VF?oc=5 | N/A | N/A | N/A | N/A | N/A | 2026-11-27 13:17:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUM2MnUyamN5V1FLM1Z6WEQ4eWRISnZ4R2hrdDQ2LUtPVk1nNkNfTTBXNnN1WkJkaWlzU2ZCZlF5YmwwR3J3N2xjdVdOcW1TbXNKQW5mTkFTekFTWDRCNmJIQVdTeUc2ZEtCdHBGdTZ1bFJkQXFlSGRneXdicjdJUXhUc3N4T2h0dWx5NDBVcDV4c19RcmNENkV4My1BWUFyQVZIbG1EX1h3VFliSkNMdE5RN2FPdm9wYVBr?oc=5 | N/A | N/A | N/A | N/A | N/A | 2026-11-27 13:13:41 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinwFBVV95cUxPRDhMOTNadWFqT3REZ200dW1lWEFTRnNVa2Zfb2RPalhfS3ZvTWRzYTZGZFg3blhUQ0tCT1B1N2JHVXdOOENGNm1hMkExWHpnYzNrcTNuYWpaUGVrMFR4U0VaQUZNdzE3Si1SOXlCazdKTDJ3ZEJGSm01RjhnUDVDdWlRWHZSTXItZUdGdFROT05WTGxYOGNId2MwaTJBTlU?oc=5 | N/A | N/A | N/A | N/A | N/A | 2026-11-27 12:28:26 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFZzRXQxdE1wMFNnME5odlZpbHRwcGxNbzdDSWh0eXZxU0JLMVROQ2VxY1k4MWV5UFkyaDJ4UjduV0hwYi1ob2Q2QUhONkJxaDVDVDVHSXg1b290VW9BaTUtSXF0NGRZMHI1Z0JnU1gzN3lZWHVudHRRUXBSMHZYOGhvZGNXYWVmWHJfNzFvX3Mtc2JRV1Y0Y2FQUmw?oc=5 | N/A | N/A | N/A | N/A | N/A | 2026-11-27 12:17:36 |
+| Newport TG Jones | Address not specified | Closing | Not specified | launching closing down sale as store prepares to shut | Newport TG Jones is launching a closing down sale. The store is preparing to shut. | https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUFPWWdvNVBOdC1nSjFGOE1RUXpzX19UOTJyWGNOdV90V3Iwb1JjSVA5R3R1YnpRRG1tMzU4VnNPT0NVRUJKQ3BxX2xlanVNbkVaM2EtLXdSdWhpd25wVEVncmRaZGUyWjEtSzRLZzQ1d2lrT2wxMkxaZFpQN0tZbkRPelRROGhMTjYtUnA5MUhuYmFvMkhLag?oc=5 | 2026-11-27 14:38:41 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmdpLTR0VWNJalhrYnB2dnRGYU5pSXU1aFIxSzdjRDU5VXdpTVVkRTlvMWd3WlJ6QTFneEFSakVURDY0cjl2cmxFUGRyYUo5MFlPaC1fdnFXQzkta3FmdDZYYjZrZ2JVc2RmLWluVWRlbGJINGFZSFVMU1pyaXJ6R21sTjJsMktqZU9xSWJ1Q3I2Z0RhMWJfQ3ZFWm83bjlDR01DenVlQnQxaG9lNHc?oc=5 | 2026-11-27 14:12:00 |
+| Smyk | Galeria Przymorze | Opening | Not specified | opens | Smyk has opened a new store in Galeria Przymorze. The opening expands Smyk's presence. | https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUFnRV9YbHpRcGRwV29tNlJseVItRU54Qks5cUh6QzRTellKU3RvYVhMYjg3QUppTUd2cnBsS2lpajhhOEVnOFlISmF1cFkxXy0xOGFZR2RMeGFVNVlPNVJZRDY2ZmNKS0VLNUllQWhpLU1jRkpRNTU1TC11U3JDMGhR?oc=5 | 2026-11-27 14:06:27 |
+| Taos Ski Valley | Address not specified | Opening | Not specified | celebrates opening day | Taos Ski Valley celebrated its opening day with new season offerings. The event marks the start of the ski season. | https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmtxZTdDNGNFSUppQTNwU0pXem1YSkU4TV8zY2xPaC1jMXZFd0JZWllJVkNTOVRoU0dEandPX3g3cG1WbDJYMW44Y0FtenZiSEV3RTdVUUluZ3g2NGs0LVpuTmNHU2ZpVzBqbXFvSkhJS1BRVEpEQW9EekJKdHZXc3dYR3JialQtdWVJcXZ1MW9RTDd0NlVZa1MxTFNjd0IzVERseFRoR2NUUdIBqgFBVV95cUxNYmtxZTdDNGNFSUppQTNwU0pXem1YSkU4TV8zY2xPaC1jMXZFd0JZWllJVkNTOVRoU0dEandPX3g3cG1WbDJYMW44Y0FtenZiSEV3RTdVUUluZ3g2NGs0LVpuTmNHU2ZpVzBqbXFvSkhJS1BRVEpEQW9EekJKdHZXc
 
----
-
-**Non-working or unusable articles List:**
-- Article 46 — Reason: 503 Server Error: Service Unavailable
-- Article 47 — Reason: 503 Server Error: Service Unavailable
-- Article 48 — Reason: 503 Server Error: Service Unavailable
-- Article 49 — Reason: 503 Server Error: Service Unavailable
-- Article 50 — Reason: 503 Server Error: Service Unavailable
-
-**Extracted Data**
+**Extracted Business Events**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivwFBVV95cUxOc1BSZ0tlaG1YMmgtN1BmenFmLUIyZTJRd1pIbkZ5VklwSV81MlFiamhsTHJnbUxzUTQ3aEJ3Vk1OMzNtczJhZkswZWIzblpHWjRSSmtkOEV3eExDQzNSWFZ4NlpDc2VjOWVMeU94M21qRUNvR1pMSEdleGdaVWlEUmItckpWWEJCVnk1dVVObzBYenJ0WFUyZk9tVVRBcWdiYmZNVmJFTm1qLUZNWHNGenNadC1vSEJqVHdnSElGdw?oc=5 | 2026-11-27 12:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMingFBVV95cUxNb0JHWE5QbGlrTUctU0xJblh4a0djY3BLdkRwNF91d3NVRG11S2VDRmJKQVJydHpjaTE0cElfYl9kcmRmQUJTUDhQQnBPOEFoMDhqLVVxTUU1NFd0eWw4MmdZTXhKTmkyb1RaMFBIODZDSWFoT2xxVFZLdmZTdDVsNHJxeFdkQldGbkhEU2tsWjRBTWxQZnl1WFVNU3ZxUQ?oc=5 | 2026-11-27 11:30:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitAFBVV95cUxPdndVaV9HS2hkejFlLVdMaU9RWmFRWnFpcWVpM3J3cF9QLXVfcVd3WXVyRkhpNzBtSjNnRWNvTUFwdUh0U0Nxazl0anpRX3B1T3hVZTF2c29tRHBDYjlyV3c3bVluZHg0d21HVXB5TUxVSXM2MEpQOE44REd5M3FZSVhYQ0NzY0FzLTIxWGNIQ2kzUHpGclltNU94OUpvX2NNUXRhMGdxNEtyS2tjdm94M1NjanY?oc=5 | 2026-11-27 11:25:55 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifkFVX3lxTE1xX1FIaVp2RjJRSjU0WHFoSFNpS090UmU2RnpYSzNfSWZ0NG8ySWtONGNoNktxZk9sR2tvcFVHYUx5b0lUNDZoTnpKNHFhYUU5X1RNNVFuN3FYX0pRU21Sb3BEbFN5SzdsZlhZcDRqMkZCOW9MUjQ4QnFnMHl
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVYzTUFOMHBtNUJFQnBsSDVRVGdTZVNCVW8tM3ZxQkFzcHgyU05qdGh6bEM0ZlVVUDMyaC1jaVVobmlEWkxVcTJZaGVyU2dLRlFMdkRiMV9nZFRjZk12bWtHYjFEME94aFFVek1MU0VrRFJhT1hfSlJMS3A5VTRCRkFqYmRRaEFZNHJFZ2NobTRtQjVmY1FMRDFUY0tlUjRlc0N0NFcwU1JVbXNSNzBB?oc=5 | 2026-11-27 11:10:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2d0dVJiQW8zODdOeWxsdjQ4Vjl1Y2E2cndQNGJFZVlyWmF6eFlUUWFVN3ZlNFkySURjVlhyT0FjbHg3dmM1dXFBU3hnc2ZDZWN3TVZXb3kySUdIdDRfSEF1Z1pWaEl3ak5DRGlZZ1BhTUdteUxPdHNwT0R4dlZUMXJfZG02cHdxRGczUXpRb2NzdFdkUnl4RFpORXFfNjV1Y2lHbUN4OTE?oc=5 | 2026-11-27 11:10:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMid0FVX3lxTFBrTndTYUwxSGJUQnVtTjBsbTNKRDJEa3JXQ21OLWpxUGpSLVJCLVAweUl3RGRBaDNUVlRNS0o5dTRsWFBTRUhvcnJaWlItcUw1WVkwMVJUbG9Hb3owMTN4RmV2SENueWtjYkxjVzY3eUY3ektFcEhz?oc=5 | 2026-11-27 11:09:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXUzU2pPQXlQOFRMQW1waHlpM0FaajY3a3JoQktRQ0xkYklmMXNscWQ4b0JVRUVHT29JNWxRcHZfYXI4NE51aHo4MU1yc1JhbWt4MjZhaDRuT29oRlRUSk14YVNtZDV2WnB2SkkyOUU1VUMwTVF5d0h0bVNxaFhSSWUyaw?oc=5 | 2026-11-27 10:57:01 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifEFVX3lxTE9URXhkUUpVdzFvcUl6QS1LbzJJTHNidDVRdU5rSjVic29hdjlvZEVhc3c0cmZsRUZPM1FEUW5DTmFXRlZ1TEN0SWtPczU2SzZYM3ZIbjNtRXFHejVKQkVEa3pJSkNCcFdFT0wybF9QVmZSZl92Y3EzcEhJV0vSAXxBVV95cUxNbGdIVm9xWFN3aG5sbXIwTUtacE1nRXBxQzZaV2RleUk2LUtpTEVuaVdIUDQ0anlJYjFJdHktTkpsM3ZucUtFOGNNMTFUYnZqLV95SmhXX1g5eldnTVhuU0xvcWI0NGY5VFE0clByUFp6RU5tU2lyNnBzeEJz?oc=5 | 2026-11-27 10:00:00 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 56 — Reason: 503 Server Error: Service Unavailable  
-- Article 57 — Reason: 503 Server Error: Service Unavailable  
-- Article 58 — Reason: 503 Server Error: Service Unavailable  
-- Article 59 — Reason: 503 Server Error: Service Unavailable  
-- Article 60 — Reason: 503 Server Error: Service Unavailable  
-
-**Extracted Data**
+| Nudie Glow | Address not specified | remodel | Not specified | installed | ATDC installed a folding closure door at Nudie Glow. The article reports the installation of the door. | https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelpTc3MxRUJNYms1X215U0tFZ0FhQkpoWGZYRG4wZ2drY3cyWUtJQTBpYzEwZHN0ZDhmYmRWanFsUUhXbTBPcldYOFdvaDBVUWhYWHRjMHpLdEhUWUFkSkFiZEhZRm8zci1kMTlDRWJVQW55T1pOTzRoOFluVXdLdG1RMXFVN01jSW14c2N6YzdaUFNBaGd6QWRxQ3VFV2tsMHppQkFGQk81YldmSEY1Q2x0bFJTSGZDWFE3S2dfcEJrbnloY0c1SW81SzFUejZEVThSWmVB?oc=5 | 2026-11-27 11:14:06 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article discusses The Children’s Place looking to sell 24 New Jersey store leases amid bankruptcy, but does not report an opening, closing, or remodel event. | https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSWFFVVA1bWVXVVdVaDJUN1AtSVpGaEswWlVhMlBrdWpBVkpvYUk2TTBYQmItelRjd0pWbXc1dHBwODRqa05STXF6cTNDejc0ekF0VmcxRHNBV29WTVJnS3Q2bkdBRUtMQWlKMjd5aXdmckFwN0xvYUdOYlFVbGNsVzZOVXJuZGhNYUhsWTVjTjV5bTdieGxudzNTY216cWc0eFQzZ2JWVVQxZzM5SXBxWnhjTDkxMVVJYlY3d3VETFdHazVORjY5Z3piZDUtT3BReTRpOQ?oc=5 | 2026-11-27 10:58:00 |
+| Coolblue | Apeldoorn | Opening | Not specified | opens | Coolblue opens its 44th retail store in Apeldoorn. The article announces the new store opening. | https://news.google.com/rss/articles/CBMilwFBVV95cUxNbHhRWFExOHVXVkV4d0lxNjFSb3dRTnpPcGpCdVprRS01UUh3SXB2akhjNTlnTTFLU0l5eVVfTzloM3RpSy1JeElzNXRsM0N0NWpNZXBjanJldVpEWU40am45MlJya25aM2UyZm1GTTZxeXoxdWl5aXQ1ZDFPRkQ2QUJqMlNsb0lLSmMyS3FVMWdlaXR2SXp3?oc=5 | 2026-11-27 10:05:56 |
+| Lidl | Address not specified | Opening | Not specified | set to open | Lidl set to open 36 stores in the next 90 days. The article outlines the planned rollout of new locations. | https://news.google.com/rss/articles/CBMimwFBVV95cUxONWt6TUhTVmllNGpHN1c2UHBHQ2x6R0tMWW52alh6YVpHWmdoaUZZQW5HUEgwcWFEYWphWmpMV0hlczJHbE9tZzBQWVFFMXd0U3hXT25yNnNqMFdHMTRqa3FvSWhYejRHNXpSc0JpQ2lUaTNOeDd4dkw4OTdQdjVGNU9uanQ1aGZpb3hURFB1OWZqWlY2S0ZCY3RENA?oc=5 | 2026-11-27 09:58:36 |
+| No qualifying business found | N/A | N/A | N/A | N/A | The article asks whether Dunkin’ is open on Black Friday 2026 and provides information for customers, but it does not report a new opening, closure, or remodel. | https://news.google.com/rss/articles/CBMiqAF
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifEFVX3lxTE1sZ0hWb3FYU3dobmxtcjBNS1pwTWdFcHFDNlpXZGV5STYtS2lMRW5pV0hQNDRqeUliMUl0eS1OSmwzdm5xS0U4Y00xMVRidmotX3lKaFdfWDl6V2dNWG5TTG9xYjQ0ZjlUUTRyUHJQWnpFTm1TaXI2cHN4QnPSAXxBVV95cUxNbGdIVm9xWFN3aG5sbXIwTUtacE1nRXBxQzZaV2RleUk2LUtpTEVuaVdIUDQ0anlJYjFJdHktTkpsM3ZucUtFOGNNMTFUYnZqLV95SmhXX1g5eldnTVhuU0xvcWI0NGY5VFE0clByUFp6RU5tU2lyNnBzeEJz?oc=5 | 2026-11-27 10:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQam43QjF1akJwdW5lM2lvVDk1eU9ZZXZSYTUwbk9yWTFTLW53eHl1TGVJOTdXdE05eWRnMkhfTUZ6TFdrc1JJZERUQThNVDFlTEtQRGtibjIzZExySUpwb0ZISnNEVmQtRkdTRG9JcGpRbWhibG0xT0FwOVVtNTFzdzJ1SHZTSndjd0hxczFvVGplYURBV2RqbmZnMHFSMHIwSzhzTGJjV0RraHo5N0x6YlRhUG9ZSHdFQzdsT0F3Sks?oc=5 | 2026-11-27 09:03:35 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi2AFBVV95cUxObHI5UEtQTnlsd3F1Y3F3MU9uVzFVNExqcVpEOHlxd2ZqSlcwM3pnUWx1MUQ1LURTa1AzeWJhV1liWXloMVN6aFlZei1ZSVl0WFVaV21MV0ZYZ1Z1ZzJWMmV3OERUR3hFUUR4czBDN1hmRFBKZmxXNnlvcmZOR3lHTndmaFBBdG5KTnlMWlJjX0ZCdzJNd29FS3lndVAyNU1qYnVWNEZySEtuTU5LaUwtTDdPX3V0a3Y3bHZRZVk2OW81aFBfX0VrSUFJT2lUQTdlYnpCU3VxWGE?oc=5 | 2026-11-27 09:02:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTdMQ0NkNjJBTWNNWkRGTmltOGVwb2VRMFY3aTdKelBUZXU5eXE2Nk1UYXVIZUxucWx4cmxOQTRsMEFxcUZBMGNMcnBzdEhWN3lYbXJnQW1LTVB1Ny1jaC1hMDcwRUkyQl82OW9NQ3YxNmtaczlaOUZRVl8xdUp5MVBpMFVfWVlXblJBa1lwMUxMdGdldUhlM0ZTdWxhaWVkTlpwLUVLLUFLZjFNSEFxbVplVQ?oc=5 | 2026-11-27 07:54:47 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ25OazdsUmhPMVhDVk9XVVFOX0dROTdlYXpKaFl3ZWk2eW02aGIzSFJZbXlHeElGTTBHM2dZTVhEbVUwc0dzbGcwZjRKVVI3Yk90Z3F0MEZPTklWc2JwejBCQ2JhYWNWNkZrcVZaNXhmQ1FwMWdhSi1EazRFSDZocjlVTDNsdGJ2dXNYSldwNktrekJ1bTIxT29FMlhiTmhzd3RDOFJNbXh6QWdMQkpZOVpuX0IxMVU?oc=5 | 2026-11-27 07:24:28 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXQzVzRsVjBKVTc3ZWlhUm5nMGNJZjhRdmRMVnBIOVV4Wnp3cEF6c05yS0xucWxhTlZ3N051d21Hc2Y4NjVEQVdneWx3dzdjQTZ5UjZBV015SklHajVUWjAtazVLZHJKelExQlhYTXBfZlNQTTNkemUzdVUtSm5MNC0tYVJRa0xBMlZhWFJ6a3J3QWp0Tm11dkt2SEpfZjZTMlNab0ZJRUNGOU9SZzlxTA?oc=5 | 2026-11-27 08:25:46 |
+| Lidl | Address not specified | Opening | Not specified | to open | Lidl plans to open 36 stores within 90 days. The expansion will create more than 1,350 jobs. | https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1JHamwwNGNRZkpkU2VSYzI0aTdaR1M4ZmhoWm1WUFFQbTFGckRTOHo0VFdEOVFoZHdzV3oyNEZJMGhBUndkZk9uZzVSQ3Z1bzJYRTUtZGk0MEFLZzltbzc2YjZpUVFBdTdyRTNBV18yek9GUlBoeG5BX0MtSkliT2FDM3hPUXpEQkR0NGJKTWNHUVJDWTZIU0lleWZkNGw1cXlCcElGV0VNSXRpeVFr?oc=5 | 2026-11-27 07:29:35 |
+| Lidl | Address not specified | Opening | Not specified | to open | Lidl GB intends to open 36 stores as part of a £600 m expansion strategy. The plan is part of a major investment by the retailer. | https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnBfbG1QaEl2NnN3LU9qR0ZVWUZQdVVWZG9USjd3VXVMUDZYbnJlSFNyQjFRQ3lmTXVpTUtacHMxaWUtVDB0cWU3ZHVxcHQwUVlXRWV4Z2J2OE9KOUJkb2NVNUw4WXMwemE5eGR4LTV4YzlINEJnWVg4aHEtc3Bxdk9xUHhubDlfLVdZUXNlcklUTzJXSTdBX1R4RDV4UzJRemNLQQ?oc=5 | 2026-11-27 07:06:11 |
 
----
-
-**Non-working or unusable articles List:**
-- Article 61 — Reason: 503 Server Error / content not fetched  
-- Article 62 — Reason: 503 Server Error / content not fetched  
-- Article 63 — Reason: 503 Server Error / content not fetched  
-- Article 64 — Reason: 503 Server Error / content not fetched  
-- Article 65 — Reason: 503 Server Error / content not fetched  
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMixwFBVV95cUxNTC11ZjNCWTd2UnJjNzdVR1RlaDFYUEJHVDl6VVlqb2ZiX2FEWFM4S1Y2T1Rlam8zUExLVlpSVVhDalBWWUxqQVlpc25BdmQzN0VlanB3ZHZVMTJTaDZvaWpQbEQyVGJoUngxSEJVLUt6TUFSZUNsMjVHSXE3UkNlWjRoRlhyYzUydUVkNU9DbTd6RXl1WmdhLVBXZ0VNZGJleGFVTTVFd2ZqTWZxSnhmM3JWWm1CNHdqTllYbXQ0VWZ3b25JeVFV?oc=5 | 2026-11-27 06:41:41 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fYnd6bzVTdW9mWnhWODB4azhaXzZPdVlCMU9ySkltY3dNQVpYNFNrS0xGUHpkZXBhNzhUQUtJSkJMT1NZcVczckN3dE05WDlZX0VIdy1ucw?oc=5 | 2026-11-27 02:10:25 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTVvM1F2UWFtaDJDMjVfS3FGcTVwR0FuY1pfMmp6aUJwbUVnenNmODF2VHltaW1PeXRRRDJIbm1tbjZEdWVtYmllX0JOeDhzLXQ3X3BpSE9jNGVPWmJEWUdSMUg3Tm1fX3NmN3dGTkItOHl1SFlieEFKYkloNGZPNU1Sa0JBX1c2VXVJY3NZR3BSNFNUaUs5czh3?oc=5 | 2026-11-27 00:52:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjJoT3d0WUJZT2tydndGX2JrYjZ2eFBqV2pPVUFnZm51N0t5eFpNNkxYd2V1SGhQUTJYc0F0c1RqMk04SEQyX1F3MHNGMjRCUGpBb2N6UzBLbk9JX3ZRU1lvdWljazhKRW5fcFJURGpPbkwxbzZFQVJPTm8tRm9Fck1oTWhzTGY4OXFSU2p3?oc=5 | 2026-11-26 19:42:31 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xV1dtbjVhZTJPd2RmbjRwbGduaTZNNURMMi1oc056R3NnbDYzeU9adnlPT3FPZi0wcGF0T1NqSDFPZlpicTdVb2tOeWJSVWUzQTNN?oc=5 | 2026-11-26 16:09:57 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 66 — 503 Server Error (could not fetch article)
-- Article 67 — 503 Server Error (could not fetch article)
-- Article 68 — 503 Server Error (could not fetch article)
-- Article 69 — 503 Server Error (could not fetch article)
-- Article 70 — 503 Server Error (could not fetch article)
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2hwTTFDVFVTdVZ3aHRyTzFsNExHTUI4bm9IOWM5eG1ZUGRtTEt4eU1CRGJhdDJucldibUpLTXVmU05vSG9NbW9ObFU3X3BiUGk3UzIzcnVGT1FuY2ZNWnY2R1JlbnFFSjVMZlJtNGJXdDFrZlMwRFZHTHowd3RBT3RFMVNwcWs4UkM1a0NYYmxteFozeHlSY0xwdTHSAZwBQVVfeXFMTkdocE0xQ1RVU3VWd2h0ck8xbDRMR01COG5vSDljOXhtWVBkbUxLeHlNQkRiYXQybnJXYm1KS011ZlNOb0hvTW1vTmxVN19wYlBpN1MyM3J1Rk9RbmNmTVp2NkdSZW5xRUo1TGZSbTRiV3Qxa2ZTMERWR0x6MHd0QU90RTFTcHFrOFJDNWtDWGJsbXhZaHh5UmNMcHUx?oc=5 | 2026-11-26 16:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiVEFVX3lxTE15cktROEZPWnpweWgwLUcydU94cG9lakpyRW1fcUVhdTlJVWtxRUl0R2FFNFpmeXZ0Qnp5bmdyNFhCMkw3S0NrTGpJelBwRWJ5eW9RdQ?oc=5 | 2026-11-26 14:17:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDlZMjFOLW5KaHJ1NHhFTTIyZkxDMWxTMF9rZVBKTC1sZ244UHpnUjRtUTNoUXNMQl9FcjJnQS1Rc1EyajFnNmEwMUplcUJUVFNqUHg4bmNiUkZQNS1WMVhzd3RqckxUdnJFYTFSd1N4LWdzN0xScm9RZzFfY282VFJB?oc=5 | 2026-11-26 11:41:19 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxQYWhuVUlMd2JlNDhDczI3c0ZrNDIyVkMwLTJ5MFNWeXdLcVp5YUVyOWpCaTV6YWh0X0ZPVU9vejZzVkYtOUVhVTJNU2xHclpyQW11NFVpNDN0YWRNakRMSERDeUhTSkQ4LXRfaVVGSUxWY1Ryc3hXZ1JPQVo2TEJhajlzUUFhZ3F4bWtMalNuOXJLd01xdU1V?oc=5 | 2026-11-28 00:27:36 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1Y4NWJBeHRLYXBqMFAyS211d2c2aWRNa2Vrbkd4MmRuVEZaMDJHRml2dFplUFNORDM5djdraUZRV09FeVJoZkNudUM3dlliV29LWmRRdEVRczRqeS1RaUV5RnpDSEs1RmZzODNyek5kN2NWR19qOG1ENkExLUVwS2cwVjRub1Z4bHJzcDVXVklKTXV5Znc?oc=5 | 2026-11-28 00:27:27 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 71 — Reason: text missing / fetch error (503 Service Unavailable)
-- Article 72 — Reason: text missing / fetch error (503 Service Unavailable)
-- Article 73 — Reason: text missing / fetch error (503 Service Unavailable)
-- Article 74 — Reason: text missing / fetch error (503 Service Unavailable)
-- Article 75 — Reason: text missing / fetch error (503 Service Unavailable)
-
-**Extracted Information**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | The article does not contain information about any store opening or closure. No qualifying business was identified. | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNVVfSWkwMWdjXzNFOUphS2dDZ2l0Zzk2UTZ3OHdLZkM0c1BETnBoc0g1Z3dWTnloUEU2eTE4bTZuYk90RmhzY1B2NFY4X3UwZldkTDFYUnJycGhmNnJ3d1hJUmxyRnNlOURLOHhMX1VIS0FBZExnc05GVEtqRnpBUjBsb3BRbEwzN2dVTmpOamhBT1BaQ0tvQXcxYmxwLTl4QS1xeWJvMDE?oc=5 | 2026-11-27 22:31:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | The article does not contain information about any store opening or closure. No qualifying business was identified. | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSmZlTzE1RXJDV0J1NDdDS0wyN29DVTdCM1pLcHpNWTJlOW10LWx4Z0VLam5uX2U1OHRQbnZfazVEa0NBMElGMWl4cGhZYU4zaThYT214QzlBUGM0cEhqNlJINGtJTHVtdDkySjJwRTdtY3p3RlBfWk5qLVREZzRvMGFqeDR6RlFWTU1HVzdTNUw5UkF5NTg3N2tmZmNvbWt6dlM1bWkwQWg1UQ?oc=5 | 2026-11-27 22:07:59 |
-| No qualifying business found | N/A | N/A | N/A | N/A | The article does not contain information about any store opening or closure. No qualifying business was identified. | https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0dDRWxXczBpdF9TeFQ5RUo0a29pcnlmZ2ZSbFhiZl82MFhOT2t0cHVVaWJJNHV2dkV4OFhxTlBVYmhOUGE0Yk9iMVNCZVY3d0YzdGx4Y0J5ZGR0RnlSelJ5QlR6UE50aV9mU2w3ZTJQT1RUOUJvWWlvemJxYjhWc01sN1A2bnRkR19xb01hRHBKUFE1OEFBUWU0NjI?oc=5 | 2026-11-27 21:22:18 |
-| No qualifying business found | N/A | N/A | N/A | N/A | The article does not contain information about any store opening or closure. No qualifying business was identified. | https://news.google.com/rss/articles/CBMic0FVX3lxTE1QQmtpa3RFNFRIa0hHaHM3dUxmZ0lTSFdLWUtqNzJBNGY1YmFrcFBGXzZ5MVB2VnpHUVNGWFpOZExFSFg1R041Tk9TdGM2UlBoZ3Q0SUQyQ2hOcGZQVTNIQU5WWEQ4NDNobzlJdDNneDhjZTjSAXNBVV95cUxPNzQyM0UyVHVyamZTWEYxajdySGU0QjZJNkdaOEF5QU9mT3hSa25TbXhvQVFlZG9GUjk0T0lQWndvZW85ZVhwSXhjenU1cEc5TDdIemk4NGxWdDlrSmNOX2JlSUJNRUttekE0dzFNMWJpS2dJ?oc=5 | 2026-11-27 21:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | The article does not contain information about any store opening or closure. No qualifying business was identified. | https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWdwWHZBLXRHel9Hd0YxNVhKUm1qOUtGQjE2VG5yRnk5WWlZejduQU1SeU12MDNib2FRd0hhR0lxM3VBVDNTejM0REVnX2xDM1JLdUFJZ2hhMV9KVzRGX3dPTkt5UGRpM19GNzNFUTdtQnE2TERuVFpNbWlCT1VNZ05ZZWxNS1VPTHJ1SHBISEZMWTBRRE53RFY5TFhHanVxaUh4V3dTcHBtU05UYU0tZHNkd2Q?oc=5 | 2026-11-27 20:50:00 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 76 — Reason: Content not fetched (503 Server Error)
-- Article 77 — Reason: Content not fetched (503 Server Error)
-- Article 78 — Reason: Content not fetched (503 Server Error)
-- Article 79 — Reason: Content not fetched (503 Server Error)
-- Article 80 — Reason: Content not fetched (503 Server Error)
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiowFBVV95cUxQVThmQ1FKQmljNno1cWRYSkFNVDdodW9RNmd2XzhWN2NlbVZFSm9mMUZySkFMTVpjSkNyUkRpeTBWcEl5SXhFUTl6TnBHcHp0WkdUbFpHWDU4TTVYZU9mYjhGQnFITEZJSEF6ZWpWQmF4SE4zVWlMTUwwS3c3Qk5yY0pTTXA3OEZWQzBnc2ZPX2h4dzlCR1JNTWF0eVphZmFrRUpN0gGoAUFVX3lxTFByVHJHRi1sMzB0SVBrbHcxTFp5TXM1UGkxaWF2ZDhHRFhwWDRxejhaN01oTm1XZUNVUXlmZlM4cnM4V25ENXRrdzlTMHpvUDl6dHlKeDZBNlpIckNsc1lhSU5rdGJmWmk2QXdWeTlrY2tqdS1KTzVKQnhULS1pLW1POW5JbXhBcGwxLVdFakZVbXZOelBJUVk5TFB3SHRxdzNKQl9MTWhsMg?oc=5 | 2026-11-27 20:23:54 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipAFBVV95cUxNYTl1dWZwRU14YnppVmVLTElfVk1YdXI1MjZ4c1htVTBXZ3JrM0Rfa3pCdVBYMUc1Q05GT0ZrQ0hqaHZjaG1xZ3lSbldoVXFmRlBzUGRLV0NWSEloNWdXekx1ekQ5d1pKRkxGR3p5MXlRdHpldWV4RlYxZUFkc0lQY1VramZoM1hZYWFhOXpDdVJuYlpCTEZaYmt5VHRBcjd4bTdXSg?oc=5 | 2026-11-27 20:00:48 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFVqclByVkVUUW41NDUxOEVBY2oyZG9PM205cmtRWVk3XzJROU9WME1LVnNtU01SVWdfdGlFQm5QTHhKdVBxQTlsSDhrR0pWYXI1M3hYcmx0cjRjMWlud0x3Wld1T0liT3QtR3o4blk5ZE1STTFuM1I2enpaTFFjenZEOFM?oc=5 | 2026-11-27 19:55:42 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdXpfQTZMb3VOOW5RMjlPNlg1dElJdEJPTUtLWTlBQlNpQmNtYnRUTHNnNUpKSTdsTlNVTGp5T1dOWEdQUy1ENko4VGVkZXVBU1dzanNMSDUtalNDa1pPWXNMQXd0eWp4SGlkUUZ5MHk1NlAzUjFKaE95SUtUbTVEWnI1TFYyRXprTXlORnFGWTRsREdlWDc3Ykk3VXAxVkVxZlFwdjdSSTJkMFl4bVhEMDlmTXdJZ2pZVF9oUTVUNm1Kb0ZfbUhEZ3RHTFVhRUY5MGpXY2tBLWlNXzRNWnRYWDNVdw?oc=5 | 2026-11-27 19:34:17 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzh4THVQTy1ONkpnRXh4dHE3Ym1UTDQ5NEdzaXctejZpdjFNQ05OU1NkdG9SYjlfRUxMYUhjNnc1N0RtZVRpVXRIaG9pOFJfQ2J0VkhhYmN0RDhFeW9JX2tvTEp5R0NCRl9RU2dkOFFnQ3pjaTFCdXdOa2Z2UVVZRy1TSF9GVUxsR0lZU1hrNHE?oc=5 | 2026-11-27 18:46:21 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 81 — Reason: text missing (503 Service Unavailable)
-- Article 82 — Reason: text missing (503 Service Unavailable)
-- Article 83 — Reason: text missing (503 Service Unavailable)
-- Article 84 — Reason: text missing (503 Service Unavailable)
-- Article 85 — Reason: text missing (503 Service Unavailable)
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXdOMGp4dzN3bW91emF4LTZWM0JVVTZlUndGSGIxTTBrLS0zSjRYa3JMbVJ6RlJ3dlZqbzFldElud2VjTWI0ZWoyNGpNczVLQWtROS1VTENEa09QOHUyVkdmMGZITDhtZVl4VTVNdGNQdkpFeUN3UU15Z3RxdlE2cXVKTDU5dmNlWHJNamlhSkNfU3RwLXN2UWhjUmFOcTMtREU5VVFtdkFOUEc0c2hTbnJnUGlUWFZMVE94YU9DSkduaWNkbzRXYzVn0gHKAUFVX3lxTE5xd04wanh3M3dtb3V6YXgtNlYzQlVVNmVSd0ZIYjFNMGstLTNKNFhrckxtUnpGUnd2VmpvMWV0SW53ZWNNYjRlajI0ak1zNUtBa1E5LVVMQ0RrT1A4dTJWR2YwZkhMOG1lWXhVNU10Y1B2SkV5Q3dRTXlndHF2UTZxdUpMNTl2Y2VYck1qaWFKQ19TdHAtc3ZRaGNSYU5xMy1ERTlVUW12QU5QRzRzaFNucmdQaVRYVkxUT3hhT0NKR25pY2RvNFdjNWc?oc=5 | 2026-11-27 18:21:44 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMingFBVV95cUxNUWNLcHlFWEJKT29KS0xUTDBOVkRyNGR3VXpsaGlLVHdCcmxNeGFDbE9lSHhRamNBLUoxejVVbHVRRHZ5U0hJZ1NvcUtUX1d2ZnBqal93OVJVNDNDTXFPM0thRTE4a3B5Q3dFRUdoODNaZXpZZjF6S1NEdXpuY0Y3U0MyNGxmT3pUdFBqTENVWDZfMENlM2l3VFNSOTNPdw?oc=5 | 2026-11-27 17:47:32 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiywFBVV95cUxPQkpPYTM1Yk5aZE9HcnNnZHNCckhLSHdUS01HVG5PNkt1T2xNeFBWTHpKV2xWb1dIWkhzVy1ob2pSUHhQTWh4dDhiUGZrV09TYUc1ZFBZZGtQWnpwbHg0ZWsydVUtUVVOUXdZNElKakp1MmZxT202cTZESHQ3aFVWOWpmckl5N0ViNEw2Tm5BV1p4bHZlYnNxcV9GSUVKTXFKS3RBRERCRVp4TGJXYXUtQUhzSVRraXR4MDFLX09ta3B4Y1FjNXpFeEM4UQ?oc=5 | 2026-11-27 17:47:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimAFBVV95cUxNeklSU2NSUmhleThwenFrazVPQ0dUMlRFaFpOUXVhejZaZ0JJZEh5ZjNTdmRsRklNT3V3OUxfQ0stVHA5SjJHVVNvbS11bFUzTnJwRHQ1RTI2UTB5UTZKSXloMEh0QXZUeTFhS2lLNGdxRUNYaEQ2bjUwOG1xT1prbkRKYWhaMWhacnJDMG85VmcydWxSOFJ3aA?oc=5 | 2026-11-27 17:40:59 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiYkFVX3lxTE16NzJYQVhXaWw3WGtZUG4wUmx3cW1ZMS1fZGtIODl5VmVZMzZxbl9KeGFRYUU1bi1NR2NJaXFqdDM0RkdQTUhtTjdDYVR6ZTBmN3Vnay1UcXdRU0dBZ01FdE93?oc=5 | 2026-11-27 17:16:18 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 86 — Service unavailable / could not fetch article
-- Article 87 — Service unavailable / could not fetch article
-- Article 88 — Service unavailable / could not fetch article
-- Article 89 — Service unavailable / could not fetch article
-- Article 90 — Service unavailable / could not fetch article
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlFXc0t0WmVsUjYzSkxZWjE1MTlvQXJDcVJxdTkwWl9HMmNKX2dYUC10enlmTUxFZVpYY0Y1SGdndi1ram0zYUJ0WkJLRjJhWUdoNEJ3WHlfS0FBNGFIdjVwOVJydTZaNzN2NjZKbVE5ZDFmQkpYbTAyNHNybUdQcWpIaVc?oc=5 | 2026-11-27 17:12:48 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTF4c2RjQS14YTdSd0VUT3NTbXZURk0za0ZHMHU5QlZwYjR1V093ZndrR1l3b0cwbk0xaThESEItSDg2OUVwYjVYX2I0SU9lN0VESnRIbWJlUHRUU0JWdUVQckJLWXZqNDNjdTJ6cVpPbEdETDdrM0l2dlhITi03S3FwV0NjQ0lPcHlBSVR3eGpwZw?oc=5 | 2026-11-27 17:08:55 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnhrNmZBUF93ZzRQVTktVVZ3TS12bU9vYzBxd2Itb3N6cGl6aXhzVjJabjJhOTFHU2Q3ZVhsenQwaURpcnMwYVdTbWs3YWhZbFE1SjZ2X1lJZWJ5ODQ3LWlrUTNlTmJYYTdmN2tZd2RDcnFiR08ySEp1ZmRxZ1dIcU5TV09DZUhkbG9RMUxYcE9fWGhCNTR1QjBuZHAyaW5RV3l0dVpjTXd6ekhqNy15ME13R0FEbHBCUmc?oc=5 | 2026-11-27 16:20:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0xnZ3FTSWU2UXcyODhDRUdzXzBSUXBSSGdhQkFHQnVPeXlPZzJXaDVqUzBqVnRLWjlUQzNDcHhGVG1GbElHVFl3Q1Z3dUJOY0tYWHhtQjRfWWtEX2VrR0kwX1U0UkhveUpVeFlpZXZwQkN1aXVZdTN2WFNIS25tUWpyNWRRQ09YWVNzWXBCdzBES2dGYjZzWDhFZld2RmEwb3pNX2Y3b0pIdHhrbm1ucXR1cmtBZTRKanh6MWlzdEt3UQ?oc=5 | 2026-11-27 16:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjN3UEUtNFFJRlQ1UXlYejBjWnNVVkZjV1gwaUw0U091SjNCRlU1V0c3MzhFbDNoQnlmQUNOcDF2TEphbE1kNzhjc3R0akdpVFJvdlJGT1NVYnhFRktzUFIxZlBqMk1mMU5tZzQxcENVYzRxZFYyQ2Z6VDdPWUY5TnJhZm9iUk9TRndEWXJUTjA0VG1GSHNMRlppX3E3NloxMV9XVDdsSQ?oc=5 | 2026-11-27 15:55:02 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 91 — Reason: text missing / could not fetch article (503 error)  
-- Article 92 — Reason: text missing / could not fetch article (503 error)  
-- Article 93 — Reason: text missing / could not fetch article (503 error)  
-- Article 94 — Reason: text missing / could not fetch article (503 error)  
-- Article 95 — Reason: text missing / could not fetch article (503 error)  
-
-**Extracted Business Opening/Closing Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2tFLWJTb3BwVmpEOGp5TElWb1VOV0pyU2liQ04yZ2pqQWVvclJHRnNicGtISmo2WUhrOTZ3SFdyUGo3VFdiajJFWlRRVEdnOUU0el9LbWRDWXpQNHVWM3ZhbHNxQ1BkeVE1VU1HRW9nT2VWSUtUeUhDQWVkRFdGQkRNQm5sSUExR002eA?oc=5 | 2026-11-27 15:39:20 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGxMQ1IxbzFpUnhZdk9BejhUOThtRjhNSWcwc3Q2N3d0ZlQ3ZWVTb1Z4TmgzdjVnZHctWld1Q3ZSb1RJajVYSFNmY1FkTU1qaFR5dUVWNTY4Q2ljaFpOTjU4dU5TOHZ3T0gwNkNEcHExT1k4X21EdWpFUDlUZzNwZFp4VjBZSjd3dzkyZTFtMjBONTZkSnZDc0ZObVlUQV84UjJnaHlvOA?oc=5 | 2026-11-27 15:17:25 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXhIbTVibWc5MTZWU3NwY0JtazNUVllYQzJ5U3h3YXlpdmJCSEJZMm5sTFhWMWlkeE1YN09CZGV4OHF4R1pGNWFCTVJrd2M0OHloZ3RyaGNyR1d0amNTZWVSX19FdWRTOGNyUGJTaVNNUEE5NjdoWVRVV2tvY2V6dmRwajVtWm5QSlpBalBrNVVoZ1hINkE?oc=5 | 2026-11-27 15:05:41 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUHVrSkx0MXBKd015M0t0YjdaUk45ZTdxb3hXUGxwczVkT1
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDRaa1M3aWJ5M0U4UWNZa2VNdnU1cEtiQnlsaHI0X1hmSU5IRnA3UDV3UHlsT25mNHlrTEg2NjI3ck8zOV83Q1dleVVkNEs2YVJoRzZNM1QxM1JQWjhtQ2JrZ3J5Sk9fcVF4Z3VBeXJ5NnRDX29JZWQ2Q0NxVllZNlA2ZlNNdlpJ0gGOAUFVX3lxTE1GRVlzTEZudi1MNlJLUzQ4b2lGR1RpMEpWNG1sdXJwaTluU3ZuQ1lZYWw1ZC1pNWlUS1poVk1KSU9ndHBacHVCQV90OTFHNFNEaEtvOGlTSUJQRHFxOElkLXZvQy13YjVHakFFUk50cVoxWHVQanVVT2dQdXZYVUZ2cT... | 2026-11-27 12:36:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHVPa1JocmI1NkJyWDN4d0hibEM3ekZ3Si1NVnJBU1FrRG9qQ0tjOHVIcV9acFNha3ZyeGsxZUw3MVhZSzhaUDRiZTM1YzJFT0huZy02RU9yblQ0dENfcm1ET1ZHQm95VzVpSUhid3NaN2RYd051TW9yZThwRmRHRnFEUXRMM0gtQVNId1R5MG10dUdZcnBjTy03cnJlX1ljWElOUTJBMW9FemRYajFTa21mWGVXbkI1QUJBZ3pCX1VVajJqUGhXck1B?oc=5 | 2026-11-27 12:15:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTjlNcmhLZ3BTbDRKM3RtN2FnLVRYSFRHSFhpQ2JkZHdEcHRuNzlEdGpSMWZUWTdWckd5S3c4R01DOGNqbUI1SzRPTUItdDZaMlJBa3BRZExXNWpxQWR6dG9hV0d1aDFtYVI5d2VKSkw2eGUzelBHUGUxSWlvaFUzc1BSMDVpaTExSHR1VnptNGdkM3RicWF5M000ZDlqWThPbUJWd01oVnZyRE9oVWUyR1FoZkk1WV9Qdlo1am9QbGc?oc=5 | 2026-11-27 12:05:14 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWgxUlpQMkk1QURtamszT0RRVk5ULWRfVDh4ZG9UNnp2NU1fbWNIdE1kb3lOYlR6Q0Q0WWFLLTBWYXZaVVZ3U242YlFJdjNSOFEwOGZJTVdGbEhHSmhSZXdtc3pNaU4xeDhWcnlvb2dIVTV1YmlhdTlHRUI5RjBWa1k5a21Mc3RnQVREZXlVM0xjOUk1dWJYeEF3VkY0WHhkWnFXdlVDQjV3YWhrVWZBdjJVM285RnUtWmd3?oc=5 | 2026-11-27 12:05:14 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVdwRTRZM21QdkxrZS1RbWtTZ0JJakpFelg5UkQ1bGROOGdSZEtucDB6OWVreFdOc0F5OEhJWjJLYXRuMjNZWm1ocEY3SkpuQWpmNmctOXFxSGl4OFhTbFhvWFJiaUkycWJRemJTZlh0Q3hyTGhOcjN2NVhNaF9wbjRtVW8ybnpxRkVCWWdlQzJ0SjBMcVRaUExiUE5sYkFvc0hv?oc=5 | 2026-11-27 11:30:17 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 101 — Reason: text missing / could not fetch article
-- Article 102 — Reason: text missing / could not fetch article
-- Article 103 — Reason: text missing / could not fetch article
-- Article 104 — Reason: text missing / could not fetch article
-- Article 105 — Reason: text missing / could not fetch article
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxQQklzb1JwYWpTZUJhTm50MWIxX2RRUVZWUEI5SmpxUldOSGxwX0JSa0U0OXNEOWRIckZseFF1TE9TWHBpcXpPTnFsak93aGlydjFaTDZudU8xb05wbFRienlrcXhjeVB1R2l4M2V4QWhYOUJvZmMyNzNqZFpadW9nb05iVXRYM0xkYzZheQ?oc=5 | 2026-11-27 10:25:53 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRWJ3akh5NDJOelFBUkZlYjhWX1dZR09wbkJTWG1XVVpKWGhVNEZwSDA4cWtnNkZHYmdLUEp2RFphcVZvYjY2c25hQTc4RjZnQmM3amtKQnNWcE9kS19rbC1NbE9XeUVnM0NnVmtSVmJUZDZ1WEp6SmNfR3FacmdUZnhxYmgwVHYwOThLdnNpYnpPaDA1OXc4cEFaWHRiSHBoWUx5WTlReG5tVUpIWUZwR0hNQTFUVXd5dE55Y0xoVUttS3NzaTVzYzhiQTVNWnk3SHdxcGZfQnNIZw?oc=5 | 2026-11-27 10:15:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1NiNWd6Q3NFZE9hNldkRUctMDdwTkR2NzR5Q2tScjFxdXNOZ0F5TEF5WHVJcmF4eWROenRubXVrRnRTX3pTYXo3V1duV1FxOFBvZXRiVXZmNXpaVkxJS3pqT3U0VGx4cTZvVGVQZE5WOGVuMkVYTTJ0b3ZrdkNsMTdDNUQzcW16ME9GaElFeDIwOUhDa1pqM2Q2UHNWN3pHY3NyRmlRaVBudnl0ZG5zTkc1YUxtRWc?oc=5 | 2026-11-27 10:02:28 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0ZSOTA5TERfYjJGanptVk9EWXVnZ1ZCeWRkYW1zOVctTzBGTFh1NmE0R2Y5SzZhS3lqX1AxMjdKUHE2WTFKLXd5cFBFYUtTMzFrMW9iaWpnbDZrdWlER0hjLWhPU1JNTERPNll2b3N1Z3N1bjU5dUJ2VVdRWEJ2YWdjS3d5QkFFb1NkRTN6V0hJMm44R2Q5bUFHYjhxLWZ1X1VaaA?oc=5 | 2026-11-27 09:02:11 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEtMTkJZYXBiLUZOSHZaWWk1MnFNbHNEay1fNC1zUm9XVndGSHJ4Ym5Zb09QZDZudnBOZ3NLLVVXOXJ2ZDJSM3Z1NGZ4OTlXUXVNTnh2MDRhX1BBVHpOWVhuZlYweXFXZlp5YnZUbEd5NTJZWTcwVTNrdHFOU0JDZWlWTGMxRk5fYkFmc2xIcnh6T1MyVTJaQlJoM1JVYUJmbDljRw?oc=5 | 2026-11-27 08:47:35 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 106 — Reason: 503 Service Unavailable
-- Article 107 — Reason: 503 Service Unavailable
-- Article 108 — Reason: 503 Service Unavailable
-- Article 109 — Reason: 503 Service Unavailable
-- Article 110 — Reason: 503 Service Unavailable
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUZEQlhGSzk1RUxQeXR5aTUydzk2SExacmFmS2VmMjZYUW5sTUJYTTQ1VHkzZFE1c1lDeUVMQ2VUVk9OdkpnZGtZQmhCVkgzbGhLTjNCLUxLN1hla056MjNpSGh1Y3ZmQVNlUUd5dlpWa0RXTldQbFltUjF6WlVselVCU0R6RnJSa0tUc0c5dThUTWp5Q0h0TERnTFBpUXQ2ZWJzSQ?oc=5 | 2026-11-27 07:54:51 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS19IZFpPYm1QUGRpZmx3cjE4YnI5TGRRSnVXNTNqc3c0UUp5d3B2RGxlUlVTOV85ZUE2RHMwSnFndzZRaWhsQ09FYllINWVqVkFvZkROZlpqWVNtVU5nUEN1cUZYNTBJTFlTRzVUWHNDekZUQWZXRDdaYzNHVjZzWlNmeEZTcXFrTXdSYkowX2g4dHR0bk0zX2lXTXlIRGF4M3doVzMtbDRHVHk1VFJkMHVTVjBBMTF3dFFhM0J4M25CMHlCLWkxbDNZSnJ1N3ZzVVVzX3VtaF9PUWVaSDdvcnMwRjBzalRiSnN4ZnV3?oc=5 | 2026-11-27 06:24:49 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnNCOE0zX25lZElCZnZ2dWNZWE83bmtOYXR1NFZlalZhSFllMEk5Z3NvaGZRUkVCNlZuNkxwSTc3SzBKY0RxRU11NXJncXVXa1RwbkplaUNPdDhDeWxCVEhFU0c2dUI1NWt0RU9BdWh3cUVaZGhHYVptam1sTU1YZEdzU291NUtwNUFFMTRmYWFBQWxFOVF2SFlRYzdjUk9VbDBheS1R?oc=5 | 2026-11-27 05:03:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcE5LSnAzUVk1R2s4RlcwSVU5d2ZkSFBWa2dTYS1HSE51Q2plWDB4ZzRwX3VuX1BJRHZKemE2Rk83Uy0yUU1CcTVPdXVVcEY5TzBDYnZzWHVnN19OeVFyR0JOdTZWVnRFcTF5bVQ1U1FBN1J5Wmtab201czdlNC1VMXBnMUVTalBWeWEwRTRzaGNxaFc0WlFuNGVYNmVmWGNUVUxEQzcyX0JMSFc?oc=5 | 2026-11-27 05:01:17 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHdhWVk1REdiZ1RQWDVVVkI3TTM3RG5iUW1XMGt0XzJhQmh0VFFFWHpTWnBSYkdWb2wyUmNwSGR4M2F3dE5yWTBoZVRpN3NYYmxYSndpeTlFemVqUWlyak82cHpCczRoaUNlVWsyNzlKMHVwMlA4S2FadlBySXFBQ3lGVG83ZVJWVE9ITjgxZFFkaHFMVHhVbw?oc=5 | 2026-11-27 03:49:55 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 111 — Reason: 503 Service Unavailable (no article text)
-- Article 112 — Reason: 503 Service Unavailable (no article text)
-- Article 113 — Reason: 503 Service Unavailable (no article text)
-- Article 114 — Reason: 503 Service Unavailable (no article text)
-- Article 115 — Reason: 503 Service Unavailable (no article text)
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjNmY1l6dnVNeU5VVWpnOHhiN29tamJqYlAzTGtpZVRtVlZXMVdBM3VrZHM3QUJySVJQQ0xuZUlYWURsVFBocVNMc19LQUEtdGFuZjlyOFZ5Sm5oUVR3ajZzbUdOUXZ5UzdoZnVXUEpUU1o4VDkxTk5jdFpaRDBwY0xSUEZRajh4X0hjTg?oc=5 | 2026-11-27 01:03:25 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMic0FVX3lxTE1ybDYybUdmY05QZmhKRkRWQU1OVUJhWjdRT3dQaGpwQWxPR2cwUkhUSm5UbVNfT25lOGFoX3NzY3FhRlJkbTdiV0JrUk9OUkFYYlpKd3VhQWNGQkNwQmozcUoyQXFPM0ZGVmU4NF9xSlhTMVE?oc=5 | 2026-11-26 18:45:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlc0S1ZFS2Vvc0lZbUNtSXIzTnhkV2dKZXlMTHd3dy1YLTFqRkxlYW5QV2c4cTc3c055VFhsYzhDbTJLY2FRWExBV3c5c1hvU2xQZW5PekRocWUxQ3Z3UGd0WnM2aHlhNlNYT1JxV2RBYVVFa25hRnZHZ3VyeWR4ZmJiT0UzVGVLZmdJSUdWbHZOVUpwSkJpdkpWb2pmWG9Db0FOZHJYRGNXZw?oc=5 | 2026-11-26 17:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREp0Wk9WWU9NTUlEVzJXUkhZQlZpVUFxUTFvM09xMmVJMlcxY0hSNUY2U2owSjFEWDljZnJDSmI0dVpjS0dId200M1ZnazhwWS13QzRLT09HZFJ2UGNxOHRPQTlGLXVPUTNCTWh0N1V1cTdhaE5yQ1lHaE9PTHhwN2dyT0ttbVhLZEp3UFMwZ3NsNTgzRlZfZ3YwMzRCVmVnbkJtOEdEMElkanlEa3JEYnd3RnZhT0RvUGNXLWtMelk?oc=5 | 2026-11-26 14:57:59 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcmdadEFXQTU3RHd5b3ZucGR2M2NFaGpVWE9vVmxrbE5nRU5SWXNvVl9VLUNqZGVhZlNPaGdaeHc4UXpqVUVYY1NmRnFYTU9IV0JiaUZSVUhTYkJsREhZVnp2WEw4MTNfZnloS0FuZ2h6ZE5CZWdGVUhod1o3T0puZmczZi1BUGprbnNLWkhOcTBqd0Vjcl9UbFVaRmR6bWRqRV9LZ1FNNC1DVi0xR2F2bGRlcTBpd1hlaEZTRXdwMGZyMjU1c0kzQTJvWTNpb0NLc29DUlZiVXA2X25KcG1zU0NxSQ?oc=5 | 2026-11-26 14:08:44 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 116 — 503 Server Error: Service Unavailable
-- Article 117 — 503 Server Error: Service Unavailable
-- Article 118 — 503 Server Error: Service Unavailable
-- Article 119 — 503 Server Error: Service Unavailable
-- Article 120 — 503 Server Error: Service Unavailable
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWtzMWtFa19RN1RqOU03ZHRqOUxZb3JrdEhhM1VENEpFaDRoQWxiQUQzSnNYS3N5TzQ2MmdaeXlTZkdsdXFNZDJId1dsVjFtTEJ3TU9MQW43dGRPTkVIc3hrYXRON3lCaWFEM2F1bDBhckt4RmJqSlhpUDBTeV9FTTdnVS1aVndjTjc3NtIBkgFBVV95cUxNb3FNMDdEdzROYjNNaUZJUU1nVllJWGtmUFJFSzZSdUhCVFJkRmVWT3Z1R0U5ZVpONklKa21nQmlySGJZY1JYa0Y0d2FHUTRnY0MxMWJnUW83bFJ5QlNzYU82Yl9VMUlXUzhHSlJ1OF82N24xR0hoV0xTbVhUV0Vzc0tVMmlhY1dSelFKRHgwc2tLUQ?oc=5 | 2026-11-26 14:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3VOZ0wzNHF1UkVfWDlBVThNb0RQTEtSajVDSk1RaGhyaVNkV0NvaVRmbTZOd25MaS0yUE9ZdUl1UHdJTHUxdTc2YVZGOGpYRXJzS3NZUThSNzBjWWpzbGdxalZsS01yNkpHaDk5LW93MVNxMm5VOEc3Z3gxSnpTb1MyRmd4bnNJVDg4WG1n0gGTAUFVX3lxTFAtYUdmRjBETklKWkpfX2ZXdEs4M1lhekQwaEFPT1haeFdoN1U2VXVrMXNFbERDXzRFTDl0bkV6MnhPNngyaWxJVFQ2ZFdtVjd6ekFuSjg4a0ptUVVwcmFiVHBYTjlVNVhPZzBUR09LYm5DVDAxaVBJMEwxcFdwc0JCSjE2dTUwMWlfMHRuRGNsMnVVMA?oc=5 | 2026-11-26 13:03:09 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hejFIanVGczFYU28wTlhCb1RmWGFZQmt1NTEwN0t6TEcxeW9FaTY3Y3BXTFRuTTdFSVFMQ0FEYTYyRUJCd19fbU5zMU5vY25qNFhn?oc=5 | 2026-11-26 12:36:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG55WXFKblIzVWJJWVNwV3o4Ympvel81Q2JhVEtJMHlvNlRyVVZMeHgyWFlITUw4dWdsNE92RW5Ea3B4a3BfM0YtSFFLa1dWbWJjNVdzSTBJSElzYTk3LWRRZWROUVlhUC1Ra3JoSVVvVGx0eEtxNUt3cDY0M2V0Q1NFdEYtX3lJQm5MV3ZGUmVtalNycXMzU2lQalF5QVVNSk1lVDZJWHg3b0g1THpKdk1B?oc=5 | 2026-11-26 11:43:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiiwJBVV95cUxPU3J6MmZJMXozbGdob2l5d05uNDlsZHVXUXNJMkRTM09hblZyZTVnMmg1VDJiQXRtckF0Zl9NSDVNZWpQTkc5UHJqRmZwV05zaTVNSVk0U003bHBiVzZNa2dvZUNVYjJrSkR0UEYxN3RRODA5UF9HSW51OVROMWlUU1BEV2JqakY5MkFQTW1oOEhJTUhQRmtGX3REWWNYRkxJYXBUTV9oN3lxOXRZdEJKZG1qcFk2Nld3RjY5YWE1S2pKaW5rcFROM05DYmlLZkF3VHVTVF9yZTJUNUFYWVcyZzBvWkIyWjVHQUUxZTAxVWNhdUliVWZGWHNTT2sxa2RCTGNienR6Nk5N?oc=5 | 2026-11-26 08:00:00 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 121 — Reason: text missing / could not fetch article (503 Service Unavailable)
-- Article 122 — Reason: text missing / could not fetch article (503 Service Unavailable)
-- Article 123 — Reason: text missing / could not fetch article (503 Service Unavailable)
-- Article 124 — Reason: text missing / could not fetch article (503 Service Unavailable)
-- Article 125 — Reason: text missing / could not fetch article (503 Service Unavailable)
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRUlUOW5SdUlsc3hCNjBnMVBmY3FWeWZQbVFjSXNSaUlzOEoxUnBSUUxSSDRfQ1lqR05uT3RHUmxKWVREVzFMR1RyUVAzcENrSlN6WEZ4R1JicHRDdll2eVJfZlNpOVpsWko1VjRUQmRKVkw1MkhWSzYya1dzcGRsclFKeXJnSHdxa3ZKd1d0OThpaE14RlBtTGd1VE9vVGEyNHRYNlNYMmpwcFppVkNBQVRsMGtFSmJ0TUJ2Tzg3UEJyWklZcjNwb3JIN1hUYUJJZzQ1eXp3Y9IB3AFBVV95cUxPWGgzSWdJcWsybHdpdlhjaFZEaTRNb3dGTEE5QXEtNktEaWprSGU1enVtVDBKYWRjTUJmY3JFMmUydzlacTd1ckZ2QmdqbS01a0lSRnBxazRwazgyc0NqZzJaNnJSa0VGOUJ0YVEzTlJmWEdUYlBGS0E5V3REYmVaeUNtMzB5ZFdQVXlFWDkyMVRfM1ZSdmcwNTZpQUxtYmE2RDFwNk5wM3dvNzViXzVqbmlicjdpUEQyU1pobW5lTlN2N280eGczUmlEd3RKWTZnTVoyNllkc0dnYnpy?oc=5 | 2026-11-26 07:28:23 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDlTbU52LW04RVlRbDl0U0VwRmJ3RUxXMGl2YlVFNFFZdUhzY2hnUjU3c2JuTFFWTGtTMjdYWV9tOTJ1RGlqcXlGc3U2MU5VRG1kVVFQaUhiNE9DZzZUSmM3aG1OcWQzMXhzNkI2SlotYmFWTkp5ZlMxckcyY25na3FPbnFnQzRpWGE2em5IbVB2b2s5NTItWXlZdUl4eE5QWEE?oc=5 | 2026-11-26 05:00:00 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 126 — Reason: 503 Server Error (service unavailable, no article content)
-- Article 127 — Reason: 503 Server Error (service unavailable, no article content)
+Non-working or unusable articles List:
+• Article 131 — Reason: text missing / could not fetch.
