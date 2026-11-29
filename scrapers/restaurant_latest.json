@@ -1,7 +1,103 @@
 {
-  "last_updated": "2026-11-28 03:17 UTC",
+  "last_updated": "2026-11-29 02:05 UTC",
   "total": 84,
   "data": [
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/memphis/restaurants/cajun-depot-headed-to-starkville/",
+      "title": "Cajun Depot Headed to Starkville",
+      "address": "511 University Dr, Starkville, MS 39759"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/memphis/restaurants/blade-and-barrel-brewing-co-working-on-searcy-opening/",
+      "title": "Blade and Barrel Brewing Co. Working on Searcy Opening",
+      "address": "1926 S Benton Ave, Searcy, AR 72143"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/orange-county/restaurants/active-culture-planning-to-open-costa-mesa-cafe-in-2027/",
+      "title": "Active Culture Planning To Open Costa Mesa Cafe In 2027",
+      "address": "1697 Placentia Ave, Costa Mesa, CA 92627"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/orange-county/restaurants/philz-coffee-planning-to-open-new-location-in-san-juan-capistrano/",
+      "title": "Philz Coffee Planning To Open New Location In San Juan Capistrano",
+      "address": "31762 El Camino Real #110, Soledad, CA 93960"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/orange-county/restaurants/americana-bar-grill-to-open-in-huntington-beach/",
+      "title": "Americana Bar & Grill To Open In Huntington Beach",
+      "address": "201 Main St, Huntington Beach, CA 92648"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/orange-county/restaurants/seasurf-fish-co-preparing-to-open-new-restaurant-in-irvine/",
+      "title": "Seasurf Fish Co Preparing To Open New Restaurant In Irvine",
+      "address": "2981 Michelson Dr #2981, Irvine, CA 92612"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/orange-county/restaurants/unbound-brews-may-be-opening-coffee-shop-in-los-alamitos/",
+      "title": "Unbound Brews May Be Opening Coffee Shop In Los Alamitos",
+      "address": "5480 Katella Ave, Los Alamitos, CA 90720"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/orange-county/restaurants/nanas-green-tea-planning-to-open-new-cafe-in-irvine/",
+      "title": "Nana's Green Tea Planning To Open New Cafe In Irvine",
+      "address": "2750 Alton Pkwy, Irvine, CA 92606"
+    },
+    {
+      "date": "November 28, 2026",
+      "url": "https://whatnow.com/san-francisco/restaurants/arya-steakhouse-preparing-to-open-new-restaurant-in-santa-clara/",
+      "title": "ARYA Steakhouse Preparing To Open New Restaurant In Santa Clara",
+      "address": "2722 Augustine Dr, Santa Clara, CA 95050"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/san-francisco/restaurants/billares-el-taller-to-open-in-santa-clara/",
+      "title": "Billares El Taller To Open In Santa Clara",
+      "address": "505 Asbury St, San Jose, CA 95110"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/houston/restaurants/tacos-tec-to-open-in-meadowbrook-allendale/",
+      "title": "Tacos Tec to Open in Meadowbrook-Allendale",
+      "address": "8495 Gulf Fwy, Houston, TX 77017"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/toronto/restaurants/noctua-bakery-to-open-second-toronto-location/",
+      "title": "Noctua Bakery To Open Second Toronto Location",
+      "address": "397 Vaughan Rd, York, ON M6C 2N8"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/miami/restaurants/brandons-bistro-to-open-in-the-miramar-town-center/",
+      "title": "Brandon's Bistro to Open in the Miramar Town Center",
+      "address": "11755 City Hall Promenade, Miramar, FL 33025"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/austin/restaurants/phoebes-diner-to-open-on-palmer-lane/",
+      "title": "Phoebe's Diner To Open On Palmer Lane",
+      "address": "6301 W Parmer Ln, Austin, TX 78729"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/los-suares-taqueria-to-open-new-restaurant-in-priddy/",
+      "title": "Los Suares Taqueria To Open New Restaurant In Priddy",
+      "address": "26621 US Hwy 380, Prosper, TX 75078"
+    },
+    {
+      "date": "November 27, 2026",
+      "url": "https://whatnow.com/miami/restaurants/bakey-to-open-waterfront-bakery-and-cafe-in-fort-lauderdale/",
+      "title": "Bakey to Open Waterfront Bakery and Café in Fort Lauderdale",
+      "address": "2528 N Federal Hwy, Fort Lauderdale, FL 33305"
+    },
     {
       "date": "November 27, 2026",
       "url": "https://whatnow.com/miami/restaurants/ella-coffeehouse-to-open-at-westlake-palms-in-westlake/",
@@ -409,102 +505,6 @@
       "url": "https://whatnow.com/sacramento/restaurants/the-double-standard-planning-a-march-opening-in-el-dorado-hills/",
       "title": "The Double Standard Planning a March Opening in El Dorado Hills",
       "address": "4359 Town Center Blvd #110, El Dorado Hills, CA 95762"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/portland/restaurants/teru-teru-planning-a-new-restaurant-on-se-belmont/",
-      "title": "Teru Teru Planning a New Restaurant on SE Belmont",
-      "address": "4246 SE Belmont St, Portland, OR 97215"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/houston/restaurants/big-city-wings-to-open-at-the-grand-at-249/",
-      "title": "Big City Wings to Open at The Grand at 249",
-      "address": "25553 TX-249, Tomball, TX 77375"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/magnolias-plans-comeback-this-winter-with-magnolias-cafe-in-conway/",
-      "title": "Magnolia’s at 26th Plans Comeback This Winter with Magnolia's Cafe in Conway",
-      "address": "6017 US-701 Hwy, Conway, SC 29527"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/kessler-collection-plans-grand-bohemian-hotel-for-columbia/",
-      "title": "Kessler Collection Plans Grand Bohemian Hotel for Columbia",
-      "address": "1126 Washington St, Columbia, SC 29201"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/jacksonville/restaurants/paris-baguette-plans-second-jacksonville-bakery-cafe-at-bartram-commons/",
-      "title": "Paris Baguette Plans Second Jacksonville Bakery Café at Bartram Commons",
-      "address": "5376 Bartram Cmns Dr, Jacksonville, FL 32258"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/new-york-butcher-shoppe-coming-soon-to-aiken/",
-      "title": "New York Butcher Shoppe Coming Soon to Aiken",
-      "address": "7201B Iron Horse Xing SW, Aiken, SC 29803"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/san-diego/restaurants/94th-aero-squadron-enters-new-chapter-under-new-san-diego-ownership/",
-      "title": "94th Aero Squadron Enters New Chapter Under New San Diego Ownership",
-      "address": "8885 Balboa Ave, San Diego, CA 92123"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/new-york/restaurants/bar-enzo-eyes-third-nyc-location-in-gramercy/",
-      "title": "Bar Enzo Eyes Third NYC Location in Gramercy",
-      "address": "157 3rd Ave., New York, NY 10003"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/orlando/restaurants/tortilla-house-planning-new-restaurant-in-south-daytona-florida/",
-      "title": "TORTILLA HOUSE Planning New Restaurant in South Daytona, Florida",
-      "address": "2295 S Ridgewood Ave, South Daytona, FL 32119, USA"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/miami/restaurants/jimmy-johns-preparing-to-open-new-naples-location-on-radio-road/",
-      "title": "Jimmy John's Preparing to Open New Naples Location on Radio Road",
-      "address": "7067 Radio Rd, Naples, FL 34104, USA"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/orlando/restaurants/roji-bringing-japanese-inspired-ramen-and-sake-experience-to-orlandos-college-park/",
-      "title": "ROJI Bringing Japanese-Inspired Ramen and Sake Experience to Orlando’s College Park",
-      "address": "3405 Edgewater Dr, Orlando, FL 32804, USA"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/tampa/restaurants/fogo-de-chao-expanding-with-new-location-near-tampa-airport/",
-      "title": "Fogo de Chão Expanding with New Location Near Tampa Airport",
-      "address": "5308 Avion Park Dr, Tampa, FL 33607"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/philadelphia/restaurants/texas-roadhouse-plans-new-restaurant-at-former-carrabbas-in-willow-grove/",
-      "title": "Texas Roadhouse Plans New Restaurant at Former Carrabba’s in Willow Grove",
-      "address": "2575 Maryland Rd., Willow Grove, PA 19090"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/tampa/restaurants/let-the-good-times-swirl-16-handles-heads-to-fort-myers/",
-      "title": "“Let the Good Times Swirl”: 16 Handles Heads to Fort Myers",
-      "address": "9390 6 Mile Cypress Pkwy, Fort Myers, FL 33966"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/philadelphia/restaurants/chef-eric-leveillee-to-debut-solo-restaurant-in-kensington/",
-      "title": "Chef Eric Leveillee to Debut Solo Restaurant in Kensington",
-      "address": "1701 N 2nd St., Philadelphia, PA 19122"
-    },
-    {
-      "date": "November 25, 2026",
-      "url": "https://whatnow.com/tampa/restaurants/natures-table-opening-inside-the-largo-public-library/",
-      "title": "Nature’s Table Opening Inside the Largo Public Library",
-      "address": "120 Central Park Dr, Largo, FL 33771"
     }
   ]
 }
