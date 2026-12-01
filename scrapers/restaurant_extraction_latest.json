@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -25990,6 +25990,376 @@
       "short_description": "Los Suares Taqueria plans to open a new restaurant in the Providence Shops development at 26621 US Highway 380, Suite 160, Priddy. Construction is scheduled to start Jan 4 2027 and complete by Apr 5 2027. The quick‑service venue will serve Mexican cuisine such as tacos, burritos, and quesadillas.",
       "article_link": "https://whatnow.com/dallas/restaurants/los-suares-taqueria-to-open-new-restaurant-in-priddy/",
       "published_date": "November 27, 2026"
+    },
+    {
+      "store_name": "Heights Golf Club",
+      "location": "3933 N Main St, Houston, TX 77009",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "open soon",
+      "short_description": "Heights Golf Club, a new private indoor golf club, is slated to open at 3933 N Main St in the Greater Heights area of Houston. The venue will feature simulators, a bar, coffee service, and a pro shop, with memberships already sold. The article notes the club was announced in fall 2026 and is expected to open soon.",
+      "article_link": "https://whatnow.com/houston/restaurants/heights-golf-club-to-debut-in-houston/",
+      "published_date": "December 01, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article celebrates Sugarcane Raw Bar Grill’s 10‑year anniversary and describes its menu and chef but does not mention any opening or closing.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/sugarcane-raw-bar-grill-celebrates-10-years-with-all-day-dining-at-the-venetian-in-las-vegas/",
+      "published_date": "December 01, 2026"
+    },
+    {
+      "store_name": "Cold Stone Creamery",
+      "location": "4321 W Flamingo Rd, Las Vegas, NV 89103",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "expected to open",
+      "short_description": "Cold Stone Creamery plans to open a new location in the Palms Casino Resort food court at 4321 W Flamingo Rd, Las Vegas. Signs have been posted and the brand announced the upcoming opening, though no official date has been released and reports indicate a delay. The article provides background on the brand and its offerings.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/cold-stone-creamery-is-coming-to-the-palms/",
+      "published_date": "December 01, 2026"
+    },
+    {
+      "store_name": "The Reserve Cigar and Bistro",
+      "location": "3833 S Main St, Stafford, TX 77477",
+      "event_type": "Opening",
+      "event_date": "spring 2027",
+      "status": "expected to open by spring 2027",
+      "short_description": "The Reserve Cigar and Bistro is a new bar and eatery slated to open at 3833 S Main St in Stafford, Texas, with construction expected to begin early 2027 and finish by April 2027. Permit filings indicate the venue should open by spring 2027. Owner Cleven Stokes is leading the project.",
+      "article_link": "https://whatnow.com/houston/restaurants/the-reserve-cigar-and-bistro-a-new-concept-to-debut-in-stafford/",
+      "published_date": "December 01, 2026"
+    },
+    {
+      "store_name": "Happea’s Mediterranean Grill",
+      "location": "2749 Northeast 193rd Street, Aventura, FL (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "just opened",
+      "short_description": "Happea’s Mediterranean Grill, a fast‑casual Mediterranean concept, opened its second location at 2749 Northeast 193rd Street in Aventura, Florida, just this week. The opening was highlighted during the What Now Accelerate event held on November 4 at Zaytinya, 1 Lincoln Road, Miami Beach. No other openings or closures are detailed.",
+      "article_link": "https://whatnow.com/miami/restaurants/miamis-what-now-accelerate-event-connects-restaurant-operators-with-industry-partners/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "GiLi’s Coffee House",
+      "location": "212 W 1st St, Sanford, FL 32771",
+      "event_type": "Opening",
+      "event_date": "August",
+      "status": "opened in August",
+      "short_description": "GiLi’s Coffee House opened in August inside Henry’s Depot at 212 W 1st St in downtown Sanford, offering Colombian coffee and homemade food. Owned by Gina Torregrosa and Ligia Ceballos, it operates Monday‑Saturday.",
+      "article_link": "https://whatnow.com/orlando/restaurants/gilis-coffee-house-brings-colombian-coffee-and-homemade-flavors-to-downtown-sanford/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "CALMA",
+      "location": "3179 Los Feliz Blvd, Los Angeles, CA 90039",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned",
+      "short_description": "CALMA is a new restaurant concept planned for Atwater Village at 3179 W Los Feliz Boulevard, with administrative authorization for full‑service alcohol and a 4,592‑sq‑ft space. Public filings list the DBA name CALMA and the concept BROTE.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/calma-new-restaurant-concept-plans-to-open-in-atwater-village/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "N/A",
+      "article_link": "https://whatnow.com/nashville/restaurants/nashvilles-what-now-accelerate-event-connects-restaurant-operators-with-industry-partners/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Tievoli Pizza Bar",
+      "location": "119 West Lake Street, Bloomingdale",
+      "event_type": "Opening",
+      "event_date": "early next year",
+      "status": "anticipated opening early next year",
+      "short_description": "Tievoli Pizza Bar is expanding from Palatine to Bloomingdale with an anticipated opening early next year, as noted at 119 West Lake Street.",
+      "article_link": "https://whatnow.com/chicago/restaurants/hospitality-professionals-exchange-ideas-at-what-now-chicago-accelerate-event/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "TBA (coffeehouse at former Engine Company 102)",
+      "location": "1721 West Greenleaf Avenue, Chicago",
+      "event_type": "",
+      "event_date": "",
+      "status": "",
+      "short_description": "",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article reports on the What Now Accelerate event held at Plot Twist, describing attendees and partner companies, but does not mention any restaurant or retail opening or closing.",
+      "article_link": "https://whatnow.com/charlotte/restaurants/charlottes-what-now-accelerate-event-brings-industry-together-at-plot-twist/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Kim Banh Mi",
+      "location": "8329 12 Mile Rd, Warren, MI 48093",
+      "event_type": "Opening",
+      "event_date": "end of January",
+      "status": "under construction",
+      "short_description": "A new Vietnamese concept called Kim Banh Mi is being built in the Tech Plaza area of Warren. Owner Loc Nguyen hopes to open the restaurant at the end of January, with a menu featuring banh mi sandwiches, chicken and rice dishes, and salads.",
+      "article_link": "https://whatnow.com/detroit/restaurants/kim-banh-mi-restaurant-to-open-in-warren-early-next-year/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Mena’s",
+      "location": "2850 Appling Rd, Memphis, TN 38133",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will be taking over the space",
+      "short_description": "A new restaurant named Mena’s is slated to occupy the former Coletta’s location in Memphis. The owners have filed for a certificate of occupancy, indicating a 9,900‑sq‑ft space that will serve beer and adult beverages, though the cuisine type and opening timeline are not disclosed.",
+      "article_link": "https://whatnow.com/memphis/restaurants/new-restaurant-menas-headed-to-memphis/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Sushi Iku",
+      "location": "607 Kaliste Saloom Rd, Lafayette, LA 70508",
+      "event_type": "Opening",
+      "event_date": "end of January",
+      "status": "undergoing renovation",
+      "short_description": "Sushi Iku is moving from a pop‑up model to a fast‑casual brick‑and‑mortar spot in Lafayette. The space is undergoing renovation and the owner projects an opening around the end of January, offering sit‑down sushi, press‑sushi, and take‑out options.",
+      "article_link": "https://whatnow.com/new-orleans/restaurants/acclaimed-sushi-pop-up-getting-brick-and-mortar-in-lafayette/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Washoko",
+      "location": "Novel (new restaurant & speakeasy)",
+      "event_type": "808 Chestnut St., Philadelphia, PA 19107",
+      "event_date": "Opening",
+      "status": "Not specified",
+      "short_description": "planned",
+      "article_link": "A combined Japanese restaurant and Cambodian speakeasy is planned for 808 Chestnut St. in Philadelphia’s Jewelers’ Row. The project, identified as “Washoko",
+      "published_date": "Novel,” will feature a hidden entrance and is awaiting zoning approval, with details still under wraps."
+    },
+    {
+      "store_name": "La Amapola Café",
+      "location": "135 King St, St. Augustine, FL 32084",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to bring",
+      "short_description": "La Amapola Café is relocating to a larger space at 135 King Street in St. Augustine’s historic district. The owners say the new venue will keep the existing menu and add evening dining, aiming to serve visitors during the Nights of Lights celebration.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/la-amapola-cafe-bringing-puerto-rican-flavors-to-st-augustines-historic-district/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Trino Steakhouse",
+      "location": "123 Water St, Naperville, IL 60540",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "opening date hasn’t yet been announced",
+      "short_description": "Trino Steakhouse plans to open a new location at 123 Water Street in downtown Naperville, replacing the former SixtyFour Wine Bar & Kitchen. No opening date has been announced yet.",
+      "article_link": "https://whatnow.com/chicago/restaurants/owner-and-chef-of-trino-steakhouse-expanding-concept-to-naperville/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Saints & Sippers",
+      "location": "209 S Black Horse Pike, Haddon Heights, NJ 08035",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "currently building out the space",
+      "short_description": "Saints & Sippers, a Christ‑centered coffee brand, will open its first brick‑and‑mortar shop at 209 S. Black Horse Pike in Haddon Heights, New Jersey. The owners are currently building out the space and plan to include a podcast studio upstairs.",
+      "article_link": "https://whatnow.com/philadelphia/restaurants/saints-sippers-pairs-good-news-good-coffee-with-new-south-jersey-shop/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Heirloom & Company",
+      "location": "461 Flat Shoals Ave SE, Atlanta, GA 30316",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will open",
+      "short_description": "Heirloom & Company intends to open a combined grocery store and café at 461 Flat Shoals Ave SE in East Atlanta Village next spring. The venue will share the former East Atlanta Animal Clinic with a forthcoming wine bar.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/heirloom-company-bringing-cafe-store-to-east-atlanta-village/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Soraya",
+      "location": "160 W Fort St 1st Floor, Ste 100, Detroit, MI 48226",
+      "event_type": "Closing",
+      "event_date": "November 28, 2026",
+      "status": "closed permanently",
+      "short_description": "Detroit sushi restaurant Soraya announced it would close permanently after serving its final meal on November 28, 2026. The owners posted the closure on social media, thanking the community and staff.",
+      "article_link": "https://whatnow.com/detroit/restaurants/a-modern-sushi-restaurant-in-detroit-has-served-its-final-meal/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Bistro Beau Garçon",
+      "location": "101 N Park Square, Marietta, GA 30060",
+      "event_type": "Opening",
+      "event_date": "by Valentine’s Day in 2027",
+      "status": "expected to open by Valentine’s Day in 2027",
+      "short_description": "Bistro Beau Garçon, a new French restaurant, will take over the former Sugar Cakes Bistro location at 101 North Park Square in Marietta Square. Chef Mike Fuller announced plans for exterior renovations and the restaurant is expected to open by Valentine’s Day in 2027.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/bistro-beau-garcon-joining-marietta-square/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "CRÚ Wine Bar & Bistro",
+      "location": "2130 Medley Blvd, Johns Creek, GA 30097",
+      "event_type": "Opening",
+      "event_date": "December 2",
+      "status": "scheduled to open on December 2",
+      "short_description": "CRÚ Wine Bar & Bistro is opening a new location at Medley in Johns Creek. The restaurant is scheduled to open on December 2 and will add a wine‑focused dining option to the mixed‑use development.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/a-new-wine-focused-restaurant-is-coming-to-this-johns-creek-development/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "El Cuerno Taqueria & Bar",
+      "location": "11890 Douglas Rd, Alpharetta, GA 30005",
+      "event_type": "Closing",
+      "event_date": "Not specified",
+      "status": "permanently closed",
+      "short_description": "El Cuerno Taqueria & Bar at 11890 Douglas Road in Alpharetta has been sold to restaurateur Alex Magana. The website now lists the 3,000‑square‑foot Mexican‑inspired restaurant as permanently closed.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/el-cuerno-taqueria-bar-changes-hands-in-alpharetta/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "The Shop Midtown",
+      "location": "1720 J St, Sacramento, CA 95811",
+      "event_type": "Closing",
+      "event_date": "November 26",
+      "status": "shut down permanently",
+      "short_description": "The Shop Midtown, a family‑owned American comfort food restaurant and bar in Sacramento, announced its permanent closure. The venue officially closed its doors on November 26 after its Thanksgiving Day service.",
+      "article_link": "https://whatnow.com/sacramento/restaurants/a-family-owned-sacramento-restaurant-served-its-final-thanksgiving-meal-before-closing/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Drugstore",
+      "location": "172 W 4th St, New York, NY 10014",
+      "event_type": "Opening",
+      "event_date": "December 5",
+      "status": "opening on December 5",
+      "short_description": "Drugstore, a wellness‑focused cafe, is opening its first permanent flagship location at 172 West 4th Street in Manhattan’s West Village. Restaurateur Jeremy Fall confirmed the opening date as December 5.",
+      "article_link": "https://whatnow.com/new-york/restaurants/a-wellness-focused-cafe-is-preparing-to-open-in-new-yorks-west-village/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Heytea – Matcha Lab",
+      "location": "164 Ludlow St, New York, NY 10002",
+      "event_type": "Opening",
+      "event_date": "November 16",
+      "status": "opened",
+      "short_description": "Heytea opened its first Matcha Lab in New York City on the Lower East Side at 164 Ludlow Street on November 16. The store is dedicated solely to matcha drinks, desserts and related creations, featuring a design with exposed brick and stainless‑steel accents. It marks the brand’s fourth specialized concept in New York.",
+      "article_link": "https://whatnow.com/new-york/restaurants/a-new-matcha-only-store-has-opened-on-new-yorks-lower-east-side/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Kolache Factory",
+      "location": "26131 La Paz Rd b1, Mission Viejo, CA 92691",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to expand",
+      "short_description": "Kolache Factory announced plans to open a new bakery‑café in Mission Viejo, taking over the storefront at 26131 La Paz Road, Suite B1. The location will be operated by local franchisees who already run the chain’s Tustin and Huntington Beach sites. The article does not provide a specific opening date.",
+      "article_link": "https://whatnow.com/orange-county/restaurants/kolache-factory-plans-third-oc-location-in-mission-viejo/",
+      "published_date": "November 30, 2026"
+    },
+    {
+      "store_name": "Hoodrolls Hibachi",
+      "location": "1841 E Highland Dr, Jonesboro, AR 72401",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "signage is up and hiring is underway",
+      "short_description": "Hoodrolls Hibachi is preparing to launch a new restaurant at 1841 E Highland Drive in Jonesboro, Arkansas. Signage is up and hiring is underway, indicating an opening is expected in the near future. The concept will offer hibachi and soul‑infused cuisine as a sibling to the existing Hoodrolls location.",
+      "article_link": "https://whatnow.com/memphis/restaurants/hoodrolls-hibachi-getting-ready-to-feed-jonesboro/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "HTeaO",
+      "location": "N Yampa St & Green Valley Ranch BlvdDenver, CO 80249",
+      "event_type": "Opening",
+      "event_date": "Q1 2028",
+      "status": "still in the early planning stages",
+      "short_description": "HTeaO is planning its first Denver drive‑thru store in the Green Valley Ranch neighborhood near Yampa Street and Green Valley Ranch Boulevard. The proposal calls for a 3,400‑square‑foot building with an anticipated opening in Q1 2028. The project is still in the early planning stages.",
+      "article_link": "https://whatnow.com/denver/restaurants/green-valley-ranch-targeted-for-hteao-expansion/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "Supreme Dumplings",
+      "location": "303 Memorial City Way, Suite 730, Houston, TX 77024",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to expand",
+      "short_description": "Supreme Dumplings intends to add a new restaurant in Houston’s Memorial City Mall at 303 Memorial City Way, Suite 730. The 4,149‑square‑foot space is slated for remodeling with work expected to finish around March, targeting an opening sometime next year. No exact opening date has been disclosed.",
+      "article_link": "https://whatnow.com/houston/restaurants/supreme-dumplings-plans-another-tx-outpost/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "Crafthouse North",
+      "location": "901 Warrior Way, Bldg. 1, Suite 101, Mount Pleasant (SC)",
+      "event_type": "Opening",
+      "event_date": "beginning of 2028",
+      "status": "opening planned for the beginning of 2028",
+      "short_description": "Crafthouse North is relocating to the Cape Landing mixed‑use development in Carolina Park. Construction is expected to start in early 2027, and the new 3,000‑sq‑ft space will feature a larger kitchen, patio, and kids’ playground. The current location remains open while the move is prepared.",
+      "article_link": "https://whatnow.com/charleston/restaurants/crafthouse-north-moving-to-carolina-park-in-2028/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "The Homemade Kitchen",
+      "location": "3724 Shirlwood Ave, Memphis, TN 38122",
+      "event_type": "Opening",
+      "event_date": "late 2027",
+      "status": "aiming to have The Homemade Kitchen up and running in late 2027",
+      "short_description": "Founder Kat Gordon plans to open a new cooking‑school space for The Homemade Kitchen after obtaining a variance for 3724 Shirlwood Avenue. The venue will operate only while classes are in session, accommodating 8‑12 students per class. The project is targeted for completion in late 2027.",
+      "article_link": "https://whatnow.com/memphis/restaurants/the-homemade-kitchen-headed-to-high-point-terrace/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "Archer Hotel Charleston (formerly The Ansonborough Hotel)",
+      "location": "21 Hasell St, Charleston, SC 29401",
+      "event_type": "Opening",
+      "event_date": "January 26",
+      "status": "will officially become Archer Hotel Charleston on January 26",
+      "short_description": "The historic Ansonborough Hotel will transition to new ownership and be rebranded as Archer Hotel Charleston, the first Archer property in South Carolina. The change is slated for early next year, with the official rename occurring on January 26. The hotel will retain its historic character while adding Archer’s signature amenities.",
+      "article_link": "https://whatnow.com/charleston/restaurants/the-ansonborough-will-become-part-of-the-archer-hotel-collection/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "Brothers & Beer IV",
+      "location": "1132 Devine St, Columbia, SC 29201",
+      "event_type": "Opening",
+      "event_date": "December",
+      "status": "working toward a launch sometime in December",
+      "short_description": "Brothers & Beer is adding a fourth location in Columbia, slated for 1132 Devine St. The chain confirmed the new restaurant is “working toward a launch sometime in December.” No exact opening date has been announced.",
+      "article_link": "https://whatnow.com/charleston/restaurants/brothers-beer-headed-to-devine-street-in-columbia/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "Ivy City Smokehouse",
+      "location": "9033 Central Ave, Capitol Heights, MD 20743",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "Construction is officially underway",
+      "short_description": "Construction has begun on Ivy City Smokehouse’s new Capitol Heights site at 9033 Central Ave. The project was first announced in 2019, and while an opening timeline is not yet available, the venue is expected to be ready in early‑to‑mid 2027.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/construction-underway-on-new-ivy-city-smokehouse/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "La Bonne Vache",
+      "location": "3265 Prospect St NW, Washington, DC 20007",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "owners are taking the necessary steps to repair and reopen, hopefully in the near future",
+      "short_description": "After an electrical fire damaged its storefront, La Bonne Vache is planning a comeback. The owners have submitted renovation plans and are raising funds, aiming to reopen the French‑inspired bistro soon.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/la-bonne-vache-working-towards-comeback/",
+      "published_date": "November 29, 2026"
+    },
+    {
+      "store_name": "MeyUmi Izakaya",
+      "location": "4242 S Tamiami Trl, Sarasota, FL 34231",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "expected to launch before the new year",
+      "short_description": "A new izakaya called MeyUmi Izakaya will occupy the southeast corner of South Tamiami Trail and Kenilworth Street in Sarasota. A restaurant representative confirmed the venue is expected to open before the new year.",
+      "article_link": "https://whatnow.com/tampa/restaurants/meyumi-izakaya-opening-in-sarasota-before-years-end/",
+      "published_date": "November 29, 2026"
     }
   ],
   "non_working": [
