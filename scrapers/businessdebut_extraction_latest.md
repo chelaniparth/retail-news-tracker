@@ -1,14 +1,7 @@
-**Extracted Data**
-
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| Crooked Cow | 2330 Palm Ridge Rd Unit 9, Sanibel, FL 33957 | Opening | Not specified | Now open | Crooked Cow has returned to Sanibel after losing its previous island location to Hurricane Ian. It is a family‑friendly dessert shop offering ice cream, cookies, brownies, chocolates, boba, espresso drinks, protein shakes and flatbreads. | https://www.businessdebut.com/6-new-coming-soon-lee-county-restaurants-nov-27-2026/ | 2026-11-27 |
-| LowBrow Pizza & Beer | 27815 Midtown Promenade Ave, Suite 100, Bonita Springs, FL 34135 | Opening | December | Targeting an opening by the end of December. | LowBrow Pizza & Beer plans a 190‑seat second location with a large patio, themed booths, custom artwork and a major mural. The menu will feature pizza, cocktails and a rotating selection of Florida craft beers. | https://www.businessdebut.com/6-new-coming-soon-lee-county-restaurants-nov-27-2026/ | 2026-11-27 |
-| Sol Tequila | 1661 Estero Blvd, Ste 11-14, Fort Myers Beach, FL 33931 | Opening | December or January | Targeting late December or early January. | Sol Tequila will replace Mr. Tequila on Fort Myers Beach, offering a coastal Mexican menu with indoor and outdoor seating for up to 199 guests. Hours are planned for 11 a.m.–9 p.m. Sun‑Thu and 11 a.m.–10 p.m. Fri‑Sat. | https://www.businessdebut.com/6-new-coming-soon-lee-county-restaurants-nov-27-2026/ | 2026-11-27 |
-| Daria's German Restaurant | 3571 Del Prado Blvd N, Suite 13+14, Cape Coral, FL 33909 | Opening | Not specified | Coming soon, with the project still under development. | Daria's German Restaurant is a full‑service German eatery under development, featuring breakfast, lunch and dinner, an open kitchen, stage and event space. Menu highlights include schnitzel varieties, Angus beef goulash with spaetzle, German beers, wines and cocktails. | https://www.businessdebut.com/6-new-coming-soon-lee-county-restaurants-nov-27-2026/ | 2026-11-27 |
-| Sandy Bottom's Bar & Grill | 2301 Estero Blvd, Fort Myers Beach, FL 33931 | Opening | June '27 | Targeting a June '27 opening. | Sandy Bottom's Bar & Grill is being rebuilt as a roughly 4,000‑square‑foot venue with a tiki bar, daily entertainment and a mix of Ohio comfort food and Florida seafood. Early menu plans include slow‑braised beef short ribs, pizza and grouper sandwiches. | https://www.businessdebut.com/6-new-coming-soon-lee-county-restaurants-nov-27-2026/ | 2026-11-27 |
+| MeyUmi Izakaya | 4242 Tamiami Trail, Sarasota, FL 34231 | Opening | Saturday, December 26 | plans to open | Chef‑owner Tolga Mutlu is set to open MeyUmi Izakaya, a Japanese‑style izakaya with Turkish influences, at 4242 Tamiami Trail in Sarasota, FL. The restaurant will seat about 40 guests and is scheduled to open on Saturday, December 26. It will feature a menu blending Japanese and Turkish flavors. | https://www.businessdebut.com/international-chef-opening-meyumi-izakaya-in-sarasota/ | 2026-12-01 |
+| Awe So Sweet | 5103 Hwy 17, Awendaw, SC 29429 | Opening | mid-January | targeting a mid-January opening | Awe So Sweet, a 1950s‑style ice‑cream and sweets shop, is planning to open in Awendaw, SC at 5103 Hwy 17. Owner Dorcas Rhodes aims for a mid‑January opening, offering artisan ice cream, baked goods, and coffee in a retro‑designed 300‑sq‑ft space. | https://www.businessdebut.com/awe-so-sweet-opening-in-awendaw-with-1950s-flair/ | 2026-12-01 |
 
----
-
-**Non-working or unusable articles List:**  
-None
+Non-working or unusable articles List:
+• None
