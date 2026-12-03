@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -26790,6 +26790,506 @@
       "short_description": "planned",
       "article_link": "A new restaurant and speakeasy‑style destination is planned for Philadelphia’s Jewelers’ Row at 808 Chestnut St. The project will feature a Japanese restaurant in the front and a Cambodian speakeasy with a hidden entrance in the back, led by the team behind Javelin. The application was filed in October and the establishment is identified as “Washoko \\",
       "published_date": "Novel.”"
+    },
+    {
+      "store_name": "El Born",
+      "location": "1111 NE 125th St, North Miami, FL 33161",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "coming soon",
+      "short_description": "El Born is the newest restaurant from CM Hospitality, slated to serve Spanish tapas and Mediterranean seafood at 1111 NE 125th Street in North Miami. Founder Alberto Garcia says the debut is expected between March and April. The concept aims to offer a casual, affordable dining experience.",
+      "article_link": "https://whatnow.com/miami/restaurants/owner-of-calamillor-debuting-new-concept-el-born-in-north-miami/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "The Twisted Birch",
+      "location": "400 Barton Blvd., Suites 101 and 102, Rockledge",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "opening date has not yet been announced",
+      "short_description": "The Twisted Birch plans to return to Rockledge with a new location at 400 Barton Blvd., Suites 101‑102. A food‑service application filed on December 2 2026 shows the project is in process, but no opening date has been provided. The venue will feature a sports‑bar atmosphere with live music, trivia, and a full bar.",
+      "article_link": "https://whatnow.com/orlando/restaurants/the-twisted-birch-preparing-for-new-central-florida-location/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Harar Coffee",
+      "location": "16251 E Colfax Ave, Suite 111, Aurora, CO 80011",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Harar Coffee is set to open at 16251 E Colfax Avenue, Suite 111 in Aurora, adding a new café to the location that already houses Harar Market. The business is building anticipation online and invites visitors to join a mailing list for a grand‑opening offer. Details on the menu and exact opening date have not yet been announced.",
+      "article_link": "https://whatnow.com/denver/restaurants/harar-coffee-is-brewing-up-a-new-arrival-in-aurora/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "The Crispy Cluck",
+      "location": "2101 Epcot Resorts Blvd, Lake Buena Vista, FL 32830",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "expected to open later in 2027",
+      "short_description": "The Crispy Cluck, a quick‑service fried‑chicken concept by Working to Give, will replace Blue Ribbon Corn Dogs at Disney’s BoardWalk. The new venue is slated to arrive later in 2027, offering chicken sliders, skewers, and other shareable items. No exact opening date has been disclosed.",
+      "article_link": "https://whatnow.com/orlando/restaurants/the-crispy-cluck-bringing-fried-chicken-to-disneys-boardwalk/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Blue Ribbon Corn Dogs",
+      "location": "2101 Epcot Resorts Blvd, Lake Buena Vista, FL 32830",
+      "event_type": "Closing",
+      "event_date": "Not specified",
+      "status": "will continue operating until the transition takes place",
+      "short_description": "Blue Ribbon Corn Dogs, currently operating at Disney’s BoardWalk, will close when The Crispy Cluck takes over the space. The article notes the existing concept opened in 2024 and will remain open until the transition, though no specific closing date is given.",
+      "article_link": "https://whatnow.com/orlando/restaurants/the-crispy-cluck-bringing-fried-chicken-to-disneys-boardwalk/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Stone Cafe",
+      "location": "5890 S Alkire St, Littleton, CO 80127",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "opening date will be set once those preparations are complete",
+      "short_description": "Stone Cafe is preparing to open at 5890 S Alkire Street through a partnership between Waterstone Church and Stepping Stone Support Center. Construction began this year, and the cafe will serve specialty coffee and pastries while providing job‑skill training. An opening date will be announced after furniture installation and staff training are finished.",
+      "article_link": "https://whatnow.com/denver/restaurants/stone-cafe-bringing-coffee-and-community-to-littleton/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "J.SANN & SON",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "February 2027",
+      "status": "preparing to open",
+      "short_description": "J.SANN & SON is developing a hospitality destination in Miami’s Wynwood that will combine a premium cigar shop, working cigar factory, bar, chef‑driven dining and live entertainment. The venue is slated to open in February 2027. The project is being led by Jonathan Drew Sann and chef Julia Ning.",
+      "article_link": "https://whatnow.com/miami/restaurants/j-sann-son-bringing-cigar-factory-bar-and-live-entertainment-to-miamis-wynwood-in-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Bobcat Brew",
+      "location": "7674 US-301, Bryceville, FL 32009",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "project remains in the planning stages",
+      "short_description": "Bobcat Brew, LLC has submitted a permit application to open a new establishment at 7674 U.S. Highway 301 in Bryceville, Florida. The project is currently in the county’s initial review process and remains in the planning stages. No opening date has been announced.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/bobcat-brew-plans-new-business-in-bryceville/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "The Partisan",
+      "location": "40 Loisaida Ave., New York, NY 10009",
+      "event_type": "Opening",
+      "event_date": "March 2027",
+      "status": "gearing up for its East Village debut",
+      "short_description": "The Partisan is a proposed all‑day cafe and bar with an on‑site bookstore that plans to open at 40 Loisaida Ave. in Manhattan’s East Village. The filing indicates a 24‑foot bar, seating and a liquor license, with a target debut in March 2027. The concept is still working through permitting and licensing.",
+      "article_link": "https://whatnow.com/new-york/restaurants/east-village-cafe-bar-to-pair-coffee-and-cocktails-with-an-on-site-bookstore/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Willis Show Bar",
+      "location": "4156 3rd Ave, Detroit, MI 48201",
+      "event_type": "Opening",
+      "event_date": "by the end of December",
+      "status": "returning by the end of the year",
+      "short_description": "Willis Show Bar, an historic Detroit bar, is set to return under new ownership by Skyline Hospitality at 4156 3rd Avenue. The owners plan to introduce specialty cocktails and food, with an official opening expected by the end of December 2026. Details on the menu will be released closer to the opening date.",
+      "article_link": "https://whatnow.com/detroit/restaurants/willis-show-bar-to-serve-cocktails-under-new-ownership-in-cass-corridor/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Twenty Six Coffee Co.",
+      "location": "1790 Peachtree Pkwy, Cumming, GA 30041",
+      "event_type": "Opening",
+      "event_date": "spring 2027",
+      "status": "targeting a spring 2027 opening",
+      "short_description": "Twenty Six Coffee Co. plans to open a 1,300‑square‑foot coffee shop in Cumming, Georgia, at 1790 Peachtree Parkway, Suite 204. Owner Buddy Bewick aims for a spring 2027 opening after a full build‑out of the former dance studio. The shop will serve traditional coffee, refreshers, and in‑house pastries.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/twenty-six-coffee-co-opening-in-cumming-next-spring/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Shoreline Dogs & Sweets",
+      "location": "Disney’s BoardWalk, Orlando",
+      "event_type": "Opening",
+      "event_date": "early 2027",
+      "status": "expected to open in early 2027",
+      "short_description": "A new quick‑service concept will serve gourmet hot dogs, loaded fries and sweet treats on Disney’s BoardWalk. It will occupy the former Big River Grille & Brewing Works space.",
+      "article_link": "https://whatnow.com/orlando/restaurants/shoreline-dogs-sweets-bringing-gourmet-hot-dogs-to-disneys-boardwalk-in-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "The Crispy Cluck",
+      "location": "Disney’s BoardWalk, Orlando",
+      "event_type": "Opening",
+      "event_date": "later in 2027",
+      "status": "expected to replace the Blue Ribbon Corn Dog kiosk later in 2027",
+      "short_description": "The Crispy Cluck is an upcoming fried‑chicken concept slated for Disney’s BoardWalk. It will take over the Blue Ribbon Corn Dog kiosk later in 2027.",
+      "article_link": "https://whatnow.com/orlando/restaurants/shoreline-dogs-sweets-bringing-gourmet-hot-dogs-to-disneys-boardwalk-in-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Sydel’s Coffee",
+      "location": "200 Towne Lake Pkwy, Woodstock, GA 30188",
+      "event_type": "Opening",
+      "event_date": "April 2027",
+      "status": "Slated to open in April 2027",
+      "short_description": "A family‑run coffee shop will bring matcha, coffee and European‑inspired pastries to the Woodstock Mill District. The 1,200‑sq‑ft shop is still finalizing its design and menu.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/sydels-coffee-joining-woodstock-mill-district-next-year/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Izakaya Nua",
+      "location": "5 St Marks Pl., New York, NY 10003",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "plans to bring its flavor to the East Village",
+      "short_description": "A Japanese‑Thai restaurant will open at 5 St. Marks Place, offering Isan‑inspired dishes in a 65‑seat space. The team is working through permitting and licensing.",
+      "article_link": "https://whatnow.com/new-york/restaurants/east-village-to-welcome-new-japanese-thai-restaurant-with-isan-flavors/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Raising Cane’s",
+      "location": "4214 E Main St, Ventura, CA 93003",
+      "event_type": "Opening",
+      "event_date": "December 7, 2026",
+      "status": "scheduled to open on December 7",
+      "short_description": "Raising Cane’s will open its third Ventura County location, featuring its signature chicken fingers and a grand‑opening ribbon‑cutting ceremony. Promotions include giveaways for early customers.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-popular-chicken-finger-chain-is-opening-a-new-california-restaurant-this-december/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Gata Mágica Café and Lounge",
+      "location": "1762 N High St, Columbus, OH 43201, United States",
+      "event_type": "Closing",
+      "event_date": "December 11, 2026",
+      "status": "will close its doors on December 11",
+      "short_description": "The cat‑themed café near Ohio State University announced it will shut down on December 11 due to economic and safety concerns. The owners thanked the community and invited a final visit before closing.",
+      "article_link": "https://whatnow.com/columbus/restaurants/this-unique-columbus-cat-themed-cafe-is-closing-its-doors-this-december/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Michael’s English Muffins",
+      "location": "Spring Forest Road, Raleigh, NC, 27616",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to move into a substantially larger space; targeting a move before the 2027 holiday season",
+      "short_description": "Michael’s English Muffins signed a lease for Suite 110 on Spring Forest Road, moving from its current Suite 114 location. The bakery will triple its footprint to support retail and wholesale production and hopes to complete the move before the 2027 holiday season. No specific opening date has been announced.",
+      "article_link": "https://whatnow.com/charlotte/restaurants/michaels-english-muffins-expands-its-raleigh-footprint-as-wholesale-business-grows/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "JZ Express",
+      "location": "3940-3942 N. 46th Avenue, Hollywood, FL 33312",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "application is currently listed as in process",
+      "short_description": "A new restaurant called JZ Express is planned for 3940‑3942 N. 46th Avenue in Hollywood. The filing with the Florida DBPR shows the business name and that the application is in process, but no opening date or concept details have been released.",
+      "article_link": "https://whatnow.com/miami/restaurants/jz-express-plans-new-restaurant-in-hollywood/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Chipotle Mexican Grill",
+      "location": "6150 Laurel Canyon Boulevard, North Hollywood, CA 91606",
+      "event_type": "Opening",
+      "event_date": "December 7, 2026",
+      "status": "scheduled to open on December 7",
+      "short_description": "Chipotle Mexican Grill will open a new North Hollywood restaurant at 6150 Laurel Canyon Boulevard. The location is scheduled to open on December 7, bringing the brand’s Mexican‑inspired menu to the neighborhood.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-major-mexican-fast-casual-chain-is-opening-two-new-los-angeles-area-locations/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Chipotle Mexican Grill",
+      "location": "413 N Pacific Coast Hwy, Suite 100B, Redondo Beach, CA 90277",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "scheduled to open before the end of the year",
+      "short_description": "Chipotle is also opening a Redondo Beach location at 413 N Pacific Coast Hwy, Suite 100B. The restaurant is scheduled to open before the end of the year, expanding the chain’s presence in the Los Angeles area.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-major-mexican-fast-casual-chain-is-opening-two-new-los-angeles-area-locations/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "LittleFoot Matcha",
+      "location": "228 Fayetteville Street, Raleigh, NC 27601, USA",
+      "event_type": "Opening",
+      "event_date": "December 29, 2026",
+      "status": "tentatively targeted for December 29, 2026",
+      "short_description": "LittleFoot Matcha is relocating its pop‑up to a permanent brick‑and‑mortar space at 228 Fayetteville Street, taking over the existing coffee shop inside The News Agent Shop. The move, aimed at adding indoor seating and an expanded beverage menu, is tentatively targeted for December 29, 2026.",
+      "article_link": "https://whatnow.com/charlotte/restaurants/littlefoot-matcha-prepares-to-relocate-to-new-raleigh-cafe-space/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Altruist Brewing Co.",
+      "location": "559 Main St, Sturbridge, MA 01518, United States",
+      "event_type": "Closing",
+      "event_date": "end of December",
+      "status": "will be closing at the end of December",
+      "short_description": "After nine years, Altruist Brewing Co. announced it will close its taproom at 559 Main St in Sturbridge at the end of December. The brewery thanked the community and plans a final month of celebrations before shutting its doors.",
+      "article_link": "https://whatnow.com/boston/restaurants/beloved-massachusetts-brewery-prepares-to-pour-its-last-beers-by-decembers-end/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Café Lily",
+      "location": "308 W Ponce de Leon Ave Ste B, Decatur, GA 30030",
+      "event_type": "Closing",
+      "event_date": "December 20",
+      "status": "will close permanently on December 20",
+      "short_description": "Café Lily, a Mediterranean restaurant in Decatur, announced it will close permanently on December 20 after 27 years. The decision was driven by staffing challenges, rising costs, and increasing rent. Customers shared memories and reactions to the upcoming closure.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/after-27-years-beloved-decatur-restaurant-is-preparing-to-close-its-doors/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Nawab’s Legendary BBQ",
+      "location": "228 Queen St W, Toronto, ON M5V 1Z6, Canada",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planning to open",
+      "short_description": "Nawab’s Legendary BBQ, known for South Asian‑inspired barbecue, is preparing to open its first Toronto location at 228 Queen St. W, taking over a former Pizza Pizza space. The brand has existing locations in Mississauga and Brampton and also plans a Scarborough site. An official opening date has not yet been announced.",
+      "article_link": "https://whatnow.com/toronto/restaurants/nawabs-legendary-bbq-brings-south-asian-bbq-flavors-to-torontos-queen-west/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Filleman House",
+      "location": "517 E Grayson St, San Antonio, TX 78215",
+      "event_type": "Opening",
+      "event_date": "December 1",
+      "status": "opened Tuesday, Dec. 1",
+      "short_description": "Filleman House, the first solo project from Chef Diego Galicia, opened Tuesday, Dec. 1 in San Antonio’s Government Hill neighborhood. The restaurant offers a menu inspired by global travels and operates Tuesday‑Saturday from 5 p.m. to midnight.",
+      "article_link": "https://whatnow.com/san-antonio/restaurants/filleman-house-opens-in-san-antonios-government-hill-neighborhood/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Dead Presidents Pub and Restaurant",
+      "location": "618 N Union St, Wilmington, DE 19805, United States",
+      "event_type": "Closing",
+      "event_date": "December 23",
+      "status": "will officially close on December 23",
+      "short_description": "Dead Presidents Pub and Restaurant, a Wilmington bar with presidential memorabilia, will serve its final customers on December 23. Owner Raughley is retiring after nearly 17 years in business. The announcement encourages patrons to visit before the closure.",
+      "article_link": "https://whatnow.com/philadelphia/restaurants/a-nearly-17-year-old-wilmington-pub-is-getting-ready-to-say-goodbye/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Roots Cafe (Madison Park location)",
+      "location": "5021 South Blvd, Charlotte, NC 28217, United States",
+      "event_type": "Opening",
+      "event_date": "early 2027",
+      "status": "preparing to open",
+      "short_description": "Roots Cafe is preparing to open a second Charlotte location at Madison Corners Shopping Center in early 2027. The phased rollout will start with a coffee shop before expanding to a full kitchen and dining area. The original South End location will remain open through the end of 2027.",
+      "article_link": "https://whatnow.com/charlotte/restaurants/roots-cafe-moves-forward-with-madison-park-opening-in-early-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Ej’s Seafood",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to set up its first brick and mortar location",
+      "short_description": "Ej’s Seafood, a fast‑casual concept from Jackson, Mississippi, is launching its first brick‑and‑mortar restaurant. The owners have started a GoFundMe to finance kitchen equipment, but no location or opening date has been disclosed. The campaign aims to raise funds so the restaurant can open as soon as possible.",
+      "article_link": "https://whatnow.com/memphis/restaurants/ejs-seafood-planning-brick-and-mortar/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Color Magic Coffee",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "summer 2027",
+      "status": "is planning a standalone café",
+      "short_description": "Color Magic Coffee is developing a standalone café in the San Diego area, with an anticipated opening in summer 2027. The exact location has not been announced, and the current pop‑up operates by appointment at 216 S. Tremont Street. The concept will prohibit laptops and Wi‑Fi to focus on coffee and conversation.",
+      "article_link": "https://whatnow.com/san-diego/restaurants/color-magic-coffee-plans-standalone-cafe-for-summer-2027/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Egg Tuck",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "exploring the possibility of opening a second San Diego County location",
+      "short_description": "Egg Tuck is evaluating a possible second San Diego County restaurant in La Jolla, though the project remains tentative and no timeline has been set. Franchisee Ryan Son confirmed the plans are still preliminary. The brand’s first San Diego location opened in Little Italy in August.",
+      "article_link": "https://whatnow.com/san-diego/restaurants/egg-tuck-considers-potential-second-san-diego-location-in-la-jolla/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Ship in A Bottle",
+      "location": "4427 SE Division St, Portland, OR 97206",
+      "event_type": "Opening",
+      "event_date": "April 1, 2027",
+      "status": "plans to open on April 1, 2027",
+      "short_description": "Ship in A Bottle plans a new oyster bar at 4427 SE Division St in Portland’s Richmond neighborhood. Owner Arturo Ayala says the venue, with 36 indoor and 20 outdoor seats, is slated to open on April 1, 2027, pending build‑out. Hours will include Thursday‑Friday evenings and full‑day service on weekends.",
+      "article_link": "https://whatnow.com/portland/restaurants/ship-in-a-bottle-plans-an-oyster-bar-on-southeast-division-street/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Kuroshio Sushi",
+      "location": "7905 Engineer Rd, San Diego, CA 92111",
+      "event_type": "Opening",
+      "event_date": "between late 2026 and early 2027",
+      "status": "targeting an opening between late 2026 and early 2027",
+      "short_description": "Kuroshio Sushi intends to open a Japanese seafood restaurant at 7905 Engineer Rd in San Diego’s Convoy District. Chef Abraham Valenzuela says the opening is targeted for late 2026 to early 2027, subject to permitting. The concept will blend traditional Japanese cuisine with contemporary flavors.",
+      "article_link": "https://whatnow.com/san-diego/restaurants/kuroshio-bringing-japanese-seafood-concept-to-san-diegos-convoy-district/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Joe & The Juice",
+      "location": "5460 W Lovers Lane, Suite 238, Dallas, TX 75209",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Joe & The Juice plans to open a second Dallas café in Inwood Village, taking over a 2,000‑sq ft space at 5460 W. Lovers Lane, Suite 238. Construction is slated for March 2027 with completion targeted for early June 2027.",
+      "article_link": "https://whatnow.com/dallas/restaurants/joe-the-juice-plans-a-second-dallas-cafe/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Merit Coffee",
+      "location": "3024 Cockrell Avenue, Suite 100, Fort Worth, TX 76109",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "getting ready to open",
+      "short_description": "Merit Coffee is preparing a new location in Fort Worth at 3024 Cockrell Avenue, Suite 100 within the Morado on Berry student‑living community. Construction is set to begin Jan 4 2027 and finish July 31 2027, with a Fall 2027 opening anticipated.",
+      "article_link": "https://whatnow.com/dallas/restaurants/merit-coffee-working-on-new-tcu-location/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Homemade with Love",
+      "location": "3315 N Harlem Ave, Chicago, IL 60634",
+      "event_type": "Opening",
+      "event_date": "January 2027",
+      "status": "coming soon",
+      "short_description": "Homemade with Love will open its second bakery/café at 3315 N Harlem Avenue in Chicago, aiming for a January 2027 opening pending permits. The new shop follows the original Montgomery location and will offer conchas and coffee drinks.",
+      "article_link": "https://whatnow.com/chicago/restaurants/homemade-with-love-bringing-conchas-and-drinks-to-citys-west-side/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Ernie’s Texas Hot Chicken",
+      "location": "1119 Fenwick Dr, Suite 206, Laredo, TX 78041",
+      "event_type": "Opening",
+      "event_date": "mid-January 2027",
+      "status": "getting ready to open",
+      "short_description": "Ernie’s Texas Hot Chicken is set to open its first brick‑and‑mortar restaurant in Laredo at 1119 Fenwick Drive, Suite 206, replacing two existing tenants in mid‑January 2027. The 2,600‑sq ft space will combine hot chicken and barbecue concepts.",
+      "article_link": "https://whatnow.com/san-antonio/restaurants/ernies-texas-hot-chicken-coming-to-laredo-in-january/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Fortuna Bakery and Coffee",
+      "location": "10880 W Colonial Dr, Ocoee, FL 34761",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "Opening dates are still to be determined",
+      "short_description": "Fortuna Bakery and Coffee filed permits for a new café at 10880 W Colonial Drive in Ocoee, Florida. Opening dates have not been determined.",
+      "article_link": "https://whatnow.com/orlando/restaurants/fortuna-bakery-and-coffee-expanding-with-two-new-central-florida-cafes/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Fortuna Bakery and Coffee",
+      "location": "27 Steves Rd #15, Clermont, FL 34711",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "Opening dates are still to be determined",
+      "short_description": "Fortuna Bakery and Coffee also plans a second café at 27 Steves Road, Suite 15 in Clermont, Florida, with no set opening date yet.",
+      "article_link": "https://whatnow.com/orlando/restaurants/fortuna-bakery-and-coffee-expanding-with-two-new-central-florida-cafes/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Feng Cha Boba Tea",
+      "location": "2915 Washington Drive, Suite 200, Melissa, Texas",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing a new location",
+      "short_description": "Feng Cha Boba Tea is preparing a new Melissa location at 2915 Washington Drive, Suite 200. A project registration filed on November 30, 2026 identifies the space as a finish‑out for a franchise. A public opening date has not been announced.",
+      "article_link": "https://whatnow.com/dallas/restaurants/feng-cha-boba-tea-brings-its-specialty-drinks-to-melissa/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Rosa Mexicano",
+      "location": "120 W 45th St., New York, NY 10036",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will debut its latest location",
+      "short_description": "Rosa Mexicano announced a new restaurant at 120 W 45th St. in Manhattan’s Theatre District. The announcement was made via social media, highlighting the venue’s proximity to Broadway and Times Square. No opening date has been provided.",
+      "article_link": "https://whatnow.com/new-york/restaurants/rosa-mexicano-brings-elevated-flavors-to-manhattans-theatre-district/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Potbelly Sandwich Works",
+      "location": "Forsyth Towne Center, Cumming",
+      "event_type": "Opening",
+      "event_date": "December",
+      "status": "will open a franchise‑owned location … in December",
+      "short_description": "Potbelly Sandwich Works will open a franchise‑owned location at Forsyth Towne Center in Cumming in December",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Name not specified",
+      "location": "3120 Palm Way, Suite 150, Austin, TX 78758",
+      "event_type": "Remodel",
+      "event_date": "Not specified",
+      "status": "Construction is scheduled to begin on February 8, 2027",
+      "short_description": "A Texas Department of Licensing and Regulation filing shows a remodel project called Concept X for the space at 3120 Palm Way, Suite 150 in Austin. The work will focus on interior and patio of an existing single‑story restaurant tenant. Construction is scheduled to begin on February 8 2027 with completion expected June 21 2027.",
+      "article_link": "https://whatnow.com/austin/restaurants/new-restaurant-concept-planned-for-domain-northside-in-austin/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "NU Real Food",
+      "location": "266 Miracle Mile, Miami, FL 33134",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "An opening date and further details about the Coral Gables restaurant have not been announced.",
+      "short_description": "NU Real Food filed plans for a new fast‑casual Mediterranean‑inspired restaurant at 266 Miracle Mile in Coral Gables. The filing lists the business as NU Coral Gables and includes menu details, but no opening date has been announced. The company is seeking permits for the location.",
+      "article_link": "https://whatnow.com/miami/restaurants/nu-real-food-plans-coral-gables-location-on-miracle-mile/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Cookies N Cream",
+      "location": "13100 Spring Hill Dr, Spring Hill, FL 34609",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "No opening date has been determined yet for Cookies N Cream.",
+      "short_description": "Cookies N Cream, a new dessert shop, is under construction at 13100 Spring Hill Drive in Spring Hill, FL. Owner Carla says the shop will serve cookies, ice cream, milkshakes, coffee and alcohol‑infused ice cream. No opening date has been set yet.",
+      "article_link": "https://whatnow.com/tampa/restaurants/cookies-n-cream-bringing-something-sweet-to-spring-hill/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Sweet & Savory Collective",
+      "location": "2610 Daniel Ave, San Diego, CA 92111",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "The Sweet & Savory Collective may be preparing another addition to its San Diego portfolio, with a potential new location at 2610 Daniel Avenue in Linda Vista.",
+      "short_description": "The Sweet & Savory Collective filed a county application that could place a new location at 2610 Daniel Avenue in Linda Vista, San Diego. The collective’s portfolio includes Pop Pie Co., Stella Jean’s Ice Cream and Little While, but it has not confirmed the concept for the site. The project remains unconfirmed.",
+      "article_link": "https://whatnow.com/san-diego/restaurants/sweet-savory-collective-may-open-at-barrio-logan/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Nowon",
+      "location": "639 Lorimer St., Brooklyn, NY",
+      "event_type": "",
+      "event_date": "",
+      "status": "",
+      "short_description": "",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Sacred Pepper",
+      "location": "15405 N Dale Mabry Hwy, Tampa, FL 33618",
+      "event_type": "Opening",
+      "event_date": "December 2026",
+      "status": "preparing to reopen",
+      "short_description": "Sacred Pepper, founded in 2016, closed in September for renovations and is set to reopen this month at its North Dale Mabry location. The revamped restaurant will feature a 50‑seat Room 296 and a private dining area, with reservations opening on December 15.",
+      "article_link": "https://whatnow.com/tampa/restaurants/sacred-pepper-reopening-in-carrollwood/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Shenanigan’s Snug",
+      "location": "28260 N Tatum Blvd, Suite A7, Cave Creek, AZ 85331",
+      "event_type": "Opening",
+      "event_date": "December 1, 2026",
+      "status": "planned",
+      "short_description": "Shenanigan’s Snug is planned to occupy the former Loco J’s Tacos and Tequilas space at 28260 N. Tatum Blvd., Suite A7 in Cave Creek. The owners have listed December 1, 2026 as the estimated completion date for renovations, but an opening date and menu have not been announced.",
+      "article_link": "https://whatnow.com/phoenix/restaurants/shenanigans-snug-planned-for-north-phoenix/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Maya",
+      "location": "1191 1st Ave, New York, NY 10065",
+      "event_type": "Closing",
+      "event_date": "December 20",
+      "status": "closing",
+      "short_description": "Maya, a modern Mexican restaurant at 1191 First Avenue in Manhattan’s Upper East Side, announced it will close its location on December 20. The closure ends nearly 30 years of operation, with the owners thanking the community and hinting at a possible new location in New York City. The announcement was made via social media and has drawn nostalgic reactions from patrons.",
+      "article_link": "https://whatnow.com/new-york/restaurants/upper-east-side-mexican-restaurant-to-close-after-nearly-30-years/",
+      "published_date": "December 02, 2026"
     }
   ],
   "non_working": [

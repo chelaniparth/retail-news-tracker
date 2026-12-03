@@ -1,7 +1,283 @@
 {
-  "last_updated": "2026-12-02 16:48 UTC",
+  "last_updated": "2026-12-03 21:00 UTC",
   "total": 84,
   "data": [
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/miami/restaurants/owner-of-calamillor-debuting-new-concept-el-born-in-north-miami/",
+      "title": "Owner of CalaMillor Debuting New Concept ‘El Born’ in North Miami",
+      "address": "1111 NE 125th St, North Miami, FL 33161"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/orlando/restaurants/the-twisted-birch-preparing-for-new-central-florida-location/",
+      "title": "The Twisted Birch Preparing for New Central Florida Location",
+      "address": ""
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/denver/restaurants/harar-coffee-is-brewing-up-a-new-arrival-in-aurora/",
+      "title": "Harar Coffee Is Brewing Up a New Arrival in Aurora",
+      "address": "16251 E Colfax Ave, Aurora, CO 80011"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/orlando/restaurants/the-crispy-cluck-bringing-fried-chicken-to-disneys-boardwalk/",
+      "title": "The Crispy Cluck Bringing Fried Chicken to Disney's BoardWalk",
+      "address": "2101 Epcot Resorts Blvd, Lake Buena Vista, FL 32830"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/denver/restaurants/stone-cafe-bringing-coffee-and-community-to-littleton/",
+      "title": "Stone Cafe Bringing Coffee and Community to Littleton",
+      "address": "5890 S Alkire St, Littleton, CO 80127"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/miami/restaurants/j-sann-son-bringing-cigar-factory-bar-and-live-entertainment-to-miamis-wynwood-in-2027/",
+      "title": "J.SANN & SON Bringing Cigar Factory, Bar and Live Entertainment to Miami’s Wynwood in 2027",
+      "address": ""
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/jacksonville/restaurants/bobcat-brew-plans-new-business-in-bryceville/",
+      "title": "Bobcat Brew Plans New Business in Bryceville",
+      "address": "7674 US-301, Bryceville, FL 32009"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/east-village-cafe-bar-to-pair-coffee-and-cocktails-with-an-on-site-bookstore/",
+      "title": "East Village Bar to Pair Coffee and Cocktails With an On-Site Bookstore",
+      "address": "40 Loisaida Ave., New York, NY 10009"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/detroit/restaurants/willis-show-bar-to-serve-cocktails-under-new-ownership-in-cass-corridor/",
+      "title": "Willis Show Bar to Serve Cocktails Under New Ownership in Cass Corridor",
+      "address": "4156 3rd Ave, Detroit, MI 48201"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/atlanta/restaurants/twenty-six-coffee-co-opening-in-cumming-next-spring/",
+      "title": "Twenty Six Coffee Co. Opening in Cumming Next Spring | What Now Atlanta",
+      "address": "1790 Peachtree Pkwy, Cumming, GA 30041"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/orlando/restaurants/shoreline-dogs-sweets-bringing-gourmet-hot-dogs-to-disneys-boardwalk-in-2027/",
+      "title": "Shoreline Dogs & Sweets Bringing Gourmet Hot Dogs to Disney’s BoardWalk in 2027",
+      "address": ""
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/atlanta/restaurants/sydels-coffee-joining-woodstock-mill-district-next-year/",
+      "title": "Sydel’s Coffee Joining Woodstock Mill District Next Year | What Now Atlanta",
+      "address": "200 Towne Lake Pkwy, Woodstock, GA 30188"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/east-village-to-welcome-new-japanese-thai-restaurant-with-isan-flavors/",
+      "title": "East Village to Welcome New Japanese-Thai Restaurant With Isan Flavors",
+      "address": "5 St Marks Pl., New York, NY 10003"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/los-angeles/restaurants/a-popular-chicken-finger-chain-is-opening-a-new-california-restaurant-this-december/",
+      "title": "A Popular Chicken Finger Chain Is Opening a New California Restaurant This December",
+      "address": "4214 E Main St, Ventura, CA 93003"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/columbus/restaurants/this-unique-columbus-cat-themed-cafe-is-closing-its-doors-this-december/",
+      "title": "This Unique Columbus Cat-Themed Café Is Closing Its Doors This December",
+      "address": "1762 N High St, Columbus, OH 43201, United States"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/charlotte/restaurants/michaels-english-muffins-expands-its-raleigh-footprint-as-wholesale-business-grows/",
+      "title": "Michael’s English Muffins Expands Its Raleigh Footprint as Wholesale Business Grows",
+      "address": "Spring Forest Road, Raleigh, NC, 27616"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/miami/restaurants/jz-express-plans-new-restaurant-in-hollywood/",
+      "title": "JZ Express Plans New Restaurant in Hollywood",
+      "address": "3940 N 46th Ave, Hollywood, FL 33021, USA"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/los-angeles/restaurants/a-major-mexican-fast-casual-chain-is-opening-two-new-los-angeles-area-locations/",
+      "title": "A Major Mexican Fast-Casual Chain Is Opening Two New Los Angeles-Area Locations",
+      "address": ""
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/charlotte/restaurants/littlefoot-matcha-prepares-to-relocate-to-new-raleigh-cafe-space/",
+      "title": "LittleFoot Matcha Prepares to Relocate to New Raleigh Café Space",
+      "address": "The mahler building, 228 Fayetteville St, Raleigh, NC 27601, USA"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/boston/restaurants/beloved-massachusetts-brewery-prepares-to-pour-its-last-beers-by-decembers-end/",
+      "title": "Beloved Massachusetts Brewery Prepares to Pour Its Last Beers by December’s End",
+      "address": "559 Main St, Sturbridge, MA 01518, United States"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/atlanta/restaurants/after-27-years-beloved-decatur-restaurant-is-preparing-to-close-its-doors/",
+      "title": "After 27 Years, Beloved Decatur Restaurant Is Preparing to Close Its Doors",
+      "address": "308 W Ponce de Leon Ave Ste B, Decatur, GA 30030"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/toronto/restaurants/nawabs-legendary-bbq-brings-south-asian-bbq-flavors-to-torontos-queen-west/",
+      "title": "Nawab's Legendary BBQ Brings South Asian BBQ Flavors to Toronto's Queen West",
+      "address": "228 Queen St W, Toronto, ON M5V 1Z6, Canada"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/san-antonio/restaurants/filleman-house-opens-in-san-antonios-government-hill-neighborhood/",
+      "title": "Filleman House Opens in San Antonio's Government Hill Neighborhood | What Now San Antonio",
+      "address": "517 E Grayson St, San Antonio, TX 78215"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/philadelphia/restaurants/a-nearly-17-year-old-wilmington-pub-is-getting-ready-to-say-goodbye/",
+      "title": "A Nearly 17-Year-Old Wilmington Pub Is Getting Ready to Say Goodbye",
+      "address": "618 N Union St, Wilmington, DE 19805, United States"
+    },
+    {
+      "date": "December 03, 2026",
+      "url": "https://whatnow.com/charlotte/restaurants/roots-cafe-moves-forward-with-madison-park-opening-in-early-2027/",
+      "title": "Roots Cafe Moves Forward With Madison Park Opening in Early 2027",
+      "address": "5021 South Blvd, Charlotte, NC 28217, United States"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/memphis/restaurants/ejs-seafood-planning-brick-and-mortar/",
+      "title": "Ej’s Seafood Planning Brick and Mortar",
+      "address": ""
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/san-diego/restaurants/color-magic-coffee-plans-standalone-cafe-for-summer-2027/",
+      "title": "Color Magic Coffee Plans Standalone Café for Summer 2027",
+      "address": ""
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/san-diego/restaurants/egg-tuck-considers-potential-second-san-diego-location-in-la-jolla/",
+      "title": "Egg Tuck Considers Potential Second San Diego Location in La Jolla",
+      "address": ""
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/portland/restaurants/ship-in-a-bottle-plans-an-oyster-bar-on-southeast-division-street/",
+      "title": "Ship in A Bottle Plans an Oyster Bar on Southeast Division Street",
+      "address": "4427 SE Division St, Portland, OR 97206"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/san-diego/restaurants/kuroshio-bringing-japanese-seafood-concept-to-san-diegos-convoy-district/",
+      "title": "Kuroshio Bringing Japanese Seafood Concept to San Diego’s Convoy District",
+      "address": "7905 Engineer Rd, San Diego, CA 92111"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/joe-the-juice-plans-a-second-dallas-cafe/",
+      "title": "Joe & The Juice Plans a Second Dallas Café",
+      "address": "5460 W Lovers Ln, Dallas, TX 75209"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/merit-coffee-working-on-new-tcu-location/",
+      "title": "Merit Coffee Working on New TCU Location",
+      "address": "3024 Cockrell Ave #100, Fort Worth, TX 76109"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/chicago/restaurants/homemade-with-love-bringing-conchas-and-drinks-to-citys-west-side/",
+      "title": "Homemade with Love Bringing Conchas and Drinks to City’s West Side",
+      "address": "3315 N Harlem Ave, Chicago, IL 60634"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/san-antonio/restaurants/ernies-texas-hot-chicken-coming-to-laredo-in-january/",
+      "title": "Ernie’s Texas Hot Chicken Coming to Laredo in January",
+      "address": "1119 Fenwick Dr, Laredo, TX 78041"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/orlando/restaurants/fortuna-bakery-and-coffee-expanding-with-two-new-central-florida-cafes/",
+      "title": "Fortuna Bakery and Coffee Expanding with Two New Central Florida Cafes",
+      "address": ""
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/feng-cha-boba-tea-brings-its-specialty-drinks-to-melissa/",
+      "title": "Feng Cha Boba Tea Brings Its Specialty Drinks to Melissa",
+      "address": "2915 Washington Drive"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/rosa-mexicano-brings-elevated-flavors-to-manhattans-theatre-district/",
+      "title": "Rosa Mexicano Brings Elevated Flavors to Manhattan’s Theatre District",
+      "address": "120 W 45th St., New York, NY 10036"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/atlanta/restaurants/potbelly-sandwich-works-planning-new-locations-across-atlanta/",
+      "title": "Potbelly Sandwich Works Planning New Locations Across Atlanta | What Now Atlanta",
+      "address": "2900 Peachtree Rd, Atlanta, GA 30305"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/austin/restaurants/whataburger-set-to-take-over-vacant-restaurant-building-in-brady/",
+      "title": "Whataburger Set to Take Over Vacant Restaurant Building in Brady",
+      "address": "2007 S Bridge St, Brady, TX 76825, USA"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/philadelphia/restaurants/core-power-barre-pilates-brings-best-hour-of-your-life-to-rittenhouse-square/",
+      "title": "Core Power Barre & Pilates Brings 'Best Hour of Your Life' to Rittenhouse Square",
+      "address": "2216 Walnut St., Philadelphia, PA 19103"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/austin/restaurants/new-restaurant-concept-planned-for-domain-northside-in-austin/",
+      "title": "New Restaurant Concept Planned for Domain Northside in Austin",
+      "address": "3120 Palm Way, Austin, TX 78758, USA"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/miami/restaurants/nu-real-food-plans-coral-gables-location-on-miracle-mile/",
+      "title": "NU Real Food Plans Coral Gables Location on Miracle Mile",
+      "address": "266 Miracle Mile, Miami, FL 33134, USA"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/tampa/restaurants/cookies-n-cream-bringing-something-sweet-to-spring-hill/",
+      "title": "Cookies N Cream Bringing Something Sweet to Spring Hill",
+      "address": "13100 Spring Hill Dr, Spring Hill, FL 34609"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/san-diego/restaurants/sweet-savory-collective-may-open-at-barrio-logan/",
+      "title": "Sweet & Savory Collective May Open at Barrio Logan",
+      "address": "2610 Daniel Ave, San Diego, CA 92111, USA"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/world-ranked-burger-restaurant-expands-with-new-brooklyn-location/",
+      "title": "World-Ranked Burger Restaurant Expands With New Brooklyn Location",
+      "address": "639 Lorimer St., Brooklyn, NY 11211"
+    },
+    {
+      "date": "December 02, 2026",
+      "url": "https://whatnow.com/tampa/restaurants/sacred-pepper-reopening-in-carrollwood/",
+      "title": "Sacred Pepper Reopening in Carrollwood",
+      "address": "15405 N Dale Mabry Hwy, Tampa, FL 33618"
+    },
     {
       "date": "December 02, 2026",
       "url": "https://whatnow.com/new-york/restaurants/dinner-jazz-and-champagne-the-thomas-bringing-old-school-glamour-to-tribeca/",
@@ -229,282 +505,6 @@
       "url": "https://whatnow.com/houston/restaurants/a-historic-houston-vietnamese-restaurant-is-preparing-to-close-after-37-years/",
       "title": "A Historic Houston Vietnamese Restaurant Is Preparing to Close After 37 Years",
       "address": "9600 Bellaire Blvd Ste 119, Houston, TX 77036"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/nashvilles-popular-chicago-style-pizzeria-has-announced-its-final-service-date-after-12-years/",
-      "title": "Nashville’s Popular Chicago-Style Pizzeria Has Announced Its Final Service Date After 12 Years",
-      "address": "371 Monroe St, Nashville, TN 37208, United States"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/a-nearly-100-year-old-georgia-bakery-has-opened-its-first-athens-location/",
-      "title": "A Nearly 100-Year-Old Georgia Bakery Has Opened Its First Athens Location",
-      "address": "1573 S Lumpkin St, Athens, GA 30605"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/san-diego/restaurants/from-the-family-behind-trattoria-da-sofia-comes-trattoria-ciccio-bringing-cozy-affordable-italian-family-dining-to-la-mesa/",
-      "title": "From the Family Behind Trattoria da Sofia Comes Trattoria Ciccio, Bringing Cozy, Affordable Italian Family Dining to La Mesa | What Now San Diego",
-      "address": "8622 Lake Murray Blvd, San Diego, CA 92119"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/houston/restaurants/heights-golf-club-to-debut-in-houston/",
-      "title": "Heights Golf Club to Debut in Houston",
-      "address": "3933 N Main St, Houston, TX 77009"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/las-vegas/restaurants/sugarcane-celebrates-10-years-with-all-day-dining-at-the-venetian-in-las-vegas/",
-      "title": "Sugarcane Celebrates 10 Years With All-Day Dining at The Venetian in Las Vegas",
-      "address": "3355 S Las Vegas Blvd, Las Vegas, NV 89109"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/las-vegas/restaurants/cold-stone-creamery-is-coming-to-the-palms/",
-      "title": "Cold Stone Creamery is Coming to The Palms",
-      "address": "4321 W Flamingo Rd, Las Vegas, NV 89103"
-    },
-    {
-      "date": "December 01, 2026",
-      "url": "https://whatnow.com/houston/restaurants/the-reserve-cigar-and-bistro-a-new-concept-to-debut-in-stafford/",
-      "title": "The Reserve Cigar and Bistro, a New Concept, to Debut in Stafford",
-      "address": "3833 S Main St, Stafford, TX 77477"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/miami/restaurants/miamis-what-now-accelerate-event-connects-restaurant-operators-with-industry-partners/",
-      "title": "Miami’s What Now Accelerate Event Connects Restaurant Operators With Industry Partners",
-      "address": "1 Lincoln Road, Miami Beach, FL 33139,"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/orlando/restaurants/gilis-coffee-house-brings-colombian-coffee-and-homemade-flavors-to-downtown-sanford/",
-      "title": "GiLi’s Coffee House Brings Colombian Coffee and Homemade Flavors to Downtown Sanford",
-      "address": "212 W 1st St, Sanford, FL 32771"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/los-angeles/restaurants/calma-new-restaurant-concept-plans-to-open-in-atwater-village/",
-      "title": "CALMA: New Restaurant Concept Plans to Open in Atwater Village",
-      "address": "3179 Los Feliz Blvd, Los Angeles, CA 90039"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/nashvilles-what-now-accelerate-event-connects-restaurant-operators-with-industry-partners/",
-      "title": "Nashville’s What Now Accelerate Event Connects Restaurant Operators With Industry Partners",
-      "address": "1010 4th Ave N, Nashville, TN 37219"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/chicago/restaurants/hospitality-professionals-exchange-ideas-at-what-now-chicago-accelerate-event/",
-      "title": "Hospitality Professionals Exchange Ideas at What Now Chicago Accelerate Event",
-      "address": "3938 N Central AveChicago, IL 60634"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/memphis/restaurants/91-goats-stampeding-into-memphis/",
-      "title": "91 Goats Stampeding into Memphis",
-      "address": ""
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/charlotte/restaurants/charlottes-what-now-accelerate-event-brings-industry-together-at-plot-twist/",
-      "title": "Charlotte’s What Now Accelerate Event Brings Industry Together at Plot Twist",
-      "address": "1518 Lyon Ct Charlotte NC 28205"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/detroit/restaurants/kim-banh-mi-restaurant-to-open-in-warren-early-next-year/",
-      "title": "'Kim Banh Mi' Restaurant to Open in Warren Early Next Year",
-      "address": "8329 12 Mile Rd, Warren, MI 48093"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/memphis/restaurants/new-restaurant-menas-headed-to-memphis/",
-      "title": "New Restaurant, Mena’s, Headed to Memphis",
-      "address": "2850 Appling Rd, Memphis, TN 38133"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/new-orleans/restaurants/acclaimed-sushi-pop-up-getting-brick-and-mortar-in-lafayette/",
-      "title": "Acclaimed Sushi Pop-up Getting Brick-and Mortar in Lafayette",
-      "address": "607 Kaliste Saloom Rd, Lafayette, LA 70508"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/philadelphia/restaurants/new-restaurant-and-hidden-entrance-speakeasy-planned-for-jewelers-row/",
-      "title": "New Restaurant And Hidden-Entrance Speakeasy Planned For Jewelers’ Row",
-      "address": "808 Chestnut St., Philadelphia, PA 19107"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/jacksonville/restaurants/la-amapola-cafe-bringing-puerto-rican-flavors-to-st-augustines-historic-district/",
-      "title": "La Amapola Café Bringing Puerto Rican Flavors to St. Augustine's Historic District",
-      "address": "135 King St, St. Augustine, FL 32084"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/chicago/restaurants/owner-and-chef-of-trino-steakhouse-expanding-concept-to-naperville/",
-      "title": "Owner and Chef of Trino Steakhouse Expanding Concept to Naperville",
-      "address": "123 Water St, Naperville, IL 60540"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/philadelphia/restaurants/saints-sippers-pairs-good-news-good-coffee-with-new-south-jersey-shop/",
-      "title": "Saints & Sippers Pairs ‘Good News, Good Coffee’ With New South Jersey Shop",
-      "address": "209 S Black Horse Pike, Haddon Heights, NJ 08035"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/heirloom-company-bringing-cafe-store-to-east-atlanta-village/",
-      "title": "Heirloom & Company Bringing Cafe, Store to East Atlanta Village | What Now Atlanta",
-      "address": "461 Flat Shoals Ave SE, Atlanta, GA 30316"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/detroit/restaurants/a-modern-sushi-restaurant-in-detroit-has-served-its-final-meal/",
-      "title": "A Modern Sushi Restaurant in Detroit Has Served Its Final Meal",
-      "address": "160 W Fort St 1st Floor, Ste 100, Detroit, MI 48226"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/bistro-beau-garcon-joining-marietta-square/",
-      "title": "Bistro Beau Garçon Joining Marietta Square | What Now Atlanta",
-      "address": "101 N Park Square, Marietta, GA 30060"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/a-new-wine-focused-restaurant-is-coming-to-this-johns-creek-development/",
-      "title": "A New Wine-Focused Restaurant Is Coming to This Johns Creek Development",
-      "address": "2130 Medley Blvd, Johns Creek, GA 30097"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/el-cuerno-taqueria-bar-changes-hands-in-alpharetta/",
-      "title": "El Cuerno Taqueria & Bar Changes Hands in Alpharetta | What Now Atlanta",
-      "address": "11890 Douglas Rd, Alpharetta, GA 30005"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/sacramento/restaurants/a-family-owned-sacramento-restaurant-served-its-final-thanksgiving-meal-before-closing/",
-      "title": "A Family-Owned Sacramento Restaurant Served Its Final Thanksgiving Meal Before Closing",
-      "address": "1720 J St, Sacramento, CA 95811"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/new-york/restaurants/a-wellness-focused-cafe-is-preparing-to-open-in-new-yorks-west-village/",
-      "title": "A Wellness-Focused Cafe Is Preparing to Open in New York's West Village",
-      "address": "172 W 4th St, New York, NY 10014"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/new-york/restaurants/a-new-matcha-only-store-has-opened-on-new-yorks-lower-east-side/",
-      "title": "A New Matcha-Only Store Has Opened on New York’s Lower East Side",
-      "address": "164 Ludlow St, New York, NY 10002"
-    },
-    {
-      "date": "November 30, 2026",
-      "url": "https://whatnow.com/orange-county/restaurants/kolache-factory-plans-third-oc-location-in-mission-viejo/",
-      "title": "Kolache Factory Plans Third OC Location in Mission Viejo",
-      "address": "26131 La Paz Rd b1, Mission Viejo, CA 92691"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/memphis/restaurants/hoodrolls-hibachi-getting-ready-to-feed-jonesboro/",
-      "title": "Hoodrolls Hibachi Getting Ready to Feed Jonesboro",
-      "address": "1841 E Highland Dr, Jonesboro, AR 72401"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/denver/restaurants/green-valley-ranch-targeted-for-hteao-expansion/",
-      "title": "Green Valley Ranch Targeted for HTeaO Expansion",
-      "address": "N Yampa St & Green Valley Ranch BlvdDenver, CO 80249"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/houston/restaurants/supreme-dumplings-plans-another-tx-outpost/",
-      "title": "Supreme Dumplings Plans Another TX Outpost",
-      "address": "303 Memorial City Way, Suite 730, Houston, TX 77024"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/hendersonville-plans-approved-for-firebirds-wood-fired-grill/",
-      "title": "Hendersonville Plans Approved for Firebirds Wood Fired Grill",
-      "address": "261 E Main St Hendersonville, TN 37075"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/washington-dc/restaurants/taste-buds-kitchen-to-help-northern-virginia-kick-off-2027-in-style/",
-      "title": "Taste Buds Kitchen to Help Northern Virginia Kick off 2027 in Style",
-      "address": "22114 Gramercy Park Dr, Ashburn, VA 20147"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/columbus/restaurants/risa-cafe-and-social-club-to-spice-up-clark-fulton-neighborhood/",
-      "title": "Risa Café and Social Club to Spice Up Clark-Fulton Neighborhood",
-      "address": "3135 Sackett Cleveland, Ohio 44109"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/charlotte/restaurants/harvest-craft-kitchen-bar-coming-to-youngsville/",
-      "title": "Harvest Craft Kitchen & Bar Coming to Youngsville",
-      "address": "118 N. Cross St., Youngsville, NC, United States, 27696"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/detroit/restaurants/six-se-michigan-tropical-smoothie-cafes-change-ownership/",
-      "title": "Six SE Michigan Tropical Smoothie Cafes Change Ownership",
-      "address": "1178 S. Lapeer Rd., Lake Orion, MI 48360"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/charlotte/restaurants/biscuit-belly-confirms-details-for-wake-forest/",
-      "title": "Biscuit Belly Confirms Details for Wake Forest",
-      "address": "3601 Rogers Branch Road Suite # 101 Wake Forest NC 27587"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/columbus/restaurants/early-2027-debut-planned-for-downtown-akron-crafty-steere/",
-      "title": "Early 2027 Debut Planned for Downtown Akron Crafty Steere",
-      "address": "222 S Main St Akron, OH 44308"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/crafthouse-north-moving-to-carolina-park-in-2028/",
-      "title": "Crafthouse North Moving to Carolina Park in 2028",
-      "address": ""
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/memphis/restaurants/the-homemade-kitchen-headed-to-high-point-terrace/",
-      "title": "The Homemade Kitchen Headed to High Point Terrace",
-      "address": "3724 Shirlwood Ave, Memphis, TN 38122"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/the-ansonborough-will-become-part-of-the-archer-hotel-collection/",
-      "title": "The Ansonborough Will Become Part of the Archer Hotel Collection",
-      "address": "21 Hasell St, Charleston, SC 29401"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/memphis/restaurants/flavor-a-bowl-to-relocate/",
-      "title": "Flavor-a-Bowl to Relocate",
-      "address": ""
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/brothers-beer-headed-to-devine-street-in-columbia/",
-      "title": "Brothers & Beer Headed to Devine Street in Columbia",
-      "address": "1132 Devine St, Columbia, SC 29201"
-    },
-    {
-      "date": "November 29, 2026",
-      "url": "https://whatnow.com/washington-dc/restaurants/construction-underway-on-new-ivy-city-smokehouse/",
-      "title": "Construction Underway on New Ivy City Smokehouse",
-      "address": "9033 Central Ave, Capitol Heights, MD 20743"
     }
   ]
 }
