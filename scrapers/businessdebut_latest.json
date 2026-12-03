@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "data": [
+    {
+      "title": "Ella Cafe Bringing Italian-Style Coffee to Palm Beach County",
+      "link": "https://www.businessdebut.com/ella-cafe-bringing-italian-style-coffee-to-palm-beach-county/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Watch Party PHL Opening Brick and Mortar Sports Bar in Philadelphia",
+      "link": "https://www.businessdebut.com/watch-party-phl-opening-brick-and-mortar-sports-bar-in-philadelphia/",
+      "date": "2026-12-02"
+    },
     {
       "title": "International Chef Opening MeyUmi Izakaya in Sarasota",
       "link": "https://www.businessdebut.com/international-chef-opening-meyumi-izakaya-in-sarasota/",
@@ -42,11 +52,6 @@
       "date": "2026-11-24"
     },
     {
-      "title": "La Amapola Café Moving to a Larger Location in St. Augustine",
-      "link": "https://www.businessdebut.com/la-amapola-cafe-moving-to-a-larger-location-in-st-augustine/",
-      "date": "2026-11-24"
-    },
-    {
       "title": "New Cafe Twenty Six Coffee Co Planning to Opening in Cumming",
       "link": "https://www.businessdebut.com/new-cafe-twenty-six-coffee-co-planning-to-opening-in-cumming/",
       "date": "2026-11-24"
@@ -54,11 +59,6 @@
     {
       "title": "Caribbean-Style Bakery Tropi Pan Opening in Inverness",
       "link": "https://www.businessdebut.com/caribbean-style-bakery-tropi-pan-opening-in-inverness/",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "Trinity Café & Bakery Opening in East Brunswick. Here are the Details.",
-      "link": "https://www.businessdebut.com/trinity-cafe-bakery-opening-in-east-brunswick-here-are-details/",
       "date": "2026-11-24"
     },
     {
@@ -82,23 +82,18 @@
       "date": "2026-11-24"
     },
     {
+      "title": "Trinity Café & Bakery Opening in East Brunswick. Here are the Details.",
+      "link": "https://www.businessdebut.com/trinity-cafe-bakery-opening-in-east-brunswick-here-are-details/",
+      "date": "2026-11-24"
+    },
+    {
       "title": "Sweetness Seafood & Steak is Opening in Tarpon Springs. Here are the Details.",
       "link": "https://www.businessdebut.com/sweetness-seafood-steak-is-opening-in-tarpon-springs-here-are-the-details/",
       "date": "2026-11-23"
     },
     {
-      "title": "Local Fort Mill Chef and Entrepreneur Opening the Vino Cava",
-      "link": "https://www.businessdebut.com/local-rock-hill-chef-and-entrepreneur-opening-the-vino-cava-is-opening/",
-      "date": "2026-11-20"
-    },
-    {
       "title": "Madame Smash Bringing Wagyu Smashburgers to Delray Beach",
       "link": "https://www.businessdebut.com/madame-smash-bringing-wagyu-smashburgers-to-delray-beach/",
-      "date": "2026-11-20"
-    },
-    {
-      "title": "Milk and Honey Coffee Opening in Howell. Here are Details",
-      "link": "https://www.businessdebut.com/milk-and-honey-coffee-opening-in-howell-here-are-details/",
       "date": "2026-11-20"
     },
     {
@@ -127,8 +122,8 @@
       "date": "2026-11-17"
     },
     {
-      "title": "SaYum Southern Island Grill Opening in Wilson",
-      "link": "https://www.businessdebut.com/sayum-southern-island-grill-opening-in-wilson/",
+      "title": "A New Fine Dining Restaurant is Coming to Durham. Here are the Details.",
+      "link": "https://www.businessdebut.com/a-new-fine-dining-restaurant-is-coming-to-durham-here-are-the-details/",
       "date": "2026-11-17"
     },
     {
@@ -137,8 +132,8 @@
       "date": "2026-11-17"
     },
     {
-      "title": "A New Fine Dining Restaurant is Coming to Durham. Here are the Details.",
-      "link": "https://www.businessdebut.com/a-new-fine-dining-restaurant-is-coming-to-durham-here-are-the-details/",
+      "title": "SaYum Southern Island Grill Opening in Wilson",
+      "link": "https://www.businessdebut.com/sayum-southern-island-grill-opening-in-wilson/",
       "date": "2026-11-17"
     },
     {
@@ -179,6 +174,11 @@
     {
       "title": "Frost Society Opening in Hallandale Beach. Here are Details.",
       "link": "https://www.businessdebut.com/frost-society-opening-in-hallandale-beach-here-are-details/",
+      "date": ""
+    },
+    {
+      "title": "La Amapola Café Moving to a Larger Location in St. Augustine",
+      "link": "https://www.businessdebut.com/la-amapola-cafe-moving-to-a-larger-location-in-st-augustine/",
       "date": ""
     },
     {
