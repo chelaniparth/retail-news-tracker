@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -27289,6 +27289,256 @@
       "status": "closing",
       "short_description": "Maya, a modern Mexican restaurant at 1191 First Avenue in Manhattan’s Upper East Side, announced it will close its location on December 20. The closure ends nearly 30 years of operation, with the owners thanking the community and hinting at a possible new location in New York City. The announcement was made via social media and has drawn nostalgic reactions from patrons.",
       "article_link": "https://whatnow.com/new-york/restaurants/upper-east-side-mexican-restaurant-to-close-after-nearly-30-years/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Lilac Tiger",
+      "location": "1742 W Division St, Chicago, IL 60622, United States",
+      "event_type": "Closing",
+      "event_date": "December 20",
+      "status": "will close permanently",
+      "short_description": "Lilac Tiger, a modern‑fusion restaurant and cocktail bar in Chicago’s West Town, announced its closure on social media. The bar at 1742 W Division St will close permanently and serve its final customers on December 20. The team thanked the community and encouraged a final celebration.",
+      "article_link": "https://whatnow.com/chicago/restaurants/a-beloved-chicago-restaurant-and-cocktail-bar-is-closing-its-doors-after-three-years/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Silent Peak Container Restaurant",
+      "location": "4907 Medina Base Rd, San Antonio, TX 78242, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned for",
+      "short_description": "Silent Peak Container Restaurant is proposing a 320‑square‑foot drive‑thru‑only restaurant at 4907 Medina Base Road in San Antonio. The Texas Department of Licensing and Regulation filing shows construction is slated to begin Jan 15 2027 and finish May 15 2027. The project is privately funded and listed under registration number TABS2027007210.",
+      "article_link": "https://whatnow.com/san-antonio/restaurants/silent-peak-container-restaurant-planning-drive-thru-location-in-san-antonio/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "JT’s Pizza & Pub",
+      "location": "inside Beulah Crossing, a mixed‑use development at the corner of Southwest Boulevard and Park Street, Grove City",
+      "event_type": "Opening",
+      "event_date": "August 2027",
+      "status": "targeting an August 2027 opening",
+      "short_description": "JT’s Pizza & Pub plans to open its fourth location inside Beulah Crossing at Southwest Boulevard and Park Street in Grove City. The new 6,000‑square‑foot restaurant will feature a U‑shaped bar, indoor and outdoor seating, and is targeting an August 2027 opening. The expansion follows previous locations in Linworth, Grandview Heights, and Jerome Village.",
+      "article_link": "https://whatnow.com/columbus/restaurants/jts-pizza-pub-expanding-with-fourth-location-in-grove-city/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Billy",
+      "location": "12234 Lebanon Rd, Mt. Juliet, TN 37122, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "targeting spring 2027 for the opening",
+      "short_description": "Billy, a new cocktail bar, is slated to open at 12234 Lebanon Road in Mount Juliet, next to Hillside Hangout. Owner Caleb Hawkins is targeting spring 2027 for the opening, with the end of March as the goal, pending a liquor license. The concept will offer a full cocktail list, wine, and small‑plate snacks.",
+      "article_link": "https://whatnow.com/nashville/restaurants/billy-cocktail-bar-will-give-mount-juliet-a-new-date-night-destination/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Taranto’s Pizzeria",
+      "location": "64 Coughlin Ln, Suite E, Delaware, OH 43015, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "soft opening",
+      "short_description": "Taranto’s Pizzeria is preparing to open a second location at 64 Coughlin Lane, Suite E, Delaware, Ohio. The restaurant",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Brave Idiot (food truck)",
+      "location": "Address not specified",
+      "event_type": "Closing",
+      "event_date": "November 22, 2026",
+      "status": "closed",
+      "short_description": "Brave Idiot announced that its Nashville food truck will cease operations on November 22, 2026. The decision was shared via a Facebook post and confirmed by The Tip Jar Nashville on Instagram.",
+      "article_link": "https://whatnow.com/nashville/restaurants/brave-idiot-trades-nashville-food-truck-for-permanent-restaurant-in-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Brave Idiot (permanent restaurant)",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "expected to open in early 2027",
+      "short_description": "Brave Idiot plans to transition from its food truck to a permanent restaurant expected to open in early 2027. The new space will allow expanded menu options, catering, and allergen‑friendly offerings, though the exact address has not been released.",
+      "article_link": "https://whatnow.com/nashville/restaurants/brave-idiot-trades-nashville-food-truck-for-permanent-restaurant-in-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Butter Room 1295",
+      "location": "1295 Grandview Ave, Grand",
+      "event_type": "",
+      "event_date": "",
+      "status": "",
+      "short_description": "",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Taco Bell",
+      "location": "17340 NW Fwy Ste 100",
+      "event_type": "Opening",
+      "event_date": "early 2027",
+      "status": "Taco Bell is set to open by early 2027",
+      "short_description": "Taco Bell is planning a new fast‑casual restaurant at 17340 NW Fwy Ste 100 in Jersey Village, Houston. Permit filings show construction has begun and is slated for completion by early January 2027, with the brand aiming to open by early 2027. Franchisee",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Good Stuff Bar & Eats",
+      "location": "6418 Springfield Plaza, Springfield, VA 22150",
+      "event_type": "Opening",
+      "event_date": "January 2027",
+      "status": "getting ready to debut",
+      "short_description": "Sunnyside Restaurant Group is preparing to open Good Stuff Bar & Eats at 6418 Springfield Plaza in Springfield, VA. The new concept will launch in January 2027 and will feature a full‑service bar alongside the classic Good Stuff menu. No opening timeline beyond the month is provided.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/good-stuff-bar-eats-helping-springfield-kick-off-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Kizza Me",
+      "location": "2342 SE Ankeny St, Portland, OR 97214",
+      "event_type": "Opening",
+      "event_date": "April 2027",
+      "status": "planning to open",
+      "short_description": "Kizza Me, a music‑focused listening room and café, plans to open at 2342 SE Ankeny St in Portland. Owner David Beach targets an April 2027 opening, offering analog recordings, coffee, tea and drinks in a 28‑seat space. The project is being built with acoustic architect Derek Trost.",
+      "article_link": "https://whatnow.com/portland/restaurants/kizza-me-plans-a-listening-room-in-southeast-portland/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Little John’s Food Cart Pod",
+      "location": "15631 SW Oregon St, Sherwood, OR 97140",
+      "event_type": "Opening",
+      "event_date": "Spring or Summer 2027",
+      "status": "getting ready to open",
+      "short_description": "Little John’s is developing a food‑cart pod at 15631 SW Oregon St in Sherwood, converting a former church into an indoor‑outdoor dining hall. The pod aims to open in spring or summer 2027 and will host nine food carts, a taphouse and event space. Construction is slated to begin this spring.",
+      "article_link": "https://whatnow.com/portland/restaurants/little-johns-food-cart-pod-coming-to-sherwood/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Lady and the Dragon",
+      "location": "1800 15th St, Sacramento, CA 95811, USA",
+      "event_type": "Opening",
+      "event_date": "April 2027",
+      "status": "scheduled to open",
+      "short_description": "Lady and the Dragon, an Asian‑inspired restaurant and cocktail bar, is slated to",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Tony’s Backyard BBQ",
+      "location": "1116 15th St, Sacramento, CA 95814",
+      "event_type": "Opening",
+      "event_date": "March 2027",
+      "status": "slated to open",
+      "short_description": "Tony’s Backyard BBQ, a casual barbecue restaurant, is slated to open in March 2027 at 15th and L streets in downtown Sacramento. It will be developed by MAC Hospitality Group next to Cafeteria 15L. The spot is one of five restaurants MAC plans to open in the Sacramento region in 2027.",
+      "article_link": "https://whatnow.com/sacramento/restaurants/tonys-backyard-bbq-headed-to-downtown-sacramento/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "School Street Foods",
+      "location": "36 Main St, Amesbury, MA 01913",
+      "event_type": "Opening",
+      "event_date": "January 2, 2027",
+      "status": "will open its third location",
+      "short_description": "School Street Foods announced it will open its third location in Amesbury on January 2, 2027, occupying the former Mac Daddies space at 36 Main Street. The eatery is known for creative empanadas and Dominican‑style pastelitos and is expanding after locations in Lynnfield and Methuen.",
+      "article_link": "https://whatnow.com/boston/restaurants/school-street-foods-bringing-popular-pastelitos-to-amesbury-in-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Swadesi Cafe (second location)",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "being kept under wraps",
+      "short_description": "Swadesi Cafe is planning a second location on Chicago’s North Side, with the opening date sometime later this winter. The new site has not been announced, but the existing cafe currently operates at the intersection of W Van Buren Street near Union Station.",
+      "article_link": "https://whatnow.com/chicago/restaurants/owner-of-swadesi-cafe-opening-second-location-on-north-side/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "The Bagel Bar (drive‑thru)",
+      "location": "333 Worcester St, Natick, MA 01760",
+      "event_type": "Opening",
+      "event_date": "spring 2027",
+      "status": "on track to open",
+      "short_description": "The Bagel Bar will open its fourth location, a drive‑thru only shop, in a former Starbucks at 333 Worcester Street in Natick. The 700‑sq‑ft site is slated for spring 2027 and will serve the brand’s bagels, sandwiches, coffee and other items.",
+      "article_link": "https://whatnow.com/boston/restaurants/the-bagel-bar-to-open-first-drive-thru-only-location-in-natick-next-spring/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Wally’s Kitchen",
+      "location": "1170 E Weber Rd, Columbus, OH 43211, USA",
+      "event_type": "Opening",
+      "event_date": "late February or early March 2027",
+      "status": "targeting an opening",
+      "short_description": "Wally’s Kitchen, a family‑owned Southern‑inspired comfort‑food restaurant, is targeting an opening in late February or early March 2027 at 1170 E Weber Road in Columbus’ Linden neighborhood. The menu will feature smash burgers, chicken sandwiches, wings, fish, shrimp and loaded fries.",
+      "article_link": "https://whatnow.com/columbus/restaurants/wallys-kitchen-bringing-southern-inspired-comfort-food-to-columbus-linden-neighborhood-in-2027/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Potbelly Sandwich Works (Cumming)",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will open a franchise‑owned location at Forsyth Towne Center in Cumming",
+      "short_description": "Potbelly Sandwich Works plans a franchise‑owned location at Forsyth Towne Center in Cumming. The site will be operated by KTP PB, a local franchise group. No address or opening date was provided.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/potbelly-sandwich-works-planning-new-locations-across-atlanta/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Potbelly Sandwich Works (Sandy Springs)",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "December",
+      "status": "in December",
+      "short_description": "Potbelly will open a location at The Plaza at City Springs in Sandy Springs in December. The article does not give a specific address or exact year. No further details were provided.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/potbelly-sandwich-works-planning-new-locations-across-atlanta/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Potbelly Sandwich Works (Corporate‑owned)",
+      "location": "2900 Peachtree Rd, Atlanta, GA 30305",
+      "event_type": "Opening",
+      "event_date": "next year",
+      "status": "will likely open next year",
+      "short_description": "Potbelly is planning a new corporate‑owned spot at 2900 Peachtree Road in Atlanta. The opening is expected next year. The article mentions the address but not a precise date.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/potbelly-sandwich-works-planning-new-locations-across-atlanta/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Potbelly Sandwich Works (Chamblee)",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "September",
+      "status": "following the brand’s Georgia debut in September with an opening in Chamblee",
+      "short_description": "Potbelly made its Georgia debut with an opening in Chamblee in September. No address or further details were given. This marks the chain’s first location in the state.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/potbelly-sandwich-works-planning-new-locations-across-atlanta/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Whataburger",
+      "location": "2007 S Bridge St, Brady, TX 76825, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is slated to open a new restaurant",
+      "short_description": "Whataburger filed a project to renovate a vacant building at 2007 S. Bridge Street in Brady into a new restaurant. Construction is slated to start Feb 2 2027 with completion by July 5 2027. No public opening date has been announced.",
+      "article_link": "https://whatnow.com/austin/restaurants/whataburger-set-to-take-over-vacant-restaurant-building-in-brady/",
+      "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "Core Power Barre & Pilates",
+      "location": "2216 Walnut St., Philadelphia, PA 19103",
+      "event_type": "Opening",
+      "event_date": "February",
+      "status": "is currently undergoing construction",
+      "short_description": "Core Power Barre & Pilates will open a new studio at 2216 Walnut Street in Philadelphia’s Rittenhouse Square. The studio is under construction and aims to welcome clients in February. The article describes the planned classes and facilities.",
+      "article_link": "https://whatnow.com/philadelphia/restaurants/core-power-barre-pilates-brings-best-hour-of-your-life-to-rittenhouse-square/",
+      "published_date": "December 02, 202"
+    },
+    {
+      "store_name": "Nowon",
+      "location": "639 Lorimer St., Brooklyn, NY 11211",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "plans to debut",
+      "short_description": "Korean‑American burger chain Nowon is expanding to Brooklyn with a new location at 639 Lorimer St. The restaurant, known for its “Legendary Cheeseburger,” is currently recruiting staff and has not announced an official opening date. The new spot will join its existing East Village, Bushwick, and Boston locations.",
+      "article_link": "https://whatnow.com/new-york/restaurants/world-ranked-burger-restaurant-expands-with-new-brooklyn-location/",
       "published_date": "December 02, 2026"
     }
   ],
