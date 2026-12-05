@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -27540,6 +27540,826 @@
       "short_description": "Korean‑American burger chain Nowon is expanding to Brooklyn with a new location at 639 Lorimer St. The restaurant, known for its “Legendary Cheeseburger,” is currently recruiting staff and has not announced an official opening date. The new spot will join its existing East Village, Bushwick, and Boston locations.",
       "article_link": "https://whatnow.com/new-york/restaurants/world-ranked-burger-restaurant-expands-with-new-brooklyn-location/",
       "published_date": "December 02, 2026"
+    },
+    {
+      "store_name": "New restaurant concept (On the Table)",
+      "location": "739 S 3rd St, Columbus, OH 43206",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to bring a new restaurant concept",
+      "short_description": "On the Table, the Columbus‑based restaurant group behind Sycamore, is developing a new restaurant concept at the former Chapman’s Eat Market space at 739 S. 3rd St in German Village. The company has not announced details or an opening timeline, and paper has been placed on the windows indicating activity.",
+      "article_link": "https://whatnow.com/columbus/restaurants/on-the-table-developing-new-restaurant-concept-in-german-village/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "The Lux Café & Play Lounge",
+      "location": "210B Quincy Ave, Braintree, MA 02184",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "still under construction",
+      "short_description": "Stone Lux Med Spa founder Francelina Resende is preparing to open The Lux Café & Play Lounge at 210B Quincy Avenue in Braintree. The project appears still under construction with no announced opening date.",
+      "article_link": "https://whatnow.com/boston/restaurants/braintree-med-spa-owner-to-open-luxury-cafe-and-kids-play-lounge/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article reports that Pura Vida Miami is considering two additional Boston locations in the Seaport District and Beacon Hill, but no addresses or opening dates have been confirmed.",
+      "article_link": "https://whatnow.com/boston/restaurants/pura-vida-miami-could-be-eyeing-two-more-boston-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Chef Chan Wok & Dumplings",
+      "location": "11924 Forest Hill Blvd #0012, Wellington, FL 33414",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Chef Chan Wok & Dumplings is planning to open a new restaurant at 11924 W. Forest Hill Boulevard, Unit 0012 in Wellington, Florida. No details on ownership, menu, or opening schedule have been released.",
+      "article_link": "https://whatnow.com/miami/restaurants/chef-chan-wok-dumplings-to-open-in-wellington/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Cenzo",
+      "location": "2010 16th St, Boulder, CO 80302",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to bring",
+      "short_description": "Cenzo, an upcoming Italian restaurant by chefs Steven Redzikowski and Charles Troup, is being prepared at 2010 16th St, Boulder, Colorado. The concept and menu have been described, but an opening date has not been announced.",
+      "article_link": "https://whatnow.com/denver/restaurants/cenzo-brings-a-taste-of-sicily-and-new-york-italian-cooking-to-boulder/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "L’Œufrier",
+      "location": "La Prairie, Montérégie",
+      "event_type": "Opening",
+      "event_date": "January 2027",
+      "status": "confirmed to open",
+      "short_description": "L’Œufrier announced three locations will open in January 2027, one of which is La Prairie in Montérégie. The expansion follows the chain’s acquisition by Groupe Abbatiello.",
+      "article_link": "https://whatnow.com/montreal/restaurants/loeufrier-expanding-across-quebec-with-several-new-locations-in-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "L’Œufrier",
+      "location": "Val‑Bélair, Quebec City area",
+      "event_type": "Opening",
+      "event_date": "January 2027",
+      "status": "confirmed to open",
+      "short_description": "L’Œufrier will open a new restaurant in Val‑Bélair, part of the Quebec City area, in January 2027. This is one of three confirmed openings for the first phase of the 2027 expansion.",
+      "article_link": "https://whatnow.com/montreal/restaurants/loeufrier-expanding-across-quebec-with-several-new-locations-in-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "L’Œufrier",
+      "location": "Thetford Mines, Chaudière‑Appalaches",
+      "event_type": "Opening",
+      "event_date": "January 2027",
+      "status": "confirmed to open",
+      "short_description": "The third confirmed January 2027 opening for L’Œufrier is in Thetford Mines, Chaudière‑Appalaches. The chain plans additional locations later in 2027.",
+      "article_link": "https://whatnow.com/montreal/restaurants/loeufrier-expanding-across-quebec-with-several-new-locations-in-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "L’Œufrier",
+      "location": "Les Rivières shopping centre, Trois‑Rivières",
+      "event_type": "Opening",
+      "event_date": "April 2027",
+      "status": "scheduled to open",
+      "short_description": "Groupe Dolce reports a new L’Œufrier location will open in April 2027 at the Les Rivières shopping centre in Trois‑Rivières. The opening is part of the group’s broader growth plan.",
+      "article_link": "https://whatnow.com/montreal/restaurants/groupe-dolce-expanding-restaurant-portfolio-with-new-concepts-and-loeufrier-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Bambino",
+      "location": "Rue Gene‑H‑Kruger, Trois‑Rivières",
+      "event_type": "Opening",
+      "event_date": "2027",
+      "status": "planned for 2027",
+      "short_description": "The first Bambino Italian‑inspired counter‑service restaurant is slated for 2027 on Rue Gene‑H‑Kruger in Trois‑Rivières. It will serve coffee, sandwiches and pizza.",
+      "article_link": "https://whatnow.com/montreal/restaurants/groupe-dolce-expanding-restaurant-portfolio-with-new-concepts-and-loeufrier-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Bambino",
+      "location": "Shawinigan",
+      "event_type": "Opening",
+      "event_date": "2027",
+      "status": "planned for 2027",
+      "short_description": "A second Bambino location is also planned for 2027 in Shawinigan, expanding the new Italian‑inspired concept across Quebec.",
+      "article_link": "https://whatnow.com/montreal/restaurants/groupe-dolce-expanding-restaurant-portfolio-with-new-concepts-and-loeufrier-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "A Place",
+      "location": "",
+      "event_type": "",
+      "event_date": "",
+      "status": "",
+      "short_description": "",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Max & Louie’s New York Diner",
+      "location": "Address not specified (Riverland Town Center, Port St. Lucie)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Max & Louie’s New York Diner is set to open its first Florida location at Riverland Town Center in Port St. Lucie, headlining Phase 2 of a 30,000‑sq‑ft expansion. An exact opening date has not been announced.",
+      "article_link": "https://whatnow.com/miami/restaurants/max-louies-new-york-diner-bringing-first-florida-location-to-port-st-lucie/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Cow Daddy’s",
+      "location": "1855 SW 53rd Street, Okeechobee, FL 34974",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "may be coming",
+      "short_description": "Cow Daddy’s plans to open a Southern‑style restaurant at 1855 SW 53rd Street in Okeechobee, offering breakfast, lunch, dinner, steaks, barbecue and live music on weekends. The article notes the venue’s history as the former Okeechobee Shrine Club.",
+      "article_link": "https://whatnow.com/orlando/restaurants/cow-daddys-brings-southern-cooking-steaks-and-live-music-to-okeechobee/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Kajiken",
+      "location": "2800 Southcenter Mall, Seattle, WA 98188",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "getting ready to open",
+      "short_description": "Kajiken, a Japanese aburasoba restaurant, is preparing to open a new storefront in Westfield Southcenter located at 2800 Southcenter Mall in Seattle. The opening is expected next year, though a specific date has not been released.",
+      "article_link": "https://whatnow.com/seattle/restaurants/kajiken-coming-to-westfield-southcenter-as-center-adds-new-retail-and-dining-options/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Cheba Hut",
+      "location": "Address not specified (Pflugerville, TX)",
+      "event_type": "Opening",
+      "event_date": "2027",
+      "status": "expected to open in 2027",
+      "short_description": "Cheba Hut announced a 10‑unit development agreement for Central Texas, with the first new shop slated for Pflugerville and expected to open in 2027. Additional locations are planned along the I‑35 corridor.",
+      "article_link": "https://whatnow.com/austin/restaurants/cheba-hut-signs-10-unit-deal-to-expand-in-central-texas/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Rowan",
+      "location": "1065 Brea Mall, Brea, CA 92821",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Rowan, a retail ear‑piercing brand, is preparing to open a new studio at Brea Mall, 1065 Brea Mall, Brea, CA. The store is listed as “coming soon” with no announced opening date.",
+      "article_link": "https://whatnow.com/orange-county/retail/rowan-to-open-at-brea-mall/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Deli Buddy",
+      "location": "3404 N Clark St, Chicago, IL 60657",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "construction is well underway",
+      "short_description": "Deli Buddy will occupy the former Neva Hangry space at 3404 N Clark St, sharing the building with Al’s #1 Beef. Owner Andrea Godoy says the deli, cafe and market concept is under construction but no opening date has been set.",
+      "article_link": "https://whatnow.com/chicago/restaurants/deli-buddy-to-serve-sandwiches-coffee-and-beer-at-lakeview-corner/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "The Original Tavern",
+      "location": "10767 N 116th St, Scottsdale, AZ 85259",
+      "event_type": "Opening",
+      "event_date": "late December 2026",
+      "status": "plans to open in late December 2026",
+      "short_description": "The Original Tavern plans to open a new restaurant at 10767 N 116th St in North Scottsdale, replacing a Cold Beers & Cheeseburgers location. The venue will feature an indoor‑outdoor bar, weekend brunch and sports viewing. It is part of Square One Concepts.",
+      "article_link": "https://whatnow.com/phoenix/restaurants/the-original-tavern-plans-late-december-opening-in-north-scottsdale/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "El Panzon",
+      "location": "1963 S John Young Pkwy, Kissimmee, FL 34741",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "still figuring out an opening date",
+      "short_description": "El Panzon owner Karen Reyes is preparing a second restaurant at 1963 S John Young Parkway in Kissimmee, as indicated by a recent permit filing. The new spot will serve similar sandwiches and sides, but an opening date has not been set, likely early 2027.",
+      "article_link": "https://whatnow.com/orlando/restaurants/el-panzon-owners-debuting-second-kissimmee-location-soon/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Mama’s Famous Pizza & Heros",
+      "location": "7965 N. Oracle Road, #6346, Oro Valley",
+      "event_type": "Closing",
+      "event_date": "November 29",
+      "status": "served its final pizzas on November 29, marking the end of 42 years",
+      "short_description": "Mama’s Famous Pizza & Heros closed its longtime Oro Valley location at 7965 N. Oracle Road, #6346, serving its final pizzas on November 29 after 42 years. The family announced the move but has not revealed a new address or reopening date.",
+      "article_link": "https://whatnow.com/phoenix/restaurants/mamas-famous-pizza-heros-plans-oro-valley-relocation/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "N/A",
+      "article_link": "https://whatnow.com/sacramento/restaurants/employees-are-buying-rocsol-diner-in-sacramento/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Joe & the Juice",
+      "location": "360 Longwood Ave, Boston, MA 02215",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "plans to open",
+      "short_description": "Joe & the Juice announced plans to open a second Boston location at 360 Longwood Avenue inside Longwood Center. The proposed café would be about 2,170 sq ft with indoor and seasonal outdoor seating. The brand is also constructing a Back Bay café slated for a late‑2026 opening.",
+      "article_link": "https://whatnow.com/boston/restaurants/joe-the-juice-eyes-second-massachusetts-location-in-bostons-longwood-medical-area/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Garage",
+      "location": "48400 Seminole Dr, Cabazon, CA 92230",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Canadian retailer Garage is set to open a store at Desert Hills Premium Outlets in Cabazon, California. The outlet’s expansion was announced on December 1 2026 and construction is underway with completion expected by the 2027 holiday season. The store will join several other new retailers in the center.",
+      "article_link": "https://whatnow.com/orange-county/restaurants/garage-to-open-at-desert-hills-premium-outlets/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Crystal’s Brew",
+      "location": "3635 W 1st Ave, Denver, CO 80219",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "prepares to open",
+      "short_description": "Crystal’s Brew LLC filed a pending business license application on November 25 2026 to open a new location at 3635 W 1st Avenue in West Denver. No further details on the concept have been released. The filing indicates the business is moving toward an opening.",
+      "article_link": "https://whatnow.com/denver/restaurants/crystals-brew-prepares-to-open-in-west-denver/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Rootz Cafe",
+      "location": "34200 Glenwood Rd, Westland, MI 48186",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "under construction",
+      "short_description": "Rootz Cafe, a micro‑bakery and coffee shop, is being built at 34200 Glenwood Road in Westland, Michigan. The project has been under construction for a year and is nearly finished, though no opening date has been set. The owners await health‑department approval before announcing a launch.",
+      "article_link": "https://whatnow.com/detroit/restaurants/metro-detroit-locals-building-rootz-cafe-on-south-side-of-westland/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Celeste Cocktail Lounge",
+      "location": "1242 S Broadway, Denver, CO 80210",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "prepares to open",
+      "short_description": "Celeste Cocktail Lounge plans to open in the former It’s a Bodega space at 1242 S Broadway, Denver. A retail‑food license application was filed on November 27 2026 and is pending. The astrology‑themed bar will feature zodiac‑based cocktails and a piano‑bar atmosphere.",
+      "article_link": "https://whatnow.com/denver/restaurants/celeste-cocktail-lounge-brings-astrology-inspired-cocktails-and-piano-bar-atmosphere-to-south-broadway/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article reports that Night Owl at 223 N Division St, Spokane has a new owner and continues operating as usual. No opening or closing is announced.",
+      "article_link": "https://whatnow.com/seattle/restaurants/night-owl-under-new-ownership-in-spokane/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The piece describes the pending sale of the restaurant at 1621 NE 10th Ave, Portland, but no opening or closure is confirmed.",
+      "article_link": "https://whatnow.com/portland/restaurants/ok-ok-burger-is-coming-to-northeast-portland/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Grazing Good",
+      "location": "2150 W Poplar Ave, Collierville, TN 38017",
+      "event_type": "Opening",
+      "event_date": "January 10",
+      "status": "preparing to start a new and exciting chapter",
+      "short_description": "Grazing Good, a catering company, is converting a building at 2150 W Poplar Ave in Collierville into its first storefront. The space will feature a larger kitchen, seating for about 24, charcuterie classes, and quarterly vendor pop‑ups. Owner Elaine Hibma hopes the location will be ready by January 10.",
+      "article_link": "https://whatnow.com/memphis/restaurants/grazing-good-preparing-first-storefront/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Paris Baguette",
+      "location": "803 Golf Links Rd, Hamilton, ON L9K 1L5, Canada",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Paris Baguette plans to open its first Hamilton bakery‑café at 803 Golf Links Rd in Ancaster. The shop will occupy a former Bell store space and will add the South Korean chain to the Greater Toronto and Hamilton market. No specific opening date was provided.",
+      "article_link": "https://whatnow.com/toronto/restaurants/paris-baguette-to-open-first-hamilton-location-at-meadowlands/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Beignets & Brew",
+      "location": "360 Fort Mill Pkwy Suite 101, Fort Mill, SC 29715",
+      "event_type": "Opening",
+      "event_date": "Dec. 14",
+      "status": "preparing to bring",
+      "short_description": "Beignets & Brew, created by the founders of Tropical Smoothie Café, is set to launch a coffee and beignet concept at 360 Fort Mill Pkwy Suite 101. The 2,000‑sq‑ft location will feature indoor and outdoor seating, a bar, and a menu of beignets, specialty coffee, and breakfast items. The targeted opening date is Dec. 14.",
+      "article_link": "https://whatnow.com/charlotte/restaurants/beignets-brew-bringing-fresh-coffee-goods-and-southern-charm-to-fort-mill/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Arizona Pizza Company & Beer Garden",
+      "location": "4999 N Sabino Canyon Rd, Tucson, AZ 85750",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "has filed liquor license applications",
+      "short_description": "Arizona Pizza Company owner filed liquor license applications for a beer garden at 4999 N. Sabino Canyon Road in Tucson. The plan includes outdoor garden tables, patio seating, a bar and kitchen, but no opening date has been announced.",
+      "article_link": "https://whatnow.com/phoenix/restaurants/arizona-pizza-company-files-plans-for-tucson-beer-garden/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Buffet City",
+      "location": "945 W State Rd 436, Altamonte Springs, FL 32714",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "The new restaurant is coming soon.",
+      "short_description": "A new Buffet City restaurant is planned for 945 W State Road 436 #179 in Altamonte Springs, replacing the former Koywan Hibachi Buffet. Permit filings have been submitted, but an opening date has not yet been revealed.",
+      "article_link": "https://whatnow.com/orlando/restaurants/buffet-city-concept-coming-to-altamonte-springs-shopping-center/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Pascolo",
+      "location": "19 Tanner St., Haddonfield, NJ 08033",
+      "event_type": "Opening",
+      "event_date": "March 2027",
+      "status": "will open",
+      "short_description": "Pascolo, an Italian‑inspired charcuterie eatery owned by Reece and Rachel Wilke, will open at 19 Tanner St. in Haddonfield, New Jersey, with a target debut in March 2027. The concept will focus on charcuterie boards and aims to become a dinner spot.",
+      "article_link": "https://whatnow.com/philadelphia/restaurants/florence-comes-to-south-jersey-with-new-italian-charcuterie-spot/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Watershed",
+      "location": "7050 Friendship Rd, Baltimore, MD 21240",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will be renovating and moving into the space previously occupied",
+      "short_description": "Atlas Restaurant Group will open a Watershed seafood outpost in Concourse A of BWI Airport, taking over the space previously occupied by Miss Shirley’s Cafe. Construction is slated to begin next week, with the restaurant expected to open in Q1 of next year.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/watershed-to-replace-miss-shirleys-cafe-in-bwi-airport/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Wawa (Store 7020)",
+      "location": "6398 Highway 41A, Pleasant View, TN 37146",
+      "event_type": "Opening",
+      "event_date": "2027",
+      "status": "is preparing to bring",
+      "short_description": "Wawa plans to open a new convenience store at 6398 Highway 41A in Pleasant View, Tennessee, targeting a 2027 opening. The project is moving into the hiring phase and may include an electric vehicle charging station.",
+      "article_link": "https://whatnow.com/nashville/restaurants/wawa-targets-2027-store-opening-for-pleasant-view/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "7Spice Cajun Seafood",
+      "location": "7459 Southwest Freeway, Suite 200, Houston, TX 77074",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to expand",
+      "short_description": "7Spice Cajun Seafood announced plans for a new restaurant at 7459 Southwest Freeway in Houston. The location is part of four additional sites the chain intends to open early next year. No specific opening date was given.",
+      "article_link": "https://whatnow.com/houston/restaurants/7spice-cajun-seafood-plans-four-more-houston-area-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "7Spice Cajun Seafood",
+      "location": "8015 Spencer Highway, Suite C, Deer Park, TX (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to expand",
+      "short_description": "The chain disclosed a planned Deer Park restaurant at 8015 Spencer Highway, Suite C. It is one of four new Houston‑area locations slated for early next year. No opening date was released.",
+      "article_link": "https://whatnow.com/houston/restaurants/7spice-cajun-seafood-plans-four-more-houston-area-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "7Spice Cajun Seafood",
+      "location": "3141 FM 528, Suite 330, Friendswood, TX (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to expand",
+      "short_description": "A Friendswood site at 3141 FM 528, Suite 330 is among the four new locations 7Spice Cajun Seafood plans to debut early next year. The article gives no exact opening date.",
+      "article_link": "https://whatnow.com/houston/restaurants/7spice-cajun-seafood-plans-four-more-houston-area-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "7Spice Cajun Seafood",
+      "location": "24601 Southwest Freeway, Suite 100, Rosenberg, TX (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to expand",
+      "short_description": "Rosenberg is the fourth city listed for a future 7Spice Cajun Seafood restaurant at 24601 Southwest Freeway, Suite 100. The opening is expected early next year, but no date is provided.",
+      "article_link": "https://whatnow.com/houston/restaurants/7spice-cajun-seafood-plans-four-more-houston-area-locations/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Fetch Dog Bar",
+      "location": "530 US‑19 ALT, Palm Harbor, FL 34683",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "very soon",
+      "short_description": "Fetch Dog Bar is set to open a 21‑plus dog park and bar at 530 US‑19 ALT in Palm Harbor. The article notes the venue is viewable on Google Maps and will open “very soon.”",
+      "article_link": "https://whatnow.com/tampa/restaurants/fetch-dog-bar-to-unleash-the-fun-in-palm-harbor/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Parker’s Kitchen",
+      "location": "11205 Alta Drive, North Jacksonville, FL (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "under construction",
+      "short_description": "Parker’s Kitchen received building permits for a 4,985‑sq‑ft convenience store at 11205 Alta Drive. The project is currently under construction as part of the chain’s Florida expansion.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/parkers-kitchen-eyes-more-than-10-first-coast-locations-as-florida-expansion-gains-momentum/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Parker’s Kitchen",
+      "location": "7481 Wilson Blvd., West Jacksonville, FL (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "identified",
+      "short_description": "The West Jacksonville address of 7481 Wilson Blvd. is listed among more than 10 potential First Coast sites Parker’s Kitchen is targeting. No construction status is mentioned.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/parkers-kitchen-eyes-more-than-10-first-coast-locations-as-florida-expansion-gains-momentum/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Parker’s Kitchen",
+      "location": "1201 Blanding Blvd. at Tanglewood Blvd., Orange Park, FL (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "identified",
+      "short_description": "Parker’s Kitchen has identified 1201 Blanding Blvd. at Tanglewood Blvd. in Orange Park as a prospective location in its Northeast Florida rollout.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/parkers-kitchen-eyes-more-than-10-first-coast-locations-as-florida-expansion-gains-momentum/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Parker’s Kitchen",
+      "location": "9100 Atlantic Blvd., Regency area, Jacksonville, FL (zip not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "identified",
+      "short_description": "9100 Atlantic Blvd. in the Regency area is another site Parker’s Kitchen is considering for future",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Wicked Roast Beef",
+      "location": "Bell Road, North Phoenix",
+      "event_type": "Opening",
+      "event_date": "late March or early April 2027",
+      "status": "targeting a late March or early April 2027 opening",
+      "short_description": "Wicked Roast Beef owner Ryan Buckley aims to open a New England‑style roast beef sandwich shop on Bell Road in North Phoenix, targeting a late‑March or early‑April 2027 opening. The concept will feature classic three‑way roast beef sandwiches, lobster rolls, and other New England fare. The team is still securing a site.",
+      "article_link": "https://whatnow.com/phoenix/restaurants/wicked-roast-beef-to-bring-new-england-style-sandwiches-to-phoenix/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Cooper's Hawk Winery & Restaurants",
+      "location": "14697 Delaware St, Westminster, CO 80023",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planning",
+      "short_description": "Cooper’s Hawk Winery & Restaurants is proposing a new restaurant and wine‑tasting room at 14697 Delaware Street in Westminster, Colorado. The project received city council approval on November 23, but no opening timeline has been announced. The development is expected to create about 150 jobs.",
+      "article_link": "https://whatnow.com/denver/restaurants/coopers-hawk-plans-new-restaurant-and-wine-tasting-room-in-westminster/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "N/A",
+      "article_link": "https://whatnow.com/news/restaurants/a-popular-restaurant-chain-is-making-a-big-change-to-its-ordering-experience/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Tin & Tallow",
+      "location": "68 Bluffton Rd, Bluffton, SC 29910",
+      "event_type": "Opening",
+      "event_date": "Jan 2027",
+      "status": "Opening Jan 2027 in Bluffton, SC",
+      "short_description": "Tin & Tallow, a Hilton Head Island burger restaurant, announced a second location at 68 Bluffton Road in Bluffton, South Carolina, slated to open in January 2027. The new spot will replace the former Mexicali Fresh space and continue the brand’s smash‑burger menu. The company calls the upcoming site “Location #2.”",
+      "article_link": "https://whatnow.com/charleston/restaurants/tin-tallow-expanding-to-bluffton-in-the-new-year/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Gaia Masala & Burger",
+      "location": "4279 Tennyson St, Denver, CO 80212",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planning",
+      "short_description": "Gaia Masala & Burger filed a city application to serve food at 4279 N. Tennyson Street in Denver, indicating plans for another Denver restaurant. No opening date has been provided, and the filing shows the project is moving through the approval process. The brand blends Indian flavors with American comfort foods.",
+      "article_link": "https://whatnow.com/denver/restaurants/gaia-masala-burger-plans-new-denver-location-on-tennyson-street/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "The Mini Donut Company",
+      "location": "789 W Harbor Dr, San Diego, CA 92101",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "“coming soon”",
+      "short_description": "The Mini Donut Company is preparing to open a new shop at The Headquarters located at 789 W Harbor Dr in downtown San Diego. The location is listed as “coming soon” in the complex’s online directory. The article notes the company’s existing San Diego locations and its bite‑sized donut offerings.",
+      "article_link": "https://whatnow.com/san-diego/restaurants/the-mini-donut-company-coming-soon-to-the-headquarters/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "The Salted Fry",
+      "location": "Myrtle Beach, South Carolina (exact address not provided)",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "“working to bring”",
+      "short_description": "Gluten‑free chain The Salted Fry plans to expand to Myrtle Beach, with franchisees Shawn and Mindy Arduino searching for a suitable site. The article mentions the brand’s existing locations and its menu but does not give a specific opening date. It highlights the franchisees’ focus on avoiding cross‑contamination for celiac customers.",
+      "article_link": "https://whatnow.com/charleston/restaurants/florida-born-gluten-free-restaurant-the-salted-fry-coming-to-myrtle-beach/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "ENZO Steakhouse & Bar",
+      "location": "1117 W Peachtree St NW, Atlanta, GA 30309",
+      "event_type": "Opening",
+      "event_date": "December 8",
+      "status": "“opening its doors”",
+      "short_description": "ENZO Steakhouse & Bar will open its second location inside Epicurean Atlanta at 1117 West Peachtree Street NW on December 8. The Midtown venue will replace the former Reverence space and features wood‑fired steaks, Italian dishes, and outdoor seating. The article also notes holiday‑season offerings.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/a-new-steakhouse-is-set-to-open-inside-atlantas-epicurean-hotel/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Brik’s Deli",
+      "location": "14040 Greenfield Rd, Detroit, MI 48227",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "“hoping to open”",
+      "short_description": "Brik’s Deli owner A lan Brikho plans a new fast‑casual spot at 14040 Greenfield Road in Detroit, inside the Food Giant grocery store. He hopes to open the location by the end of the year or early 2027, adding to recent openings in Sterling Heights. The article outlines the menu and future expansion plans.",
+      "article_link": "https://whatnow.com/detroit/restaurants/briks-deli-expanding-with-new-location-on-west-side-of-detroit/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Common Ground Southern American Kitchen (formerly Higher Ground Char House)",
+      "location": "211 Chapin Rd, Chapin, SC 29036",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "“opening date still has not quite been nailed down”",
+      "short_description": "The former Higher Ground Char House in Chapin will reopen as Common Ground Southern American Kitchen under new owners JB Hospitality Group. While the concept’s launch has been announced, an exact opening date has not been set. The new restaurant will feature Southern‑inspired cuisine and indoor/outdoor dining.",
+      "article_link": "https://whatnow.com/charleston/restaurants/chapins-higher-ground-char-house-reopening-as-common-ground-southern-american-kitchen/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Ocean Crab",
+      "location": "6751 Frontier Dr, Springfield, VA 22150",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "does not yet have an opening date available",
+      "short_description": "Ocean Crab filed papers to take over the former Jason’s Crab House space at 6751B Frontier Drive in Springfield, VA. The restaurant plans to open its second location and has submitted a certificate of occupancy application, but no opening date is available yet.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/ocean-crab-headed-to-springfield/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Ozzy’s Playground",
+      "location": "1101 Muirfield Bend Dr #160, Hutto, TX 78634",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "exact opening date has not yet been disclosed",
+      "short_description": "Ozzy’s Playground is set to open at the Commons at Star Ranch, 1101 Muirfield Bend Drive Suite 160 in Hutto, TX. The family‑run play café will feature a two‑level play structure and a menu of coffee and snacks, though an exact opening date has not been disclosed.",
+      "article_link": "https://whatnow.com/austin/restaurants/ozzys-playground-to-open-at-commons-at-star-ranch/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Dino’s House of Pancakes",
+      "location": "2005 Oakheart Rd, Myrtle Beach, SC 29579",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will open in the former Famous Toastery",
+      "short_description": "Dino’s House of Pancakes will replace the closed Famous Toastery at 2005 Oakheart Road in Myrtle Beach, SC. The new brunch spot, owned by Tom and Barbara Kandris, is slated to open in the former Toastery location, but no opening date is provided.",
+      "article_link": "https://whatnow.com/charleston/restaurants/dinos-house-of-pancakes-replacing-famous-toastery-in-carolina-forest/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Sirene",
+      "location": "3308 Grand Ave, Oakland, CA 94610",
+      "event_type": "Closing",
+      "event_date": "December 31",
+      "status": "will close down on New Year’s Eve, December 31",
+      "short_description": "Sirene, a seafood‑forward wine‑and‑dine restaurant on Grand Avenue in Oakland, announced it will close its doors on New Year’s Eve, December 31. The team said reservations are open through the end of the year as they prepare for the final service.",
+      "article_link": "https://whatnow.com/san-francisco/restaurants/an-oakland-favorite-wine-and-dine-restaurant-to-close-its-grand-avenue-location/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Wake Up Coffee",
+      "location": "4848 Lemmon Ave., Dallas, TX 75219",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "has not yet announced an official debut date",
+      "short_description": "Wake Up Coffee plans to open a European‑inspired espresso bar at Suite 106, Lemmon Shopping Center, 4848 Lemmon Ave., Dallas, TX. The owners have not announced an official debut date, though a filing lists spring 2027 for construction completion.",
+      "article_link": "https://whatnow.com/dallas/restaurants/dallas-coffee-scene-gets-european-inspired-addition-with-new-espresso-bar/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article discusses Acme Lowcountry Kitchen’s stalled expansion plans at 31 J.C. Long Blvd and mentions the restaurant is looking for a new location, but no opening or closing is confirmed.",
+      "article_link": "https://whatnow.com/charleston/restaurants/as-on-site-expansion-appears-not-to-pan-out-acme-lowcountry-kitchen-looks-to-relocate/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Bacio di Latte",
+      "location": "258 Los Cerritos Center Ste A58, Cerritos, CA 90703",
+      "event_type": "Opening",
+      "event_date": "November 23",
+      "status": "has opened",
+      "short_description": "Bacio di Latte opened its newest California location on November 23 at the Los Cerritos Center. The shop offers over 22 gelato flavors, cups, waffle cones and an Affogato Bar. The opening continues the brand’s recent expansion across the United States.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-brazilian-gelato-brand-has-opened-a-new-shop-at-this-california-shopping-center/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "The Vino Garage",
+      "location": "2501 Main St A, Columbia, SC 29201",
+      "event_type": "Closing",
+      "event_date": "Not specified",
+      "status": "will go on hiatus",
+      "short_description": "The Vino Garage announced a month‑long hiatus beginning after a Facebook post on November 30, citing a Department of Revenue decision. The Columbia wine shop and bar will reopen in early 2027, though a specific reopening date has not been set.",
+      "article_link": "https://whatnow.com/charleston/restaurants/the-vino-garage-taking-a-break-will-reopen-in-early-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Nan Xiang Soup Dumplings",
+      "location": "1010 W Peachtree St NW, Atlanta, GA 30309",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is on the way",
+      "short_description": "Nan Xiang Soup Dumplings announced a new location is “on the way” to 1010 West Peachtree Street in Atlanta. The forthcoming spot will replace the former LowCountry Steak, which closed in June.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/nan-xiang-soup-dumplings-adding-location/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Luumi Play Cafe",
+      "location": "400 Urban Plaza, Suite E130, Kirkland, WA 98033",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is coming",
+      "short_description": "Luumi Play Cafe plans to open at Kirkland Urban, with founders hoping for a first‑quarter 2027 launch. The family‑focused café will feature coffee and a play space for children while construction progresses. No exact opening date has been announced.",
+      "article_link": "https://whatnow.com/seattle/restaurants/luumi-play-cafe-coming-to-kirkland-urban-in-2027/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Kura Sushi",
+      "location": "300 Andover Park West, Tukwila",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "coming soon",
+      "short_description": "Kura Sushi is preparing to open a new restaurant at 300 Andover Park West in Tukwila. The website lists the location as coming soon, and no opening date has been announced. The chain is also searching for a Spokane site.",
+      "article_link": "https://whatnow.com/seattle/restaurants/kura-sushi-searching-for-a-spokane-location/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Tricky Fish",
+      "location": "Address not specified",
+      "event_type": "Closing",
+      "event_date": "December 19",
+      "status": "shut down",
+      "short_description": "Tricky Fish announced that its Richardson CityLine location will shut down on December 19 after ten years of operation. The decision cites economic challenges and reduced foot traffic. The Fort Worth location will remain open.",
+      "article_link": "https://whatnow.com/dallas/restaurants/a-decade-after-opening-this-richardson-seafood-restaurant-is-preparing-to-close/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "First Person",
+      "location": "824 Meridian St, Nashville, TN 37207, USA",
+      "event_type": "Opening",
+      "event_date": "January 2027",
+      "status": "targeting a January 2027 opening",
+      "short_description": "First Person café will open alongside The Bookshop at 824 Meridian Street in Nashville’s McFerrin Park neighborhood. The café plans a January 2027 opening and will serve pastries from local bakery Sift. Details on menu and hours have not been released.",
+      "article_link": "https://whatnow.com/nashville/restaurants/first-person-to-open-cafe-alongside-the-bookshops-new-nashville-location/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Brunch & Brew Café",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "January or February 2027",
+      "status": "opening targeted for January or February 2027",
+      "short_description": "Brunch & Brew Café is adding a second Murfreesboro location along New Salem Highway. Construction progress will determine whether the restaurant opens in January or February 2027. The new site will feature a slightly different concept from the original café.",
+      "article_link": "https://whatnow.com/nashville/restaurants/brunch-brew-cafe-expanding-with-second-murfreesboro-location-on-new-salem-highway/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Luke’s Bar & Grill",
+      "location": "1394 3rd Ave, New York, NY 10075",
+      "event_type": "Closing",
+      "event_date": "January 4, 2027",
+      "status": "will be closing",
+      "short_description": "Luke’s Bar & Grill announced it will close its Manhattan Upper East Side location on January 4, 2027, ending a 35‑year run. The closure follows a building sale, and the owners thanked patrons on their website. No reason for the shutdown was provided.",
+      "article_link": "https://whatnow.com/new-york/restaurants/a-35-year-old-manhattan-restaurant-is-preparing-to-close-its-doors/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Grateful Shed",
+      "location": "2330 Parkway, Pigeon Forge, TN 37863, USA",
+      "event_type": "Opening",
+      "event_date": "spring 2027",
+      "status": "targeting a spring 2027 opening",
+      "short_description": "Grateful Shed is converting the former Grand Majestic Theater at 2330 Parkway in Pigeon Forge, Tennessee into a permanent indoor food‑truck‑style dining and entertainment venue. The project will feature multiple food concepts, a full bar, music and unique seating, and is targeting a spring 2027 opening. The venue will bring the brand’s indoor food‑truck concept, previously seen in Wisconsin Dells, to the Parkway.",
+      "article_link": "https://whatnow.com/nashville/restaurants/grateful-shed-to-turn-former-pigeon-forge-theater-into-permanent-indoor-food-truck-destination/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Taranto’s Pizzeria",
+      "location": "64 Coughlin Lane, Suite E, Delaware, OH 43015, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Taranto’s Pizzeria is adding a second location in Delaware, Ohio at 64 Coughlin Lane, Suite E. The restaurant plans a soft opening and has invited customers via a postcard. Details on the grand opening and regular hours have not been announced.",
+      "article_link": "https://whatnow.com/columbus/restaurants/tarantos-pizzeria-expanding-with-second-location-in-delaware/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Butter Room 1295",
+      "location": "1295 Grandview Ave., Grandview Heights, OH 43212, USA",
+      "event_type": "Opening",
+      "event_date": "December 27, 2026",
+      "status": "scheduled to open",
+      "short_description": "Butter Room 1295 will open an upscale dinner lounge at 1295 Grandview Ave., Columbus, on December 27, 2026. The concept will replace the former Loco Social and Agave & Rye space and feature a butter‑focused menu. EPIC Brands is behind the new restaurant.",
+      "article_link": "https://whatnow.com/columbus/restaurants/butter-room-1295-bringing-upscale-dinner-lounge-to-columbus-grandview-neighborhood/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Wooden City",
+      "location": "309 N Central St, Knoxville, TN 37917, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "proposed",
+      "short_description": "Wooden City has submitted plans for a second Tennessee restaurant at 309 N Central St., Knoxville. The proposal was approved by the Design Review Board, but no opening date has been set. If approved, it would become the brand’s second location in the state.",
+      "article_link": "https://whatnow.com/nashville/restaurants/wooden-city-could-open-second-tennessee-restaurant-in-downtown-knoxville/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Simply South Pure Indian Vegetarian Restaurant",
+      "location": "8791 Lyra Dr, Columbus, OH 43240, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "under construction",
+      "short_description": "Simply South Pure Indian Vegetarian Restaurant announced a new South Indian vegetarian venue at 8791 Lyra Drive, Columbus. The restaurant is under construction in the Polaris Lifestyle Center next to Benihana. No opening date or further details have been released.",
+      "article_link": "https://whatnow.com/columbus/restaurants/simply-south-bringing-south-indian-vegetarian-cuisine-to-columbus-polaris-area/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Jersey Mike’s",
+      "location": "4321 W Flamingo Rd, Las Vegas, NV 89103",
+      "event_type": "Opening",
+      "event_date": "early 2027",
+      "status": "slated to open soon",
+      "short_description": "Jersey Mike’s is slated to open soon in the Palms Resort and Casino food court at 4321 W Flamingo Rd, Las Vegas. The franchise will be run by Lalo Martinez and is anticipated to open by early 2027. The article notes the brand’s expansion in Nevada.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/jersey-mikes-is-set-to-open-in-the-palms/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Taco Bell",
+      "location": "17340 N Fwy Service Rd, Houston, TX 77073",
+      "event_type": "Opening",
+      "event_date": "early 2027",
+      "status": "set to open",
+      "short_description": "Taco Bell plans a new location at 17340 NW Fwy Ste 100 in Jersey Village, Houston, with construction just started. Franchisee Delect Foods, LLC will lead the opening, which is slated for early 2027. The permit indicates completion by early January 2027.",
+      "article_link": "https://whatnow.com/houston/restaurants/taco-bell-to-open-in-northwest-village/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Wonder",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "late spring or early summer of 2027",
+      "status": "will be opening",
+      "short_description": "Wonder will open its first Midlothian Depot store in Chesterfield County, occupying a 3,897‑sq‑ft space next to V/O Medspa. The opening is targeted for late spring or early summer of 2027. The article mentions other tenants like Whole Foods and Dave’s Hot Chicken.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/midlothian-depot-on-wonders-radar/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "South Block",
+      "location": "2557 Riva Rd #101, Annapolis, MD 21401",
+      "event_type": "Opening",
+      "event_date": "early 2027",
+      "status": "is opening",
+      "short_description": "South Block announced a new Maryland location at 2557 Riva Rd #101 in Annapolis, with construction underway. The second state shop is expected to open in early 2027, though no exact date is given. Customers can earn a free Warrior Acai Bowl when the store opens.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/annapolis-getting-its-very-own-south-block/",
+      "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Round1 Bowling & Arcade (Santa Clarita)",
+      "location": "24201 West Valencia Blvd, Valencia",
+      "event_type": "",
+      "event_date": "",
+      "status": "",
+      "short_description": "",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Taco Bamba",
+      "location": "1901 Towne Centre Blvd, Annapolis, MD 21401",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "will be opening",
+      "short_description": "Taco Bamba is set to open a 2,542‑square‑foot location at Annapolis Town Center in summer 2027, featuring indoor seating and an outdoor patio. The restaurant will serve breakfast starting at 8 am and is part of the brand’s expansion in Maryland.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/taco-bamba-bringing-the-heat-to-annapolis/",
+      "published_date": "December 03, 2026"
     }
   ],
   "non_working": [
