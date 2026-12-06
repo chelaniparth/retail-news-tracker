@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -28360,6 +28360,116 @@
       "short_description": "Taco Bamba is set to open a 2,542‑square‑foot location at Annapolis Town Center in summer 2027, featuring indoor seating and an outdoor patio. The restaurant will serve breakfast starting at 8 am and is part of the brand’s expansion in Maryland.",
       "article_link": "https://whatnow.com/washington-dc/restaurants/taco-bamba-bringing-the-heat-to-annapolis/",
       "published_date": "December 03, 2026"
+    },
+    {
+      "store_name": "Mikki's Soul Food Cafe",
+      "location": "2712 Blodgett St, Houston, TX 77004",
+      "event_type": "Remodel",
+      "event_date": "Not specified",
+      "status": "experiencing cosmetic renovations",
+      "short_description": "Mikki's Soul Food Cafe in Houston's Third Ward is undergoing cosmetic renovations per a recently filed permit. The restaurant opened in 2025 and is adding personal touches ahead of the new year.",
+      "article_link": "https://whatnow.com/houston/restaurants/mikkis-soul-food-cafe-in-the-historic-third-ward-neighborhood-is-experiencing-in-upgrade/",
+      "published_date": "December 05, 2026"
+    },
+    {
+      "store_name": "7 Brew",
+      "location": "2605 S Decatur Blvd, Las Vegas, NV 89102",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is anticipated to open at 2605 S Decatur Blvd sometime next year",
+      "short_description": "7 Brew plans to open a new coffee stand at 2605 S Decatur Blvd in Las Vegas after winning a bid for a former Salad and Go location. The opening is anticipated for sometime next year, though details remain limited.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/7-brew-is-coming-to-las-vegas/",
+      "published_date": "December 05, 2026"
+    },
+    {
+      "store_name": "Produttori",
+      "location": "1325 S Dairy Ashford Rd, Building C, Suite 101, Houston, TX 77077",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is expected to open at 1325 S Dairy Ashford Rd, Building C, Suite 101",
+      "short_description": "Produttori, a new wine bar and restaurant, is slated to open in the Ashford Yard development at 1325 S Dairy Ashford Rd in Houston. Construction is set to begin in January and finish by June 2027, with an opening projected for next summer.",
+      "article_link": "https://whatnow.com/houston/restaurants/produttori-to-debut-as-part-of-the-new-ashford-yard/",
+      "published_date": "December 05, 2026"
+    },
+    {
+      "store_name": "Porch Light Cafe",
+      "location": "312 Main St, Lake Dallas, TX 75065",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is expected to open at 312 Main Street, Suite 100",
+      "short_description": "Porch Light Cafe is set to debut in Downtown Lake Dallas at 312 Main Street, Suite 100 as part of The Shops & Lofts at Falcon Ridge. Groundbreaking occurred July 24, and construction aims to finish by April 2027 with a spring opening.",
+      "article_link": "https://whatnow.com/dallas/restaurants/porch-light-cafe-a-new-coffee-shop-concept-to-debut-in-downtown-lake-dallas/",
+      "published_date": "December 05, 2026"
+    },
+    {
+      "store_name": "Slowpokes",
+      "location": "2222 Studewood St, Houston, TX 77009",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is expected to open at 2222 Studewood St Ste E",
+      "short_description": "Slowpokes is preparing its tenth location at 2222 Studewood St Ste E in Houston's Heights, with construction to start soon and completion by June 20, 2027. The cafe is expected to open by next summer.",
+      "article_link": "https://whatnow.com/houston/restaurants/slowpokes-a-houston-cafe-staple-to-open-in-the-heights/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "El Moro Churrería",
+      "location": "670 Spectrum Center Dr, Irvine, CA 92618",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "El Moro Churrería, a Mexican bakery known for churros and hot chocolate, is preparing to open a new location at 670 Spectrum Center Drive, Space #922 in Irvine. The plan was filed with the Orange County Health Care Agency, extending the brand’s Southern California presence beyond its existing Costa Mesa shop.",
+      "article_link": "https://whatnow.com/orange-county/restaurants/el-moro-churreria-to-open-in-irvine/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "A Place at the Table",
+      "location": "313 W Hargett St, Raleigh, NC 27601",
+      "event_type": "Opening",
+      "event_date": "August or September 2027",
+      "status": "preparing to move into a new permanent home",
+      "short_description": "A Place at the Table, Raleigh’s first pay‑what‑you‑can café, purchased the former Vita Vite building at 313 W Hargett St. The nonprofit plans to renovate the property and relocate from its current location in August or September 2027.",
+      "article_link": "https://whatnow.com/charlotte/restaurants/a-place-at-the-table-purchasing-new-downtown-raleigh-location/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Boston Restaurant Bar & Grill",
+      "location": "554A Dudley St, Dorchester, MA 02125",
+      "event_type": "Opening",
+      "event_date": "December 9, 2026",
+      "status": "could be expanding",
+      "short_description": "Boston Restaurant Bar & Grill LLC filed for a license to open a second location at 554A Dudley Street in Dorchester, the current address of Islands Cuisine. A licensing board hearing is set for December 9, 2026 to consider the application.",
+      "article_link": "https://whatnow.com/boston/restaurants/hyde-park-based-boston-restaurant-bar-grill-could-be-expanding-to-dorchester/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Miette",
+      "location": "1016 Coast Village Rd, Montecito, CA 93108",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Miette, a Bay Area bakery known for cakes, cookies and European‑inspired sweets, is preparing to open a new location at Montecito Country Mart in Montecito, California. The shop will feature pastries, candies and specialty treats, with products made in its Oakland kitchen and delivered to the retail site.",
+      "article_link": "https://whatnow.com/san-francisco/restaurants/miette-to-open-at-montecito-country-mart/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Naples Beach Cafe",
+      "location": "9000 Gulf Shore Dr, Naples, FL 34108",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "targeting an opening before the end of the year",
+      "short_description": "Naples Beach Cafe is a new grab‑and‑go café planned for the Ritz‑Carlton Residences in Naples. Chef Steven Conner says it will serve specialty sandwiches, pastries, coffee, beer and wine in a modern upscale setting with about 16 seats. The opening is targeted for before the end of 2026.",
+      "article_link": "https://whatnow.com/tampa/restaurants/naples-beach-cafe-opening-inside-the-ritz-carlton-residences-in-naples/",
+      "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Naz’s Halal Food",
+      "location": "2122 W Brandon Blvd, Brandon, FL 33511",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "preparing to open",
+      "short_description": "Naz’s Halal Food, founded by cousins Naz and Kareem, is set to open a new restaurant at 2122 W. Brandon Blvd in Brandon, FL. Franchisee Hussan Ali confirmed the upcoming opening, though a specific date has not been provided. The chain currently operates over 60 locations nationwide.",
+      "article_link": "https://whatnow.com/tampa/restaurants/nazs-halal-food-opening-in-brandon/",
+      "published_date": "December 04, 2026"
     }
   ],
   "non_working": [
