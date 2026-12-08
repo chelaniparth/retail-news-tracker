@@ -1,12 +1,7 @@
-**Extracted Business Openings**
-
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| Cherie Cherie | 645 W Hallandale Beach Blvd Suite 104, Hallandale Beach, FL 33009 | Opening | early January | targeting early January opening | Isaac Babaev plans to open Cherie Cherie, a French‑inspired burger concept at 645 W Hallandale Beach Blvd Suite 104 in Hallandale Beach, FL 33009. The concept will feature a five‑item menu and aims for an early January opening. | https://www.businessdebut.com/french-inspired-burger-concept-cherie-cherie-to-open-in-hallandale-beach/ | 2026-12-04 |
-| Oakberry | Address not specified | Opening | Not specified | Now Open | Oakberry is now open in Hallandale Beach at Atlantic Village, offering açaí bowls and quick, healthy options. | https://www.businessdebut.com/french-inspired-burger-concept-cherie-cherie-to-open-in-hallandale-beach/ | 2026-12-04 |
-| Wagyu House by Meat N’ Bone | Address not specified | Opening | Not specified | Now in soft opening | The Wagyu House by Meat N’ Bone has debuted in Hallandale Beach and is currently in a soft opening, providing premium Wagyu cuts, educational dining, and a retail protein selection. | https://www.businessdebut.com/french-inspired-burger-concept-cherie-cherie-to-open-in-hallandale-beach/ | 2026-12-04 |
-| Nawa | 601 N Federal Hwy Suite 109, Hallandale Beach, FL 33009 | Opening | mid-December | targeting a mid-December soft opening | Nawa, an Asian gastropub focused on chef‑driven bar food and sushi, is targeting a mid‑December soft opening at 601 N Federal Hwy Suite 109 in Hallandale Beach, FL 33009, with a grand opening planned around January 1. The 30‑seat indoor bar and outdoor patio will serve dinner first, with lunch to follow. | https://www.businessdebut.com/nawa-a-new-asian-gastropub-opening-in-hallandale-beach/ | 2026-12-04 |
-| Charie Charie | Address not specified | Opening | Not specified | will also open | Isaac Babaev also plans to open a separate burger‑oriented brand called Charie Charie in Hallandale Beach, though no address or opening date is provided. | https://www.businessdebut.com/nawa-a-new-asian-gastropub-opening-in-hallandale-beach/ | 2026-12-04 |
+| Hogg Daddy's Island Bar & Grill | 404 Southard St, Key West, FL 33040 | Opening | Not specified | preparing to open | Hogg Daddy's Island Bar & Grill is set to open in Old Town Key West, offering seafood, barbecue and live music. Owner Jeffrey Hawks closed on the space on November 15 and is targeting an opening within 30 days, pending final inspections. | https://www.businessdebut.com/hogg-daddys-island-bar-grill-opening-in-key-west-here-are-details/ | 2026-12-07 |
+| The Checkered Mug | 785 Shugart Rd 9‑B, Dalton, GA 30720 | Opening | February 2 | targeting a February 2nd opening | The Checkered Mug board‑game café plans to open in Dalton with about 1,600 sq ft of space and seating for 40. Owners Amber and Brando Hullender aim for a public opening on February 2 after completing build‑out work and soft launches in January. | https://www.businessdebut.com/the-checkered-mug-bringing-first-board-game-cafe-to-dalton/ | 2026-12-07 |
 
-**Non-working or unusable articles List:**  
-None
+Non-working or unusable articles List:
+• None
