@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -28470,6 +28470,186 @@
       "short_description": "Naz’s Halal Food, founded by cousins Naz and Kareem, is set to open a new restaurant at 2122 W. Brandon Blvd in Brandon, FL. Franchisee Hussan Ali confirmed the upcoming opening, though a specific date has not been provided. The chain currently operates over 60 locations nationwide.",
       "article_link": "https://whatnow.com/tampa/restaurants/nazs-halal-food-opening-in-brandon/",
       "published_date": "December 04, 2026"
+    },
+    {
+      "store_name": "Rika Arepa Express",
+      "location": "3650 E Flamingo Rd, Las Vegas, NV 89121",
+      "event_type": "Remodel",
+      "event_date": "Not specified",
+      "status": "is set to undergo a major renovation",
+      "short_description": "Rika Arepa Express is planning a $100,000 renovation at its 3650 E Flamingo Rd location, including a new barn door and interior improvements. The permit indicates work is underway and should be completed by winter, while the restaurant remains open.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/rika-arepa-express-near-strip-eatery-to-undergo-renovations/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Smokey Mo’s BBQ",
+      "location": "8828 Barker Cypress Rd, Cypress, TX 77433",
+      "event_type": "Opening",
+      "event_date": "Spring 2027",
+      "status": "to open in Cypress by Spring 2027",
+      "short_description": "Smokey Mo’s BBQ announced a second Greater Houston‑area location at 8828 Barker Cypress Rd, slated to open in spring 2027. The brand plans a grand opening celebration, though a specific date hasn’t been set. The site will sit in a strip retail center alongside other tenants.",
+      "article_link": "https://whatnow.com/houston/restaurants/smokey-mos-bbq-to-bring-its-signature-texas-barbecue-to-cypress/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Genesis (Dealership)",
+      "location": "2052 Fulton Ave, Sacramento, CA 95825",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is set to get a new dealership",
+      "short_description": "Genesis plans a new dealership on Fulton Avenue in Sacramento after Potamkin Companies purchased the property at 2030 and 2052 Fulton Ave. Renovation began in late 2024, and the site will include a showroom and service center, though an opening date hasn’t been announced.",
+      "article_link": "https://whatnow.com/sacramento/restaurants/genesis-dealership-planned-for-sacramentos-fulton-avenue-auto-row/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Sunnyside Restaurant & Lodge",
+      "location": "1850 W Lake Blvd, Tahoe City, CA 96145",
+      "event_type": "Opening",
+      "event_date": "April 1",
+      "status": "targeting April 1 to reopen",
+      "short_description": "Sunnyside Restaurant & Lodge completed demolition and is targeting April 1 to reopen after rebuilding the waterfront property. The reopening follows new management by Local Food Group and aligns with nearby trail reconstruction.",
+      "article_link": "https://whatnow.com/sacramento/restaurants/sunnyside-aims-for-a-spring-reopening-on-lake-tahoes-west-shore/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Pita Way",
+      "location": "619 N Marketplace Blvd #010, Lansing, MI 48917",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "has not announced an official opening date",
+      "short_description": "Pita Way is adding a third fast‑casual spot at 619 N Marketplace Blvd, Unit 010 in Lansing, but has not announced an official opening date. The location will join other eateries in the plaza near Walmart.",
+      "article_link": "https://whatnow.com/detroit/restaurants/pita-way-team-finds-new-location-on-west-side-of-lansing/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Jerk Yard",
+      "location": "1510 E Harper Ct, Chicago, IL 60615",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "grand opening is soon",
+      "short_description": "Jerk Yard is expanding to a second Hyde Park location at 1510 E Harper Court. Owner David Clausell expects an opening early next month after the success of the original Hyde Park spot. The new site sits between Daisy’s Po‑Boy and Tavern and Mi Mi Duo, near the Hyatt Place hotel.",
+      "article_link": "https://whatnow.com/chicago/restaurants/jerk-yard-continuing-expansion-with-second-hyde-park-location/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Afterglow",
+      "location": "110 Ludlow St., New York, NY 10002",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "currently working through the permitting and licensing process",
+      "short_description": "Afterglow will take over the former Mini Market space at 110 Ludlow St. on the Lower East Side. The upscale cocktail lounge plans a dimly lit, moody atmosphere with a 15‑foot bar for up to 59 guests. The team is currently working through permitting and licensing before opening.",
+      "article_link": "https://whatnow.com/new-york/restaurants/afterglow-brings-moody-cocktail-lounge-concept-to-lower-east-side/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Flower Child",
+      "location": "5700 Legacy Dr., Plano, TX 75024",
+      "event_type": "Opening",
+      "event_date": "spring 2027",
+      "status": "will open at 5700 Legacy Dr., Suite A1",
+      "short_description": "Flower Child is planning its second Plano location at 5700 Legacy Dr., Suite A1 in The Shops at Legacy East. The health‑focused fast‑casual brand expects to open in spring 2027, building on the momentum of its first Plano restaurant opened in 2024.",
+      "article_link": "https://whatnow.com/dallas/restaurants/flower-child-grows-texas-presence-with-second-plano-eatery/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "The Dugout Creamery & Eatery",
+      "location": "53201 Hayes Rd, Shelby Township, MI 48315",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "construction is well underway",
+      "short_description": "The Dugout Creamery & Eatery will occupy the former Bubble Cream space at 53201 Hayes Rd in Shelby Township. Owner Nick Smith says construction is well underway but no opening date has been set. The venue will serve ice cream, deli‑style sandwiches, chili dogs, and smoothies.",
+      "article_link": "https://whatnow.com/detroit/restaurants/new-the-dugout-creamery-and-eatery-under-construction-in-shelby-township/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Cafe Square One",
+      "location": "45 E Lancaster Ave., Ardmore, PA 19003",
+      "event_type": "Opening",
+      "event_date": "targeting a 2027 debut",
+      "status": "official opening date has not yet been announced",
+      "short_description": "Cafe Square One will open its fourth location at 45 E Lancaster Ave. in Ardmore, PA. An official opening date has not been announced, though the team targets a 2027 debut. The cafe will offer made‑to‑order breakfast sandwiches, paninis, wraps, and specialty coffee drinks.",
+      "article_link": "https://whatnow.com/philadelphia/restaurants/cafe-square-one-brings-signature-sandwiches-to-the-main-line/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article discusses five bakery trends expected to shape the industry in 2027 but does not mention any specific store opening or closure.",
+      "article_link": "https://whatnow.com/news/restaurants/these-5-bakery-trends-are-expected-to-shape-the-food-industry-in-2027/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Culina Focacceria",
+      "location": "1437 Passyunk Ave., Philadelphia, PA 19147",
+      "event_type": "Opening",
+      "event_date": "March 2027",
+      "status": "targets a March 2027 debut.",
+      "short_description": "Chef Edward Strojan is opening Culina Focacceria, a brick‑and‑mortar focaccia sandwich shop in Philadelphia’s Passyunk neighborhood at 1437 E. Passyunk Ave. The concept will feature a limited menu of homemade focaccia sandwiches and Italian specialty items, targeting a March 2027 debut.",
+      "article_link": "https://whatnow.com",
+      "published_date": ""
+    },
+    {
+      "store_name": "Sons Pintxos Bar",
+      "location": "3301 Bienville St, New Orleans, LA 70119",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned",
+      "short_description": "Sons Pintxos Bar will take over the former Smoke N Honey space at 3301 Bienville St in Mid‑City. The father‑and‑son team plans to open around Jazz Fest 2027, offering Basque‑style pintxos and Spanish wines. Construction and permitting are still pending.",
+      "article_link": "https://whatnow.com/new-orleans/restaurants/bar-highlighting-spanish-pintxos-planned-for-mid-city/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Picnik",
+      "location": "4801 Burnet Rd, Austin, TX 78756",
+      "event_type": "Closing",
+      "event_date": "December 6",
+      "status": "permanently closed",
+      "short_description": "Picnik, a health‑focused restaurant in Austin, announced it has permanently closed its flagship location at 4801 Burnet Rd after 13 years. The team served its final meal on December 6. The closure follows a brief reopening and earlier temporary shutdown.",
+      "article_link": "https://whatnow.com/austin/restaurants/an-austin-restaurant-known-for-its-butter-coffee-has-suddenly-closed-after-13-years/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Offset Coffee Roasters",
+      "location": "2121 Rosecrans Ave, Suite 1320, El Segundo, CA 90245",
+      "event_type": "Opening",
+      "event_date": "December 7",
+      "status": "soft opening",
+      "short_description": "Offset Coffee Roasters began a soft opening of its new El Segundo café at 2121 Rosecrans Avenue, Suite 1320. The location expands the brand’s presence and offers single‑origin coffees and pastries. The opening took place on December 7.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-south-bay-coffee-brand-is-opening-another-cafe-in-el-segundo/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Counter Service",
+      "location": "20 Hudson Yards, New York, NY 10001",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "now open",
+      "short_description": "Counter Service opened its sixth Manhattan location at The Shops & Restaurants at Hudson Yards, 20 Hudson Yards. The sandwich shop offers a menu of real‑food sandwiches and a Hudson Yards‑exclusive cookie. The venue is now open daily for dine‑in and pickup.",
+      "article_link": "https://whatnow.com/new-york/restaurants/counter-service-the-new-york-city-chainlet-opens-its-sixth-manhattan-restaurant-at-hudson-yards/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Demure Cocktail Lounge",
+      "location": "1319 6th Ave N, Nashville, TN 37208",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "now open",
+      "short_description": "Demure Cocktail Lounge opened in Nashville’s Germantown at 1319 Sixth Avenue North, housed in a restored 127‑year‑old home. The mid‑century modern lounge serves classic‑inspired cocktails and a shareable food program. The space is now open to the public.",
+      "article_link": "https://whatnow.com/nashville/restaurants/demure-cocktail-lounge-is-now-open-in-germantown/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "TWO urban licks",
+      "location": "820 Ralph McGill Blvd NE, Atlanta, GA 30306",
+      "event_type": "Closing",
+      "event_date": "December 31",
+      "status": "preparing to close",
+      "short_description": "TWO urban licks, a wood‑fire restaurant on the Atlanta BeltLine, announced it will close on December 31 after more than 20 years in business. The venue will host holiday events, including a Christmas Eve brunch, before shutting down. Owner Bob Amick reflected on the restaurant’s history and thanked patrons.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/an-iconic-atlanta-restaurant-is-closing-its-doors-on-new-years-eve-after-22-years/",
+      "published_date": "December 07, 2026"
     }
   ],
   "non_working": [

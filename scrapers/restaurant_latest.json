@@ -1,11 +1,137 @@
 {
-  "last_updated": "2026-12-07 02:31 UTC",
+  "last_updated": "2026-12-08 07:07 UTC",
   "total": 84,
   "data": [
     {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/las-vegas/restaurants/rika-arepa-express-near-strip-eatery-to-undergo-renovations/",
+      "title": "Rika Arepa Express, Near Strip Eatery, to Undergo Renovations",
+      "address": "3650 E Flamingo Rd, Las Vegas, NV 89121"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/houston/restaurants/smokey-mos-bbq-to-bring-its-signature-texas-barbecue-to-cypress/",
+      "title": "Smokey Mo’s BBQ to Bring its signature Texas Barbecue to Cypress",
+      "address": "8828 Barker Cypress Rd, Cypress, TX 77433"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/sacramento/restaurants/genesis-dealership-planned-for-sacramentos-fulton-avenue-auto-row/",
+      "title": "Genesis Dealership Planned for Sacramento's Fulton Avenue Auto Row",
+      "address": "2052 Fulton Ave, Sacramento, CA 95825"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/sacramento/restaurants/sunnyside-aims-for-a-spring-reopening-on-lake-tahoes-west-shore/",
+      "title": "Sunnyside Aims for a Spring Reopening on Lake Tahoe's West Shore",
+      "address": "1850 W Lake Blvd, Tahoe City, CA 96145"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/detroit/restaurants/pita-way-team-finds-new-location-on-west-side-of-lansing/",
+      "title": "Pita Way Team Finds New Location on West Side of Lansing",
+      "address": "619 N Marketplace Blvd #010, Lansing, MI 48917"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/chicago/restaurants/jerk-yard-continuing-expansion-with-second-hyde-park-location/",
+      "title": "Jerk Yard Continuing Expansion with Second Hyde Park Location",
+      "address": "1510 E Harper Ct, Chicago, IL 60615"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/afterglow-brings-moody-cocktail-lounge-concept-to-lower-east-side/",
+      "title": "Afterglow Brings Moody Cocktail Lounge Concept to Lower East Side",
+      "address": "110 Ludlow St., New York, NY 10002"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/flower-child-grows-texas-presence-with-second-plano-eatery/",
+      "title": "Flower Child Grows Texas Presence With Second Plano Eatery",
+      "address": "5700 Legacy Dr., Plano, TX 75024"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/detroit/restaurants/new-the-dugout-creamery-and-eatery-under-construction-in-shelby-township/",
+      "title": "New ‘The Dugout Creamery and Eatery’ Under Construction in Shelby Township",
+      "address": "53201 Hayes Rd, Shelby Township, MI 48315"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/philadelphia/restaurants/cafe-square-one-brings-signature-sandwiches-to-the-main-line/",
+      "title": "Cafe Square One Brings Signature Sandwiches to the Main Line",
+      "address": "45 E Lancaster Ave., Ardmore, PA 19003"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/news/restaurants/these-5-bakery-trends-are-expected-to-shape-the-food-industry-in-2027/",
+      "title": "These 5 Bakery Trends Are Expected to Shape the Food Industry in 2027",
+      "address": ""
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/philadelphia/restaurants/phillys-passyunk-neighborhood-gets-taste-of-florence-with-new-focaccia-sandwich-shop/",
+      "title": "Philly’s Passyunk Neighborhood Gets Taste of Florence With New Focaccia Sandwich Shop",
+      "address": "1437 Passyunk Ave., Philadelphia, PA 19147"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/atlanta/restaurants/6-upcoming-restaurants-we-uncovered-last-week-across-metro-atlanta-nov-30-dec-6/",
+      "title": "6 Upcoming Restaurants We Uncovered Last Week Across Metro Atlanta (Nov. 30-Dec 6)",
+      "address": ""
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/wonder-plots-denton-county-debut-as-texas-expansion-continues/",
+      "title": "Wonder Plots Denton County Debut as Texas Expansion Continues",
+      "address": "3700 Plano Pkwy., The Colony, TX 75056"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/washington-dc/restaurants/famous-pizza-chain-to-close-its-bethesda-outlet-after-the-holiday-season/",
+      "title": "Famous Pizza Chain to Close Its Bethesda Outlet After the Holiday Season",
+      "address": "7107 Democracy Blvd, Bethesda, MD 20817, United States"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/new-orleans/restaurants/bar-highlighting-spanish-pintxos-planned-for-mid-city/",
+      "title": "Bar Highlighting Spanish ‘Pintxos’ Planned for Mid-City",
+      "address": "3301 Bienville St, New Orleans, LA 70119"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/austin/restaurants/an-austin-restaurant-known-for-its-butter-coffee-has-suddenly-closed-after-13-years/",
+      "title": "An Austin Restaurant Known for Its Butter Coffee Has Suddenly Closed After 13 Years",
+      "address": "4801 Burnet Rd, Austin, TX 78756"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/los-angeles/restaurants/a-south-bay-coffee-brand-is-opening-another-cafe-in-el-segundo/",
+      "title": "A South Bay Coffee Brand Is Opening Another Cafe in El Segundo",
+      "address": "2121 Rosecrans Ave, El Segundo, CA 90245"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/counter-service-the-new-york-city-chainlet-opens-its-sixth-manhattan-restaurant-at-hudson-yards/",
+      "title": "Counter Service, The New York City Chainlet, Opens Its Sixth Manhattan Restaurant At Hudson Yards | What Now New York",
+      "address": "20 Hudson Yards, New York, NY 10001"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/nashville/restaurants/demure-cocktail-lounge-is-now-open-in-germantown/",
+      "title": "Demure Cocktail Lounge is Now Open in Germantown | What Now Nashville",
+      "address": "1319 6th Ave N, Nashville, TN 37208"
+    },
+    {
+      "date": "December 07, 2026",
+      "url": "https://whatnow.com/atlanta/restaurants/an-iconic-atlanta-restaurant-is-closing-its-doors-on-new-years-eve-after-22-years/",
+      "title": "An Iconic Atlanta Restaurant Is Closing Its Doors on New Year’s Eve After 22 Years",
+      "address": "820 Ralph McGill Blvd NE, Atlanta, GA 30306"
+    },
+    {
       "date": "December 05, 2026",
       "url": "https://whatnow.com/houston/restaurants/mikkis-soul-food-cafe-in-the-historic-third-ward-neighborhood-is-experiencing-in-upgrade/",
-      "title": "Mikki's Soul Food Cafe, in the Historic Third Ward Neighborhood, is Experiencing in Upgrade",
+      "title": "Mikki's Soul Food Cafe, in the Historic Third Ward Neighborhood, is Experiencing an Upgrade",
       "address": "2712 Blodgett St, Houston, TX 77004"
     },
     {
@@ -377,134 +503,8 @@
     {
       "date": "December 04, 2026",
       "url": "https://whatnow.com/los-angeles/restaurants/a-brazilian-gelato-brand-has-opened-a-new-shop-at-this-california-shopping-center/",
-      "title": "A Brazilian Gelato Brand Has Opened a New Shop at This California Shopping Center",
+      "title": "Authentic Italian Gelato Brand Has Opened a New Shop at This California Shopping Center",
       "address": "258 Los Cerritos Center Ste A58, Cerritos, CA 90703"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/the-vino-garage-taking-a-break-will-reopen-in-early-2027/",
-      "title": "The Vino Garage Taking a Break, Will Reopen in Early 2027",
-      "address": "2501 Main St A, Columbia, SC 29201"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/nan-xiang-soup-dumplings-adding-location/",
-      "title": "Nan Xiang Soup Dumplings Adding Location | What Now Atlanta",
-      "address": "1010 W Peachtree St NW, Atlanta, GA 30309"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/seattle/restaurants/luumi-play-cafe-coming-to-kirkland-urban-in-2027/",
-      "title": "Luumi Play Cafe Coming to Kirkland Urban in 2027",
-      "address": "400 Urban Plaza, Suite E130, Kirkland, WA 98033"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/seattle/restaurants/kura-sushi-searching-for-a-spokane-location/",
-      "title": "Kura Sushi Searching for a Spokane Location",
-      "address": ""
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/dallas/restaurants/a-decade-after-opening-this-richardson-seafood-restaurant-is-preparing-to-close/",
-      "title": "A Decade After Opening, This Richardson Seafood Restaurant Is Preparing to Close",
-      "address": "6775 Cowboys Way #1305, Frisco, TX 75034"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/first-person-to-open-cafe-alongside-the-bookshops-new-nashville-location/",
-      "title": "First Person to Open Café Alongside The Bookshop’s New Nashville Location",
-      "address": "824 Meridian St, Nashville, TN 37207, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/brunch-brew-cafe-expanding-with-second-murfreesboro-location-on-new-salem-highway/",
-      "title": "Brunch & Brew Café Expanding With Second Murfreesboro Location on New Salem Highway",
-      "address": "2367 New Salem Hwy, Murfreesboro, TN 37128, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/new-york/restaurants/a-35-year-old-manhattan-restaurant-is-preparing-to-close-its-doors/",
-      "title": "A 35-Year-Old Manhattan Restaurant Is Preparing to Close Its Doors",
-      "address": "1394 3rd Ave, New York, NY 10075"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/grateful-shed-to-turn-former-pigeon-forge-theater-into-permanent-indoor-food-truck-destination/",
-      "title": "Grateful Shed to Turn Former Pigeon Forge Theater Into Permanent Indoor Food Truck Destination",
-      "address": "2330 Parkway, Pigeon Forge, TN 37863, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/chicago/restaurants/a-beloved-chicago-restaurant-and-cocktail-bar-is-closing-its-doors-after-three-years/",
-      "title": "A Beloved Chicago Restaurant and Cocktail Bar Is Closing Its Doors After Three Years",
-      "address": "1742 W Division St, Chicago, IL 60622, United States"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/san-antonio/restaurants/silent-peak-container-restaurant-planning-drive-thru-location-in-san-antonio/",
-      "title": "Silent Peak Container Restaurant Planning Drive-Thru Location in San Antonio",
-      "address": "4907 Medina Base Rd, San Antonio, TX 78242, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/columbus/restaurants/jts-pizza-pub-expanding-with-fourth-location-in-grove-city/",
-      "title": "JT’s Pizza & Pub Expanding With Fourth Location in Grove City",
-      "address": ""
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/billy-cocktail-bar-will-give-mount-juliet-a-new-date-night-destination/",
-      "title": "Billy Cocktail Bar Will Give Mount Juliet a New Date-Night Destination",
-      "address": "12234 Lebanon Rd, Mt. Juliet, TN 37122, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/columbus/restaurants/tarantos-pizzeria-expanding-with-second-location-in-delaware/",
-      "title": "Taranto’s Pizzeria Expanding With Second Location in Delaware",
-      "address": "64 Coughlin Ln, Delaware, OH 43015, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/brave-idiot-trades-nashville-food-truck-for-permanent-restaurant-in-2027/",
-      "title": "Brave Idiot Trades Nashville Food Truck for Permanent Restaurant in 2027",
-      "address": "922 Main St, Nashville, TN 37206, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/columbus/restaurants/butter-room-1295-bringing-upscale-dinner-lounge-to-columbus-grandview-neighborhood/",
-      "title": "Butter Room 1295 Bringing Upscale Dinner Lounge to Columbus’ Grandview Neighborhood",
-      "address": "1295 Grandview Ave, Grandview Heights, OH 43212, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/wooden-city-could-open-second-tennessee-restaurant-in-downtown-knoxville/",
-      "title": "Wooden City Could Open Second Tennessee Restaurant in Downtown Knoxville",
-      "address": "309 N Central St, Knoxville, TN 37917, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/columbus/restaurants/simply-south-bringing-south-indian-vegetarian-cuisine-to-columbus-polaris-area/",
-      "title": "Simply South Bringing South Indian Vegetarian Cuisine to Columbus’ Polaris Area",
-      "address": "8791 Lyra Dr, Columbus, OH 43240, USA"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/las-vegas/restaurants/jersey-mikes-is-set-to-open-in-the-palms/",
-      "title": "Jersey Mike’s is Set to Open in the Palms",
-      "address": "4321 W Flamingo Rd, Las Vegas, NV 89103"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/houston/restaurants/taco-bell-to-open-in-northwest-village/",
-      "title": "Taco Bell to Open in Northwest Village",
-      "address": "17340 N Fwy Service Rd, Houston, TX 77073"
-    },
-    {
-      "date": "December 03, 2026",
-      "url": "https://whatnow.com/washington-dc/restaurants/midlothian-depot-on-wonders-radar/",
-      "title": "Midlothian Depot on Wonder’s Radar",
-      "address": ""
     }
   ]
 }
