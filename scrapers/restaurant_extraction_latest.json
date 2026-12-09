@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -28649,6 +28649,326 @@
       "status": "preparing to close",
       "short_description": "TWO urban licks, a wood‑fire restaurant on the Atlanta BeltLine, announced it will close on December 31 after more than 20 years in business. The venue will host holiday events, including a Christmas Eve brunch, before shutting down. Owner Bob Amick reflected on the restaurant’s history and thanked patrons.",
       "article_link": "https://whatnow.com/atlanta/restaurants/an-iconic-atlanta-restaurant-is-closing-its-doors-on-new-years-eve-after-22-years/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "LEONE",
+      "location": "1621 Wilshire Blvd, Santa Monica, CA 90403",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is set to open",
+      "short_description": "LEONE, a new restaurant blending French bistro and Italian trattoria concepts, will occupy",
+      "article_link": "",
+      "published_date": ""
+    },
+    {
+      "store_name": "Regulars",
+      "location": "3139 Woodward Ave, Detroit, MI 48201",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "hoping to open",
+      "short_description": "Regulars is a new bar planned for 3139 Woodward Avenue in Midtown Detroit. Owner James Menard is seeking permits and hopes to open the venue sometime next year. The site is adjacent to Pho Lucky and across from Grey Ghost.",
+      "article_link": "https://whatnow.com/detroit/restaurants/new-bar-regulars-to-serve-cocktails-in-midtown-next-year/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Bootleggers",
+      "location": "5900 S I-35E, Corinth, TX 76210",
+      "event_type": "Opening",
+      "event_date": "late January 2027",
+      "status": "expected to open",
+      "short_description": "Bootleggers, a chef‑driven American restaurant and live‑music venue, is slated for 5900 South Interstate 35 East in Corinth, Texas. The concept, from the owners of OAK’D BBQ, is expected to open in late January 2027. The venue will feature a $2 million investment in sound, lighting and video technology.",
+      "article_link": "https://whatnow.com/dallas/restaurants/bootleggers-bringing-dining-and-live-music-to-corinth/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Nashmi",
+      "location": "14246 W Warren Ave, Dearborn, MI 48126",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "still under construction",
+      "short_description": "Nashmi, a Middle Eastern shawarma concept, is preparing its second U.S. restaurant at 14246 West Warren Avenue in Dearborn, Michigan. The project is still under construction and no opening date has been set. The location will sit across from Shatila Bakery on the north side of Warren Avenue.",
+      "article_link": "https://whatnow.com/detroit/restaurants/nashmi-shawarma-concept-expanding-to-north-side-of-dearborn/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Fat Tuesday",
+      "location": "1045 Park St, Jacksonville, FL 32204",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "has not yet announced a confirmed reopening date",
+      "short_description": "Fat Tuesday is aiming to reopen its two adjacent storefronts at 1043 and 1045 Park Street in Jacksonville’s Five Points neighborhood. After a soft opening in October was halted by permitting issues, the chain plans to operate a Kitchen & Bar and a Social Lounge once approvals are secured. No specific reopening date has been announced.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/fat-tuesday-works-toward-reopening-its-two-storefront-jacksonville-venue/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Suzu Naru",
+      "location": "21 Avenue B, New York, NY 10009",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "currently working through the permitting and licensing process",
+      "short_description": "Suzu Naru plans an intimate 28‑seat Japanese eatery at 21 Avenue B in New York’s East Village. The restaurant will focus on donburi and yakitori and is awaiting permits and licenses. No opening date has been provided.",
+      "article_link": "https://whatnow.com/new-york/restaurants/suzu-naru-plans-intimate-japanese-eatery-in-east-village/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Gorjana",
+      "location": "8687 N Central Expy Space 2256, Dallas, TX 75225",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned for",
+      "short_description": "Gorjana, a California jewelry brand, filed a Texas Department of Licensing and Regulation renovation project for a 961‑sq‑ft space at 8687 N. Central Expressway, Space 2256 in NorthPark Center, Dallas. Construction is slated to start March 26 2027 with completion projected for July 1 2027, but no opening date has been confirmed.",
+      "article_link": "https://whatnow.com/dallas/restaurants/gorjana-plans-new-store-at-northpark-center-in-dallas/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Belle Tavern",
+      "location": "117 Union Ave, Memphis, TN 38103",
+      "event_type": "Closing",
+      "event_date": "December 15",
+      "status": "closing",
+      "short_description": "Belle Tavern, a longtime Memphis eatery at 117 Union Avenue, will serve its final drink on December 15, 2026, marking its closure. The space will later be taken over by a new soul‑food concept, One Seventeen.",
+      "article_link": "https://whatnow.com/memphis/restaurants/one-seventeen-to-replace-belle-tavern/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "One Seventeen",
+      "location": "117 Union Ave, Memphis, TN 38103",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "set to open",
+      "short_description": "One Seventeen, a forthcoming soul‑food restaurant and bar, plans to open in the former Belle Tavern location at 117 Union Avenue, with an anticipated opening in late January or mid‑February 2027. The venture is awaiting a certificate of occupancy and is described as a “limited service restaurant.”",
+      "article_link": "https://whatnow.com/memphis/restaurants/one-seventeen-to-replace-belle-tavern/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Burger Crew",
+      "location": "382 College St, Toronto, ON M5T 1S7",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned for",
+      "short_description": "Burger Crew is preparing to launch a smash‑burger restaurant at 382 College Street in Toronto, taking over the former Hogtown Vegan space. The brand has announced plans to open but has not disclosed a specific opening date.",
+      "article_link": "https://whatnow.com/toronto/restaurants/burger-crew-prepares-to-open-in-toronto/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Columbian Country Club",
+      "location": "3302 Mercer St, Houston, TX 77046",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned for",
+      "short_description": "Columbian Country Club, the Dallas‑based cocktail lounge, will open its first Houston location at 3302 Mercer Street in the River Oaks area, with a projected opening in Spring 2027. The venue will feature martinis and an ’80s/’90s country‑club atmosphere.",
+      "article_link": "https://whatnow.com/houston/restaurants/columbian-country-club-the-sophisticated-dallas-cocktail-lounge-is-expanding-to-houston/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "No Forks",
+      "location": "5266 Independence Pkwy Ste 110, Frisco, TX 75035",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "planned for",
+      "short_description": "No Forks, known for smash burgers and wings, filed a TDLR project to build out a 1,403‑sq‑ft space at 5266 Independence Parkway, Suite 110 in Frisco, with construction slated for early 2027 and no confirmed opening date.",
+      "article_link": "https://whatnow.com/dallas/restaurants/no-forks-plans-frisco-restaurant/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Purple Pineapple Ice Cream",
+      "location": "600 Courtland Boulevard, Unit 8, Deltona, FL 32738",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "making plans to open",
+      "short_description": "Purple Pineapple Ice Cream submitted a restaurant plan‑review application to the Florida Department of Business and Professional Regulation for 600 Courtland Boulevard, Unit 8, Deltona, FL 32738. The filing marks an early step in establishing the business, and no opening date has been announced.",
+      "article_link": "https://whatnow.com/orlando/restaurants/purple-pineapple-ice-cream-plans-deltona-location/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Party N' Play",
+      "location": "3245 Steel Rail Drive, Unit A, Bunnell, FL 32110",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "coming soon",
+      "short_description": "Party N’ Play filed a combination seating and plan‑review application for a new indoor playground and pizza venue at 3245 Steel Rail Drive, Unit A, Bunnell, FL 32110. The project is in process and an opening date has not been announced.",
+      "article_link": "https://whatnow.com/jacksonville/restaurants/party-n-play-plans-indoor-playground-and-pizza-venue-in-bunnell/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Blank Street Coffee",
+      "location": "1700 Sherman Avenue, Evanston, IL 60201",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "proposed",
+      "short_description": "Blank Street Coffee is proposing a new café at the former Panera storefront, 1700 Sherman Avenue, Evanston, IL 60201. The project is in the early stages of development with no opening date provided.",
+      "article_link": "https://whatnow.com/chicago/restaurants/blank-street-coffee-finds-new-space-in-downtown-evanston/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Murph’s Clam Club",
+      "location": "337 E 10th St., New York, NY 10009",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "plans to open",
+      "short_description": "Murph’s Clam Club submitted a lease proposal to occupy the former Gnocco space at 337 E 10th St., New York, NY 10009. The restaurant plans to serve seafood boils and is currently working through permitting, with no opening date announced.",
+      "article_link": "https://whatnow.com/new-york/restaurants/east-village-set-to-get-seafood-boil-destination-in-former-gnocco-space/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "No qualifying business found",
+      "location": "N/A",
+      "event_type": "N/A",
+      "event_date": "N/A",
+      "status": "N/A",
+      "short_description": "The article discusses the launch of Game Plan Group, a multi‑brand company overseeing Walk‑On’s Sports Bistreaux and Smalls Sliders, but does not mention any specific restaurant opening or closure.",
+      "article_link": "https://whatnow.com/news/restaurants/two-growing-restaurant-chains-are-entering-a-new-chapter-with-a-major-corporate-move/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Frankies Espresso Bar",
+      "location": "111 E 7th St., New York, NY 10009",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "plans to open",
+      "short_description": "Frankies Espresso Bar will debut at 111 E. 7th St. in East Village, offering coffee, breakfast, and Italian‑inspired drinks. Founders aim to create a warm, community space with retro design elements. Plans to open in Spring 2027.",
+      "article_link": "https://whatnow.com/new-york/restaurants/frankies-espresso-bar-brings-old-school-italian-charm-to-east-village/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Belle Tavern",
+      "location": "117 Barboro Alley, Memphis, TN 38103",
+      "event_type": "Closing",
+      "event_date": "December 15th",
+      "status": "shutting down",
+      "short_description": "Belle Tavern, a downtown Memphis whiskey bar, announced it will close after ten years of service. The final day of service is set for Tuesday, December 15th. The closure was shared via Instagram.",
+      "article_link": "https://whatnow.com/memphis/restaurants/a-familiar-downtown-memphis-bar-is-preparing-to-close-its-doors-after-10-years/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Bread Head",
+      "location": "6316 Topanga Canyon Blvd Ste 1180, Woodland Hills, CA 91367",
+      "event_type": "Opening",
+      "event_date": "December 12",
+      "status": "will open",
+      "short_description": "Bread Head is opening its fourth location at 6316 Topanga Canyon Blvd Ste 1180 in Woodland Hills. The shop will open on December 12 at 8 a.m., featuring focaccia sandwiches and indoor/outdoor seating. First 100 customers receive a tote bag.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-michelin-recognized-chef-founded-sandwich-shop-is-coming-to-woodland-hills/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Wokker (Heights location)",
+      "location": "1848 Airline Dr Ste A, Houston, TX 77009",
+      "event_type": "Closing",
+      "event_date": "December 29",
+      "status": "will close",
+      "short_description": "Wokker’s Heights location in Houston will close due to rising rent. The restaurant will cease operations on December 29, while its Downtown location remains open. Announcement made on social media.",
+      "article_link": "https://whatnow.com/houston/restaurants/popular-bbq-asian-fusion-restaurant-in-houston-to-close-its-heights-location/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Hurry Curry of Tokyo",
+      "location": "2901 Ocean Park Blvd #125, Santa Monica, CA 90405",
+      "event_type": "Closing",
+      "event_date": "December 20",
+      "status": "is Closing",
+      "short_description": "Hurry Curry of Tokyo, a Japanese curry restaurant in Santa Monica, will close after nearly 38 years. The final service day is December 20. Owners announced retirement via social media.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/a-japanese-curry-restaurant-with-a-nearly-38-year-history-is-closing-in-southern-california/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Happea’s Mediterranean Grill",
+      "location": "2749 NE 193 Street, Unit 20, Aventura, FL 33180",
+      "event_type": "Opening",
+      "event_date": "December 3, 2026",
+      "status": "officially opened its doors",
+      "short_description": "Happea’s Mediterranean Grill expanded from Brickell to Aventura, opening at the listed address on Thursday, December 3, 2026. The article highlights the founders, design details, and the brand’s social‑media momentum.",
+      "article_link": "https://whatnow.com/miami/restaurants/happeas-mediterranean-grill-now-open-in-aventura/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Applebee’s Neighborhood Grill + Bar",
+      "location": "7250 Hwy 6 N, Houston, TX 77095",
+      "event_type": "Opening",
+      "event_date": "Dec. 9, 2026",
+      "status": "now open",
+      "short_description": "Applebee’s Neighborhood Grill + Bar opened at the Copperfield location in northwest Houston, with a grand‑opening celebration scheduled for Wednesday, Dec. 9, 2026. It is Nazarian Global Enterprises’ first Applebee’s and offers a full menu, bar, and family‑friendly dining.",
+      "article_link": "https://whatnow.com/houston/restaurants/new-applebees-now-open-in-copperfield-grand-opening-celebration-dec-9/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "TenTen",
+      "location": "501 W 6th St #100, Austin, TX 78701, United States",
+      "event_type": "Closing",
+      "event_date": "January 17, 2027",
+      "status": "closing permanently",
+      "short_description": "TenTen, a modern Japanese restaurant in downtown Austin, announced it will close permanently, serving its final customers on January 17, 2027. The closure is part of Nova Hospitality’s shift toward concepts that attract regular diners.",
+      "article_link": "https://whatnow.com/austin/restaurants/after-7-years-in-downtown-austin-nova-hospitality-to-close-its-japanese-restaurant/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Culina Focacceria",
+      "location": "1437 Passyunk Ave., Philadelphia, PA 19147",
+      "event_type": "Opening",
+      "event_date": "March 2027",
+      "status": "will open",
+      "short_description": "Chef Edward Strojan is opening Culina Focacceria, a focaccia sandwich shop, at 1437 Passyunk Ave. in Philadelphia’s Passyunk neighborhood. The restaurant will feature a limited menu of sandwiches made with homemade focaccia and plans to debut in March 2027.",
+      "article_link": "https://whatnow.com/philadelphia/restaurants/phillys-passyunk-neighborhood-gets-taste-of-florence-with-new-focaccia-sandwich-shop/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Bistro Beau Garçon",
+      "location": "101 North Park Square, Marietta, GA (former Sugar Cakes Bistro)",
+      "event_type": "Opening",
+      "event_date": "by Valentine’s Day in 2027",
+      "status": "It is expected to open by Valentine’s Day in 2027.",
+      "short_description": "Bistro Beau Garçon is a new French restaurant planned for Marietta Square at 101 North Park Square, the former Sugar Cakes Bistro space. Chef Michael Fuller leads the project, which is expected to open by Valentine’s Day in 2027.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/6-upcoming-restaurants-we-uncovered-last-week-across-metro-atlanta-nov-30-dec-6/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Heirloom & Company",
+      "location": "462 Flat Shoals Avenue, SE, Atlanta, GA",
+      "event_type": "Opening",
+      "event_date": "next spring",
+      "status": "It is expected to open next spring in Atlanta.",
+      "short_description": "Heirloom & Company will open as a neighborhood grocery store and cafe in East Atlanta Village at 462 Flat Shoals Avenue, SE, in the former East Atlanta Animal Clinic. The opening is expected next spring.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/6-upcoming-restaurants-we-uncovered-last-week-across-metro-atlanta-nov-30-dec-6/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Potbelly Sandwich Works",
+      "location": "2900 Peachtree Road, Atlanta, GA",
+      "event_type": "Opening",
+      "event_date": "next year",
+      "status": "The new location is expected to open next year.",
+      "short_description": "Potbelly Sandwich Works is adding a new location at 2900 Peachtree Road in Metro Atlanta. The restaurant is expected to open next year.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/6-upcoming-restaurants-we-uncovered-last-week-across-metro-atlanta-nov-30-dec-6/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Sydel’s Coffee",
+      "location": "Address not specified",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is soon to welcome a new coffee shop.",
+      "short_description": "Sydel’s Coffee plans to open a new coffee shop in the Woodstock Mill District. No specific address or opening date was provided.",
+      "article_link": "https://whatnow.com/atlanta/restaurants/6-upcoming-restaurants-we-uncovered-last-week-across-metro-atlanta-nov-30-dec-6/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Wonder",
+      "location": "3700 Plano Parkway, Suite 500, The Colony, TX 75056",
+      "event_type": "Opening",
+      "event_date": "spring 2027",
+      "status": "Construction on Wonder is expected to begin in the new year, with completion slated for spring 2027.",
+      "short_description": "Wonder, an eatery offering multiple restaurant concepts, will open at 3700 Plano Parkway, Suite 500 in The Colony, Texas. Construction is slated to begin in the new year with completion in spring 2027.",
+      "article_link": "https://whatnow.com/dallas/restaurants/wonder-plots-denton-county-debut-as-texas-expansion-continues/",
+      "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "Frank Pepe Pizzeria Napoletana",
+      "location": "7107 Democracy Blvd, Bethesda, MD 20817, United States",
+      "event_type": "Closing",
+      "event_date": "by the end of December",
+      "status": "will serve its final slice of pizza by the end of December.",
+      "short_description": "Frank Pepe Pizzeria Napoletana announced the permanent closure of its Bethesda location at 7107 Democracy Blvd. The restaurant will serve its final slice by the end of December.",
+      "article_link": "https://whatnow.com/washington-dc/restaurants/famous-pizza-chain-to-close-its-bethesda-outlet-after-the-holiday-season/",
       "published_date": "December 07, 2026"
     }
   ],

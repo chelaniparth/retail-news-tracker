@@ -1,7 +1,175 @@
 {
-  "last_updated": "2026-12-08 07:07 UTC",
+  "last_updated": "2026-12-09 05:41 UTC",
   "total": 84,
   "data": [
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/los-angeles/restaurants/leone-to-open-in-former-la-puglia-space/",
+      "title": "LEONE to Open in Former La Puglia Space",
+      "address": "1621 Wilshire Blvd, Santa Monica, CA 90403"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/chicago/restaurants/yogurt-beach-coming-back-to-western-suburbs-with-new-plainfield-shop/",
+      "title": "Yogurt Beach Coming Back to Western Suburbs with New Plainfield Shop",
+      "address": "24047 Lockport St, Plainfield, IL 60544"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/sacramento/restaurants/the-wet-cactus-cocktail-bar-moves-into-downtown-lodi/",
+      "title": "The Wet Cactus Cocktail Bar Moves Into Downtown Lodi",
+      "address": "21 N School St, Lodi, CA 95240, USA"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/las-vegas/restaurants/lago-bellagio-staple-on-to-a-new-chapter/",
+      "title": "Lago, Bellagio Staple, On to a New Chapter",
+      "address": "3600 S Las Vegas Blvd, Las Vegas, NV 89109"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/sacramento/restaurants/torched-is-opening-in-el-dorado-hills-town-center/",
+      "title": "Torched is Opening in El Dorado Hills Town Center",
+      "address": "2023 Vine St #201, El Dorado Hills, CA 95762, USA"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/detroit/restaurants/new-bar-regulars-to-serve-cocktails-in-midtown-next-year/",
+      "title": "New Bar ‘Regulars’ to Serve Cocktails in Midtown Next Year",
+      "address": "3139 Woodward Ave, Detroit, MI 48201"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/bootleggers-bringing-dining-and-live-music-to-corinth/",
+      "title": "Bootleggers Bringing Dining and Live Music to Corinth",
+      "address": "5900 S I-35E, Corinth, TX 76210"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/detroit/restaurants/nashmi-shawarma-concept-expanding-to-north-side-of-dearborn/",
+      "title": "Nashmi Shawarma Concept Expanding to North Side of Dearborn",
+      "address": "14246 W Warren Ave, Dearborn, MI 48126"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/jacksonville/restaurants/fat-tuesday-works-toward-reopening-its-two-storefront-jacksonville-venue/",
+      "title": "Fat Tuesday Works Toward Reopening Its Two-Storefront Jacksonville Venue",
+      "address": "1045 Park St, Jacksonville, FL 32204"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/suzu-naru-plans-intimate-japanese-eatery-in-east-village/",
+      "title": "Suzu Naru Plans Intimate Japanese Eatery in East Village",
+      "address": "21 Avenue B, New York, NY 10009"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/gorjana-plans-new-store-at-northpark-center-in-dallas/",
+      "title": "Gorjana Plans New Store At NorthPark Center In Dallas",
+      "address": "8687 N Central Expy Space 2256, Dallas, TX 75225"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/memphis/restaurants/one-seventeen-to-replace-belle-tavern/",
+      "title": "One Seventeen to Replace Belle Tavern",
+      "address": "117 Union Ave, Memphis, TN 38103"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/toronto/restaurants/burger-crew-prepares-to-open-in-toronto/",
+      "title": "Burger Crew Prepares To Open In Toronto",
+      "address": "382 College St, Toronto, ON M5T 1S7"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/houston/restaurants/columbian-country-club-the-sophisticated-dallas-cocktail-lounge-is-expanding-to-houston/",
+      "title": "Columbian Country Club, The Sophisticated Dallas Cocktail Lounge, is Expanding to Houston",
+      "address": "3302 Mercer St, Houston, TX 77046"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/dallas/restaurants/no-forks-plans-frisco-restaurant/",
+      "title": "No Forks Plans Frisco Restaurant",
+      "address": "5266 Independence Pkwy Ste 110, Frisco, TX 75035"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/orlando/restaurants/purple-pineapple-ice-cream-plans-deltona-location/",
+      "title": "Purple Pineapple Ice Cream Plans Deltona Location",
+      "address": "600 Courtland Blvd, Deltona, FL 32738"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/jacksonville/restaurants/party-n-play-plans-indoor-playground-and-pizza-venue-in-bunnell/",
+      "title": "Party N' Play Plans Indoor Playground and Pizza Venue in Bunnell",
+      "address": "3245 Steel Rail Dr, Bunnell, FL 32110"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/chicago/restaurants/blank-street-coffee-finds-new-space-in-downtown-evanston/",
+      "title": "Blank Street Coffee Finds New Space in Downtown Evanston",
+      "address": "1700 Sherman Ave, Evanston, IL 60201"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/east-village-set-to-get-seafood-boil-destination-in-former-gnocco-space/",
+      "title": "East Village Set to Get Seafood Boil Destination in Former Gnocco Space",
+      "address": "337 E 10th St., New York, NY 10009"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/news/restaurants/two-growing-restaurant-chains-are-entering-a-new-chapter-with-a-major-corporate-move/",
+      "title": "Two Growing Restaurant Chains Are Entering a New Chapter with a Major Corporate Move",
+      "address": ""
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/new-york/restaurants/frankies-espresso-bar-brings-old-school-italian-charm-to-east-village/",
+      "title": "Frankies Espresso Bar Brings Old-School Italian Charm to East Village",
+      "address": "111 E 7th St., New York, NY 10009"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/memphis/restaurants/a-familiar-downtown-memphis-bar-is-preparing-to-close-its-doors-after-10-years/",
+      "title": "A Familiar Downtown Memphis Bar Is Preparing to Close Its Doors After 10 Years",
+      "address": "117 Barboro Alley, Memphis, TN 38103"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/los-angeles/restaurants/a-michelin-recognized-chef-founded-sandwich-shop-is-coming-to-woodland-hills/",
+      "title": "A Michelin-Recognized Chef-Founded Sandwich Shop Is Coming to Woodland Hills",
+      "address": "6316 Topanga Canyon Blvd Ste 1180, Woodland Hills, CA 91367"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/houston/restaurants/popular-bbq-asian-fusion-restaurant-in-houston-to-close-its-heights-location/",
+      "title": "Popular BBQ-Asian Fusion Restaurant in Houston to Close Its Heights Location",
+      "address": "1848 Airline Dr Ste A, Houston, TX 77009"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/los-angeles/restaurants/a-japanese-curry-restaurant-with-a-nearly-38-year-history-is-closing-in-southern-california/",
+      "title": "A Japanese Curry Restaurant with a Nearly 38-Year History Is Closing in Southern California",
+      "address": "2901 Ocean Park Blvd #125, Santa Monica, CA 90405"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/miami/restaurants/happeas-mediterranean-grill-now-open-in-aventura/",
+      "title": "Happea's Mediterranean Grill Now Open In Aventura | What Now Miami",
+      "address": "2749 NE 193 St, Aventura, FL 33180"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/houston/restaurants/new-applebees-now-open-in-copperfield-grand-opening-celebration-dec-9/",
+      "title": "New Applebee’s Now Open in Copperfield; Grand Opening Celebration Dec. 9 | What Now Houston",
+      "address": "7250 Hwy 6 N, Houston, TX 77095"
+    },
+    {
+      "date": "December 08, 2026",
+      "url": "https://whatnow.com/austin/restaurants/after-7-years-in-downtown-austin-nova-hospitality-to-close-its-japanese-restaurant/",
+      "title": "After 7 Years In Downtown Austin, Nova Hospitality To Close Its Japanese Restaurant",
+      "address": "501 W 6th St #100, Austin, TX 78701, United States"
+    },
     {
       "date": "December 07, 2026",
       "url": "https://whatnow.com/las-vegas/restaurants/rika-arepa-express-near-strip-eatery-to-undergo-renovations/",
@@ -337,174 +505,6 @@
       "url": "https://whatnow.com/toronto/restaurants/paris-baguette-to-open-first-hamilton-location-at-meadowlands/",
       "title": "Paris Baguette to Open First Hamilton Location at Meadowlands",
       "address": "803 Golf Links Rd, Hamilton, ON L9K 1L5, Canada"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charlotte/restaurants/beignets-brew-bringing-fresh-coffee-goods-and-southern-charm-to-fort-mill/",
-      "title": "Beignets & Brew Bringing Fresh Coffee, Goods, and Southern Charm to Fort Mill",
-      "address": "360 Fort Mill Pkwy Suite 101, Fort Mill, SC 29715"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/phoenix/restaurants/arizona-pizza-company-files-plans-for-tucson-beer-garden/",
-      "title": "Arizona Pizza Company Files Plans for Tucson Beer Garden",
-      "address": "4999 N Sabino Canyon Rd, Tucson, AZ 85750"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/orlando/restaurants/buffet-city-concept-coming-to-altamonte-springs-shopping-center/",
-      "title": "Buffet City Concept Coming to Altamonte Springs Shopping Center",
-      "address": "945 W State Rd 436, Altamonte Springs, FL 32714"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/philadelphia/restaurants/florence-comes-to-south-jersey-with-new-italian-charcuterie-spot/",
-      "title": "Florence Comes to South Jersey With New Italian Charcuterie Spot",
-      "address": "19 Tanner St., Haddonfield, NJ 08033"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/washington-dc/restaurants/watershed-to-replace-miss-shirleys-cafe-in-bwi-airport/",
-      "title": "Watershed to Replace Miss Shirley’s Cafe in BWI Airport",
-      "address": "7050 Friendship Rd, Baltimore, MD 21240"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/nashville/restaurants/wawa-targets-2027-store-opening-for-pleasant-view/",
-      "title": "Wawa Targets 2027 Store Opening for Pleasant View",
-      "address": "6398 Highway 41A, Pleasant View, TN 37146"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/houston/restaurants/7spice-cajun-seafood-plans-four-more-houston-area-locations/",
-      "title": "7Spice Cajun Seafood Plans Four More Houston-Area Locations",
-      "address": "7459 Southwest Freeway, Suite 200, Houston, TX 77074"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/tampa/restaurants/fetch-dog-bar-to-unleash-the-fun-in-palm-harbor/",
-      "title": "Fetch Dog Bar to “Unleash the Fun” in Palm Harbor",
-      "address": "530 US-19 ALT, Palm Harbor, FL 34683"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/jacksonville/restaurants/parkers-kitchen-eyes-more-than-10-first-coast-locations-as-florida-expansion-gains-momentum/",
-      "title": "Parker’s Kitchen Eyes More Than 10 First Coast Locations as Florida Expansion Gains Momentum",
-      "address": ""
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/tampa/restaurants/naples-beach-cafe-opening-inside-the-ritz-carlton-residences-in-naples/",
-      "title": "Naples Beach Cafe Opening Inside the Ritz-Carlton Residences in Naples",
-      "address": "9000 Gulf Shore Dr, Naples, FL 34108"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/tampa/restaurants/nazs-halal-food-opening-in-brandon/",
-      "title": "Naz’s Halal Food Opening in Brandon",
-      "address": "2122 W Brandon Blvd, Brandon, FL 33511"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/phoenix/restaurants/wicked-roast-beef-to-bring-new-england-style-sandwiches-to-phoenix/",
-      "title": "Wicked Roast Beef to Bring New England-Style Sandwiches to Phoenix",
-      "address": ""
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/denver/restaurants/coopers-hawk-plans-new-restaurant-and-wine-tasting-room-in-westminster/",
-      "title": "Cooper's Hawk Plans New Restaurant and Wine Tasting Room in Westminster",
-      "address": "14697 Delaware St, Westminster, CO 80023"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/news/restaurants/a-popular-restaurant-chain-is-making-a-big-change-to-its-ordering-experience/",
-      "title": "A Popular Restaurant Chain Is Making a Big Change to Its Ordering Experience",
-      "address": ""
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/tin-tallow-expanding-to-bluffton-in-the-new-year/",
-      "title": "Tin & Tallow Expanding to Bluffton in the New Year",
-      "address": "68 Bluffton Rd, Bluffton, SC 29910"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/denver/restaurants/gaia-masala-burger-plans-new-denver-location-on-tennyson-street/",
-      "title": "Gaia Masala & Burger Plans New Denver Location on Tennyson Street",
-      "address": "4279 Tennyson St, Denver, CO 80212"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/san-diego/restaurants/the-mini-donut-company-coming-soon-to-the-headquarters/",
-      "title": "The Mini Donut Company Coming Soon to The Headquarters",
-      "address": "789 W Harbor Dr, San Diego, CA 92101, United States"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/florida-born-gluten-free-restaurant-the-salted-fry-coming-to-myrtle-beach/",
-      "title": "Florida-Born Gluten Free Restaurant The Salted Fry Coming to Myrtle Beach",
-      "address": ""
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/atlanta/restaurants/a-new-steakhouse-is-set-to-open-inside-atlantas-epicurean-hotel/",
-      "title": "A New Steakhouse Is Set to Open Inside Atlanta’s Epicurean Hotel",
-      "address": "1117 W Peachtree St NW, Atlanta, GA 30309"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/detroit/restaurants/briks-deli-expanding-with-new-location-on-west-side-of-detroit/",
-      "title": "Brik's Deli Expanding with New Location on West Side of Detroit",
-      "address": "14040 Greenfield Rd, Detroit, MI 48227"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/chapins-higher-ground-char-house-reopening-as-common-ground-southern-american-kitchen/",
-      "title": "Chapin’s Higher Ground Char House Reopening as Common Ground Southern American Kitchen",
-      "address": "211 Chapin Rd, Chapin, SC 29036"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/washington-dc/restaurants/ocean-crab-headed-to-springfield/",
-      "title": "Ocean Crab Headed to Springfield",
-      "address": "6751 Frontier Dr, Springfield, VA 22150"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/austin/restaurants/ozzys-playground-to-open-at-commons-at-star-ranch/",
-      "title": "Ozzy’s Playground to Open at Commons at Star Ranch",
-      "address": "1101 Muirfield Bend Dr #160, Hutto, TX 78634"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/dinos-house-of-pancakes-replacing-famous-toastery-in-carolina-forest/",
-      "title": "Dino’s House of Pancakes Replacing Famous Toastery in Carolina Forest",
-      "address": "2005 Oakheart Rd, Myrtle Beach, SC 29579"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/san-francisco/restaurants/an-oakland-favorite-wine-and-dine-restaurant-to-close-its-grand-avenue-location/",
-      "title": "An Oakland Favorite Wine-and-Dine Restaurant to Close Its Grand Avenue Location",
-      "address": "3308 Grand Ave, Oakland, CA 94610"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/dallas/restaurants/dallas-coffee-scene-gets-european-inspired-addition-with-new-espresso-bar/",
-      "title": "Dallas Coffee Scene Gets European-Inspired Addition With New Espresso Bar",
-      "address": "4848 Lemmon Ave., Dallas, TX 75219"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/charleston/restaurants/as-on-site-expansion-appears-not-to-pan-out-acme-lowcountry-kitchen-looks-to-relocate/",
-      "title": "As On-Site Expansion Appears Not to Pan Out, Acme Lowcountry Kitchen Looks to Relocate",
-      "address": "31 J C Long Blvd, Isle of Palms, SC 29451"
-    },
-    {
-      "date": "December 04, 2026",
-      "url": "https://whatnow.com/los-angeles/restaurants/a-brazilian-gelato-brand-has-opened-a-new-shop-at-this-california-shopping-center/",
-      "title": "Authentic Italian Gelato Brand Has Opened a New Shop at This California Shopping Center",
-      "address": "258 Los Cerritos Center Ste A58, Cerritos, CA 90703"
     }
   ]
 }
