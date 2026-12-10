@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -28970,6 +28970,56 @@
       "short_description": "Frank Pepe Pizzeria Napoletana announced the permanent closure of its Bethesda location at 7107 Democracy Blvd. The restaurant will serve its final slice by the end of December.",
       "article_link": "https://whatnow.com/washington-dc/restaurants/famous-pizza-chain-to-close-its-bethesda-outlet-after-the-holiday-season/",
       "published_date": "December 07, 2026"
+    },
+    {
+      "store_name": "LEONE",
+      "location": "1621 Wilshire Blvd, Santa Monica, CA 90403",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "set to open",
+      "short_description": "LEONE, a new restaurant blending French bistro and Italian trattoria concepts, will occupy the former La Puglia space at 1621 Wilshire Boulevard in Santa Monica. Chef Joe Garcia is making light updates to the existing dining room and kitchen as the project moves forward.",
+      "article_link": "https://whatnow.com/los-angeles/restaurants/leone-to-open-in-former-la-puglia-space/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Yogurt Beach",
+      "location": "24047 Lockport St, Plainfield, IL 60544",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "estimated opening date is still being determined",
+      "short_description": "Yogurt Beach is returning to the western suburbs with a new shop at 24047 Lockport Street in Plainfield, taking over the former Satin Bridal location. The owners have not yet set an opening date, but anticipate reopening after the previous shop closed earlier this year.",
+      "article_link": "https://whatnow.com/chicago/restaurants/yogurt-beach-coming-back-to-western-suburbs-with-new-plainfield-shop/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "The Wet Cactus",
+      "location": "21 N School St, Lodi, CA 95240, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is preparing to open",
+      "short_description": "The Wet Cactus, a new cocktail bar, is preparing to open at 21 N. School St. in downtown Lodi, replacing the former Cellardoor wine tasting room. The venue has cleared city approvals and is awaiting state licensing, with plans for a winter or early‑next‑year opening.",
+      "article_link": "https://whatnow.com/sacramento/restaurants/the-wet-cactus-cocktail-bar-moves-into-downtown-lodi/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Lago (by David Nayfeld)",
+      "location": "3600 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "event_type": "Remodel",
+      "event_date": "2027",
+      "status": "is set to be reimagined",
+      "short_description": "Lago, the upscale Italian restaurant inside the Bellagio, will be reimagined as Lago by David Nayfeld with a 2027 debut. Chef David Nayfeld and Back Home Hospitality are taking over the space at 3600 S Las Vegas Blvd, aiming to refresh the menu and concept.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/lago-bellagio-staple-on-a-new-chapter/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Torched",
+      "location": "2023 Vine St #201, El Dorado Hills, CA 95762, USA",
+      "event_type": "Opening",
+      "event_date": "Not specified",
+      "status": "is moving into",
+      "short_description": "Torched will move into the former Pete’s Restaurant & Brewhouse space at 2023 Vine St., Suite 201 in the El Dorado Hills Town Center. The new tenant inherits a well‑known spot after the brewpub closed in early January.",
+      "article_link": "https://whatnow.com/sacramento/restaurants/torched-is-opening-in-el-dorado-hills-town-center/",
+      "published_date": "December 08, 2026"
     }
   ],
   "non_working": [
