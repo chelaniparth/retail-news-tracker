@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "data": [
     {
       "store_name": "Bake n’ Soda",
@@ -29019,6 +29019,16 @@
       "status": "is moving into",
       "short_description": "Torched will move into the former Pete’s Restaurant & Brewhouse space at 2023 Vine St., Suite 201 in the El Dorado Hills Town Center. The new tenant inherits a well‑known spot after the brewpub closed in early January.",
       "article_link": "https://whatnow.com/sacramento/restaurants/torched-is-opening-in-el-dorado-hills-town-center/",
+      "published_date": "December 08, 2026"
+    },
+    {
+      "store_name": "Lago (to become Lago by David Nayfeld)",
+      "location": "3600 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "event_type": "Remodel",
+      "event_date": "2027",
+      "status": "anticipated to debut",
+      "short_description": "Lago, the upscale Italian restaurant at the Bellagio, is being reimagined by chef David Nayfeld with a planned 2027 debut. The article notes the restaurant’s history, recent chef retirement, and that details are still developing.",
+      "article_link": "https://whatnow.com/las-vegas/restaurants/lago-bellagio-staple-on-to-a-new-chapter/",
       "published_date": "December 08, 2026"
     }
   ],
