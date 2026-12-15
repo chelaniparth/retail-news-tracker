@@ -1,7 +1,6 @@
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| Kinara | 11 Brunswick St, Wilmington, NC 28401 | Opening | Not specified | planned for | Kinara, a fine‑dining North Indian restaurant, is slated for downtown Wilmington at 11 Brunswick St. Owner TJ Singh expects a four‑to‑five‑month buildout with an opening around the end of April. The 3,500‑sq‑ft space will seat about 100 guests and include a private dining room. | https://www.businessdebut.com/kinara-a-fine-dining-indian-restaurant-is-opening-in-wilmington/ | 2026-12-11 |
-| Palmetto Kitchen | 2013 Harden St, Columbia, SC 29204 | Opening | Not specified | coming soon | Palmetto Kitchen, a family‑owned New York‑style restaurant, will open at 2013 Harden St in Columbia. Owner Tony Muthana says the space is nearly finished and the restaurant plans to debut in the coming weeks. The menu will feature pan pizza, steak subs, burgers and more, with counter service and online ordering at launch. | https://www.businessdebut.com/palmetto-kitchen-opening-along-columbias-harden-st/ | 2026-12-11 |
+| Brooklyn Pizza & Pasta | 4980 N Wickham Road, Melbourne, FL 32944 | Opening | March 31 | planning to open | Brooklyn Pizza & Pasta, a Viera‑based Italian restaurant, announced plans to open a new Melbourne location that will seat about 120 guests and include a bar. The opening is targeted for March 31, with hiring and training beginning in February. | https://www.businessdebut.com/brooklyn-pizza-pasta-opening-a-location-in-melbourne/ | 2026-12-14 |
 
 Non-working or unusable articles List:
 • None
