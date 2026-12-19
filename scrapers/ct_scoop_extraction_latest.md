@@ -2,13 +2,15 @@
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-hartford-county-posts/southington-scoop-pika-foods-opens-new-dominicanlatinamerican-restaurant-inside-factory-square | 2026-12-17 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-fairfield-county-posts/norwalk-scoop-sallys-apizza-sets-opening-date-for-long-awaited-norwalk-location | 2026-12-17 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-fairfield-county-posts/shelton-scoop-the-chili-shack-opens-in-shelton | 2026-12-17 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-hartford-county-posts/multi-town-scoop-fresh-monkee-closing-locations-in-wethersfield-berlin-and-southington | 2026-12-18 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-hartford-county-posts/newington-scoop-foot-prints-set-to-return-to-newington-at-meadow-commons | 2026-12-18 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-hartford-county-posts/enfield-scoop-rise-n-shine-donut-opening-on-monday-in-enfield | 2026-12-18 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-new-haven-county-posts/meriden-scoop-new-plant-store-talk-dirt-to-me-opens-in-meriden | 2026-12-18 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 1 — No business details provided
-- Article 2 — No business details provided
-- Article 3 — No business details provided
+- Article 1 — Reason: no business details provided
+- Article 2 — Reason: no business details provided
+- Article 3 — Reason: no business details provided
+- Article 4 — Reason: no business details provided
