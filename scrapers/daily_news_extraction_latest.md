@@ -1,250 +1,223 @@
-**Extracted Data**
-
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2pveFRFSUhRRTJ2Z0FRRVp3S1NFcHRfbzVPWGc4TTFrbDhzWEF1YS11dEF6S3EwTjdwUV8tbldDOG1GZVpFQTU3NVlraUZXaVpmRUZOVUFKbXgyaTZOX3dUbWZfME9DbEI3NHBXZ0R5c2VvWWI1ZFA5VFZBNGhQUUstb1BEY0dldE1CUnNXTlBoajVPQzQ5a1FRTi1JM216ajhZa1lHMFppeW8?oc=5 | 2026-12-25 04:30:20 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXRnRHZzellzV0NCQjlESDRpWEpfbnpfQ1otQy1NNG5BWUlGNnJ1Xy1JYW41SnR5cUdFTl9VdzF6UFZRU29hRUdhODlnX3RvLTRTY2EtMm5mREdlZk5FalpmUi1kY2dxVE1NcUZsekdCVm9XWlBoYko2OU9sR2s1Vkpjeko4azgxa3cyYzdMNTI3amVLbzZ2NWhaYkVxWjF0Ty0zcG9ETUNJRzNzMjBtUGZuWEQyQTFGczc3WlkzTlFLLTdOT1FXTktxWnZzRnU2TjYzV2ZCOElodw?oc=5 | 2026-12-26 01:33:05 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnFPWm5KOEdUOF9lNnFyRTlpYmc1M3FmdG5STW0wTUdYOWNiMXphaEJlMlVDbDFweFIyS1RsdC1WY21TT3pfVFpnMzFjckJTOVY4ZVRsZ25keUlFbTRQRXVaRXpHdmVuaGtJVDF4ZURKQXphTGo3dGhFMjA0Rlh1QTRpcFRMcjBrY0V5Ql85WjQ5eVlkYlZKWl95RFhvWWVmM013Y2VVUHRYeDMwVXNpbDNEQWRUejdLeHR1QWJuTQ?oc=5 | 2026-12-25 14:17:37 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMidEFVX3lxTE8yU2RTcXJ6Vk5BMjE5dHpQYXFoX09VNkZQUHBOcGtaZzdHNUhjRlItLUlCZkdmY3pwdy1ZM0ZXREpEMTdVd0dLUUZpcUdBMDE2dkVqLWZkSUlwRkdrWEpZd0dCRjFwNFctY0wyRlpfLTJaenNq?oc=5 | 2026-12-25 13:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUY2V2ZqaEpMeHlIRElYeWEzVVlaYnBWd2R4VGZwUTRVVF9pbEpPQ0xCQklBVVprcXJjN293dFRIemJ0anNZOFNvLXZuQlkxcGw0d3A2Z192a0ZHRURPNmJYUXJ0a1FEVGVkUThKajFKRktrNEo2YVV5UVVsVzVlWWlORS1LbVFMeUlHRUJjV3NOdw?oc=5 | 2026-12-25 04:14:01 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 1 — Reason: text missing / could not fetch article content  
-- Article 2 — Reason: text missing / could not fetch article content  
-- Article 3 — Reason: text missing / could not fetch article content  
-- Article 4 — Reason: text missing / could not fetch article content  
-- Article 5 — Reason: text missing / could not fetch article content  
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2htM0dEZ1NVVFM0Q0Y4U3hDMFZQUjdwYm01bmpDZkM1UWlvdDl3RWlVTHBBTmhoZDBDTE9mNlRqbWFZNzJwRjNFckV4cHZnRWwyeXFnVmJ6MFlfR2FHanVCQ0ZQX2ExX3plQktHaXFWQmp5YWZzRXRucm02WlRjaHU0U0NPMk1uY3paQ0s1VDdnVUNRNTFmMw?oc=5 | 2026-12-24 22:08:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHdYMHRyUE82MHF1cGt4cEJSckFxbGdIcjBFTXpfb0h3YkpzMXBvNDZycFZmZDVhMDVtYk5BclU1cDVpdWJVNDdYYVdPRXUxWnRGZGkxSlpkZ1Z1QlZYMTl2N0k2RG1jenpWSS1UV0ZjYWJTQkFNdDVUV2VfR2N4TEtOS0FoXzhlRE9zT1dPY01zVXE4Y0k2T2RaSUFUTGgt?oc=5 | 2026-12-24 19:07:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEExRTF5SWhWbEJ3dmFOT3h2b29BcTV0VjBsUXFHSlI3OW9uSE9aWFhvTk9tVkpQODhQQi00Vl8tVVVhVnlsaGR2UGJxV2Z1WXlqVjEtV2huTF9JMkJPTW9tX1BmbkVKSDNHQ19KZFdfZEo5bm50YjFfTTUxN0cwY20xOUVQcVVuc3NZVUx4eThWXzJHOUVlMGhyU2g4ai1xS01MWXRXOHFxamRMTXp6c0lEblpJVlRnVVY3Q0Q4dVI1VXlnWXV3dlhpd1VUNEJCTlZ2eXJrRHVicXlfUG5KUQ?oc=5 | 2026-12-24 09:24:27 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlpXN1JMUlNXUnAzNmlQQk5JNEJTZGRBVE9jbV9UcXQ0dTNFRlhweWJJUWJqVnBuRmpORWc2SnAtVG9PdlNmazRjT19HUmlaSEVhVWNjNXRpNnVaTlRQSXhNdDc4emJVR01hZklkRkZSRzNrWllzV3kwei1vdFFRUk1lMjNKekFieVl3UTBibVRlemZFRllocW9QTXBweUtTU1AtNFZHLUlCVFRJMHhlbkd1RlBFaVZBelZqNHRCaFFmU2pYTF9GWlR3Y3JlX1U?oc=5 | 2026-12-24 04:23:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzZiQXRyMUFWLU45dVlxYTZTYUhSSTRNNGtYV194LWpvYXBRV2gzbHY2STJVUGgtck5RMlFlQXZWRHNxNzVtZUw1RTc2cFBGTXFuQnFIMk9EWkJOdm5XMDVnWWR6N21HTGpvb2xsU2o2X25fQjBEYXhIdGp0VkFkNnI2ZlhyOU41aExCNVU0SlFWdVQydGpWSlNNckFDSE5xZWhCbHF6QkFhaW9QSndFckRjM2hOYzRmOXRpUHQtM2w?oc=5 | 2026-12-26 02:11:41 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 6 — 503 Server Error: Service Unavailable (could not fetch article)
-- Article 7 — 503 Server Error: Service Unavailable (could not fetch article)
-- Article 8 — 503 Server Error: Service Unavailable (could not fetch article)
-- Article 9 — 503 Server Error: Service Unavailable (could not fetch article)
-- Article 10 — 503 Server Error: Service Unavailable (could not fetch article)
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjN5SjRXU2pJRjdza1ItdXdsSmxkdXFDLXpKbzlKUzZwczFXQ3NJam5YZlhRaWtydVlMLTJyTGN1OFFOTTloMUxiOU95aUR6MlB3dHhUcnhSZkRnVG1UTlBhUHZjTVVMY2drTWZaQXloT29EUllwX0pUTTBVVHh5X1ZlRzM4My1XMllsZVNlZ182ZFU3MUU0emY5QlpvXzhsc0tSeHpFUkxpcGEtZEV1VG1mcll2eUt2bWtEekRiX0Rzd3I4bGppakNMWEJscXJ2bnR3U3Bwc2liWHF0dU1PSEZSZGt2dnRRTWc?oc=5 | 2026-12-25 23:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQjlWQXQ1cGF3Y0E4a1FLc1BiYVE5M3lzQ05KTmkzYjdTWVltVHd6RF9jODR0R2lFb01CUURPUmRnc25ENlN0azhGRHdQcVp3Ulo5bmQtcXhCeGhxUEdCMUdtRDVCT1RNNkZ0WTA3SjFtSWQ5X1hDTmxKMFhnSFNPYTNmLUhKN19zSDJJSTVBQW41U0xJSVZsNmhqMS00OFU4UnNLTXkyNW80eVhDSU9UT0RSbVQ3eUZ1MU5vdmlRY2dpXzV0bEtpLW1DTllsWFNUemtFU1lYTFU?oc=5 | 2026-12-25 22:58:41 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmpQbUFjQUZYakRvd0sxV0p5MTA2MklnUDZMRmIzUUVtXzlKV1ZyOXY2WWQxSERDQmNyNHZERVpUemlweExUalZHZF80QS03RjA0RWxDUDkzcWtwTFpWMTFrbjdlcmxoaEIzbDB6dG1XRTNwZ1lxaktXYnlTLWxZRG95U3FDODVBcGtEbHRaWUZzSG90dHE1VHlpQXR0ZUc2cE55b1Axbzg?oc=5 | 2026-12-25 19:46:51 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0hNbVFpbzZFNGRSVjduSGhxZ2NVRlg4MXhHQ0h2d0RxMzJ0bzN5TlFnNVlJRWxXYzllOHp3Y3l4QS0xLXhObnhfTlhkVk45QU8yRkZ0elc4LUlTck9mZ25XZXRUd3RtYV9jY3Zab2pLdmg4T211OWpoQmtLelpZTGtsMTBpN3ZtZ3g2ZTBteVJ2OVowdzl2ckxRWkJaaDFDOXNVS1BPUW1EQWpQMXFHUDFjWFoyZ2dvVm5SZQ?oc=5 | 2026-12-25 15:56:42 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHdTWDdOc21zS1NNbTBlWUZTOFZXb3pOaGtfeHZPMkdwbHlHOV9nVzRMMzFncG5vVWJsNVZoSkRmdXlRcGpVN0ZHTUVjUndxYV9Pa0pPcXhvM08wX1pidDV0QTRWdU5KcjNoUjJoeTJNYWVGa055b0FLc1dtRXV6ZkxMQ3NRdE5YV3pzNE9fRXVpTExhRFRudXVTYk5faUVx?oc=5 | 2026-12-25 15:41:10 |
-
----
-
-**Non-working or unusable articles List:**
-- Article 11 — Reason: 503 Server Error (Service Unavailable)
-- Article 12 — Reason: 503 Server Error (Service Unavailable)
-- Article 13 — Reason: 503 Server Error (Service Unavailable)
-- Article 14 — Reason: 503 Server Error (Service Unavailable)
-- Article 15 — Reason: 503 Server Error (Service Unavailable)
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMidkFVX3lxTE44ZUc2cllWVDZWZXE5X2ZRZkJrd21NdmRVN1JLZkR5d043WXZfdEdUQVBGSXQ4V2s3eFB1bjk0VE9Cc3FUQWpfcXRSWW45TUx2YlRraHZiQkpFMEVwSWp5d2c2c0FTclN1ZTI1WUJqeUc0X0REOUE?oc=5 | 2026-12-25 15:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifEFVX3lxTE1IR2hkS3B3alN4YnpNZUJTUnl2TUE4REN4VXpFemtVOV9VNDdkN09FWHMwV2hPRkZCWWJQTUE0NXdkNm43RFNrTGVROS1DOEZtcFBIcGoxM2ZIMHRjcDRBdGcxUy1TbG93ajF4MXR1bm9WU1duUTBQZXlBRFI?oc=5 | 2026-12-25 13:00:28 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUNvcFBfc2t6OFVsYkV6b2RDQmZ3UDNWSVFuLUNqUHppQ0p2eUtqcXpMaUdIalh5VU9FMDQ4b3Q3M1FBaTg0V3ItME5rZU96Sm1pcnpFV2Z3S3lHYm9pMjc1VTZMMU8xVnZWNjJtZ3JaRFVMdVd0MmRuYThRb3l6Q2JRRi1pUzBHLWFDa3UtTmJKbFBUa29tZFhtX1g4OVNZZ05QSg?oc=5 | 2026-12-25 10:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifkFVX3lxTE1wY3pUZWtyTkhqS1hjeFlxeUYtczgzQkZjQjJTbHZvdURVOGJpTkJBUFhLblAwZ2VPODc1QlFacGJUdThTTzJLQlZCNkZfU0pTZnlVS0RVZncwbTRvYUNsNUtBQURxaThiOTc4cEozTlRxVEhEZGhqYWFCNzF2QdIBfkFVX3lxTE12RE4yV2hCNWU4Y1dTTG03Z3ZXSWduN3pMWklsbDdSUm1EWkgwOXVoN3lUZlA3bFhPV2hITy02Qm9WTjMtZ3RlZmJfa2hQaW1Mdk1BSzl1d2xvNmRCenhZd2RnRnRNUjhVWHpfS01Ba2FkSWpEaktpNTFBMGJlQQ?oc=5 | 2026-12-25 10:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlFERVdSa3JsMF9fRW9wbGxXcTlkNTdOay1KaFFHQlMtT21hU3JlOFRtNElCYW1MNDhkVTVQX1NyWkhCSHloNllvUnhGOUJOUVQzanhpWlFVc1ByRkN1dmN4QU1uenhtME5OOXNadHZGWlRoZHFsMDlrZFZMZ1otZFN1Y2JqbzFjSXEzcGNLa1RxU2dZM2Z3?oc=5 | 2026-12-25 08:06:29 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUF3LTFrUTZDYmg5ekhoNWpHLWcxSGkxdWxjbWszUlhGdVlXejFkNmpzNkJQcTJuTTFiNzBXbm5zSkZyeXR4dnlEemVtU1c5NmdLUVoyU2xrZEF3YmhhQmZXTGZPbEFUanY3akEyRUdQb05zSlZRcHRzdzloWFVORWpTRVlkZXNfNHRYWmliTVkyb25YRG0xeF9xNDlpaUNjaU42Nk1ZYzh5TDhmM3J4cnJIVUd3UTNrUkpNQXVvamYwZEhmWFZFSnlwdUM2YW42MUU5cDlDU3AyM1E4?oc=5 | 2026-12-26 22:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiggJBVV95cUxPcWZmVjhxaVpPQ1U0cFg1LW5laXRLZmNOSDF1ZXNLcmNZdzNvY2phVmJqRU5GZWtFTWZ5N3ctUFgzVGVFX2d0ZHlvYzA4V05ydzRmR0R6aGRTOGtPUTNXUl9kbDdoVXlVWlhSNUk2ak41VnkxZ0oxM0VTVXJvSTRvVTF5bUJTTTdVanVjbkJIWFl6dWtKYThxMDVpMmxvemRWZXJQM1JCcm4xX1Rwb1JpMFBPVV8wbDFCRDRWNlRXcTljMWNhZGN0SnkwX20xd2g2VU5XWkNCNzhidVRXOUxlWXZtR0xZWWZnMENJTG53RDdZOFl4SVd4SDgyMzRjTmtDVFE?oc=5 | 2026-12-26 16:56:20 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVERpZ3RPZ18tYk1VbURxM0tNNUdQRS02aWxCSzdTWGxuU0lQbWY0VklJSGFFMDd3RG40VGo4aTdWOGZKbS1tRXFZekhRaDY5ZE5uTG82LTg1MEJZZHVMaVNfTDk5ZXp2czFEaWhIby0wNzBGTmVHbWVoaFlTY0N4bXpvbWlXeE0tb2EwUm90SDhYNkVHRFdTT0UyQlppZGd0N2VfaldTQmlIZFMtRzMySEJUdkpGVUFVM1l0NmdUUUNCU052WnRjbFdkSjJtcEdfY2lMSGYxWDNTeUk0T0w1cg?oc=5 | 2026-12-26 10:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMioAFBVV95cUxQNm9jRDBDZ2NCUXV1OW1hVVpOMmxKN2xmdEktYkZRdGRCTlpLWDNITEtyc0FmSThOcUF2cnN3by1SSk11RVdyYUtRMU9rRHpvaWRvc0tEb0JqWjMyRFdvX0JiWk92WGZBbGFia0xib0x2RENkMEdaa3hjZmo5M2NCSnhTc2wxWVNTMWNrNVR0QXBRVXhPeEpRQTZfSGFSMWxh?oc=5 | 2026-12-26 22:31:23 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWgwa2pza056Mi10a25ST3NYZmVYb2RycXhvb1JBa0dENV85RC1yMzc1UDctR3VkZ3RsT0tBZmZYYUExLTB1a1FReDBpWVdnd0phMnhueXNNc1U4cktRVnpoanNxYjk3NEF4XzVPQlZCdXctYlJlNVpjUDU4ZlFrWkM5WHpHQQ?oc=5 | 2026-12-26 16:36:12 |
 
 Non-working or unusable articles List:
-• Article 16 — Reason: text missing / fetch error  
-• Article 17 — Reason: text missing / fetch error  
-• Article 18 — Reason: text missing / fetch error  
-• Article 19 — Reason: text missing / fetch error  
-• Article 20 — Reason: text missing / fetch error  
+• Article 1 — Reason: text missing (503 fetch error)  
+• Article 2 — Reason: text missing (503 fetch error)  
+• Article 3 — Reason: text missing (503 fetch error)  
+• Article 4 — Reason: text missing (503 fetch error)  
+• Article 5 — Reason: text missing (503 fetch error)
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMlFKbzZYV01fazZaTU0tSkNLbEFWSkpLZmE3Mk1uLU5qQWozak5nT0tqT0tJMUVWWUlQd19hdUIwcVFaeEhxXzl0ckZEZG1scTlCSkg2OHpaM21RYnhRVFNSNE9wWFAwTWcycVJOd0p0NGJIWTZyeThIdUJXeEk2U2wxRGJqbnB3NElmQmhESlpGa21TeGJqTUhpcUR5ZUdEZW0wZl9vUUpkOVBULVJZcXI2c2xHVWYzeGpZV3dvNm9nSkM0QktlTVZlSjJXQkptNnJRTjJBQjRITUk3X2I0UDR2RklUX0w4QUJ2X3B3?oc=5 | 2026-12-25 08:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcW4zaXpYUUw3Q183d0ExNFRYcHM0aHVweUdILW5VUDdnVnR6UENjVlJkZ29VSUZzdy1pdFRGOEZNXzVYbDZyTDU3Yzl3M2tkR0Uxcldjb2luUGpiR09VcFB6aW9Nc1VtVFRKSXo1ZnZUUmUxWW95LW5UNnhzQnd2NDhybkZRd1BWQjR1bF91WHYxQXFaUnFtUl9YNUpVaXNmTVpUWWVBckJVekgydDN4OGw1Zi1HYzlOeDFkd0NENG1TdUJoRWlleEpOeEpMYjM0YmNfUG13S1pXMkxFWHhz?oc=5 | 2026-12-25 06:40:34 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnJtOTd5Wi00cHEtcktWVWJURUlzVml1OWx1MWxLOHVQZ21TczVLckpCU0xRaThJNWpab0JXY1hXVmtjRWRaUUZ6Ym9fNUhSSDlDUDVWcWdtTWkwMXRGaWt3aGh0bmpEXy1rclYtM1QzRVhqanBCSWVfYnAwWFdHRzZoSExDLTNmNERvOE9IV0Fia0NUNUU1LUduVFRtUXJOc0RUdEJkUnJvemw0V3NVdzlaTEx2NjQ?oc=5 | 2026-12-25 06:18:36 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2lTaWJYRzcySnEtQ3FZMWFESzFUaWNxcEIwMEFlVk1Sbm5SRWVRWEJKWWVOcFBScWtiWWQ4aGk0Qnc3WVZ1Xy03cEd2TmU5a21xMmNmaGtCcjlaMmtTQmpyLTRTNkloTlpSWFFzUmtabEtYdW5oczVOVUZtdTQ1N1dRWEktNG5tdEIwZXlRZHVLWXVpQkRv?oc=5 | 2026-12-24 23:47:24 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTVFZ0VaSlBNNXNEUjNNeHJyWUJMVDBBeWpsWjRyZUNlVllQUU5IOTQtdkMyd1ladWdZamRDU21GOGtBTDBjbkppa3JsU2VzOFZKSHY2blZ3Y3l1Q2lrQVl3enJoaVktaWtGZE1HY1A3b2g4SThENXkyRmxvV0xGVXpIaGJwcExod3JqSkp2elpnblNlWl9XUU1sWEU1VlFsdElYQ2t3TEZQSXhLY2NhRw?oc=5 | 2026-12-24 22:45:22 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihAFBVV95cUxOR29HaHhQUngwZEY5OWhYdHpRUVFyNmpLbWFGUGtjOFdWMlRVUm81ZEp4d2hjSF9tNFYxa2lGY3IzQVVEWkw3QlVFS21GVnhjc2tzYnN5Y3VYWWxwX0w2N0p0Q25Celg4ZFdQejZDaGxHdXI0MHo5aVRuU1hqN1NPam9EMXg?oc=5 | 2026-12-26 06:37:47 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitwFBVV95cUxQTndUcDFzRWdRTTFzU01WUnZPSFVoSjM4OV9CbExNZkpYMDUzQjdoQkZ2S0F0WjRGdGEyOUdQOUhBZGlVOHJzQ0I1NWVLQ2dMci1iMXdaWFR1NmI3R0hQUFh0Wkl0cXFQLXJYYXBPbUxxb0ZqNGJrRHFfTllXWEdKcmhYSmNvYTkxU3VMTXRwVGNEWU9GellFdlZUb0lXU3k0Mmd5cEF6ejFOZFdKRW1fb0lLQldnMUk?oc=5 | 2026-12-26 06:27:07 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMixgFBVV95cUxPMk1ibVU5VXlZUzhVaG9Mc3E5ZWlNQTJtSE5DQXNQYmVUSkdQTW83LTY2Y1R0ZHVJUGFzOHNoYVlzM18xR2ZXUGI0SXpiTFhTeGhUOHVOSXZxd0VfelhhWFFfVnVTaUVjangyQ3djcXNYOThNeDk0LU5udzU0T1VBUFlUTTdJRXBfTVBNM1pTcENYNnZqWmc2dFkyanBTUGFYRHRHMVlLUzhlbE9VTUZEbHNjNlIzQUpzS0xXZl9DWEF0RUhEaWc?oc=5 | 2026-12-26 21:01:04 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HbC1DOGdMQmFjX0Z1cTJTVWJjcnlzVFd6R0lUalJYS08xYzM5d2tkVW9fUHhRMF95dHJLS0poR3NvS25xQTJkVlF1YmozYzNoa0lzYWxOUVNoOTJwSTd6dU4tTmotaXky?oc=5 | 2026-12-26 20:45:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxQajMwakZXWTVlOVlNUnZjXzluSlcxSnFsUEJQQVlERDAyT0ZwTXZwQzQzOGhhTlZmNTN0YllNRjAwRS1SY2NvV3BsTDZERVk2QmQ1TGZVbWxRYU5haXh3WHV3Mmp4YnQxWkZpTHpIMHpQLVZUS1F2T3N2dnphZ2M0QU9OYXFzaG5wWXBqRXk1WkdielBxNFdn?oc=5 | 2026-12-26 19:22:56 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 21 — Reason: Could not fetch article (429 Client Error)
-- Article 22 — Reason: Could not fetch article (503 Server Error)
-- Article 23 — Reason: Could not fetch article (503 Server Error)
-- Article 24 — Reason: Could not fetch article (503 Server Error)
-- Article 25 — Reason: Could not fetch article (503 Server Error)
+- Article 6 — Could not fetch article: 503 Server Error: Service Unavailable
+- Article 7 — Could not fetch article: 503 Server Error: Service Unavailable
+- Article 8 — Could not fetch article: 503 Server Error: Service Unavailable
+- Article 9 — Could not fetch article: 503 Server Error: Service Unavailable
+- Article 10 — Could not fetch article: 503 Server Error: Service Unavailable
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFlKa0hidWoyVEFHSk1DcmRSZ2NXSG5fV3h4cXR1T05IaVgzeVlkV19MbGc3VTl3LUV0QXZmM3M0Qi1PNkNqVmVETFBQbDg1ejBRYzFwNUlDZnNxeUtvZGtMSFJLdWtzMnpUVUdjdUVlcDBCODRkYVA3MzhWc0RBbkV6Z1Jpa2MtSy04SnJiTTlyME5ia2kwYmJaQXpCWVNiZksyeUpmaXFzdjdiZ00yamRwOUdXWU9sbWxuVjhCMVdKdDlxZzFodGUxSW5YcHVBUWY3QQ?oc=5 | 2026-12-24 20:56:44 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkRqbzNfRF9TWHpZS25ncUdVMFNmUGhMNGtud2V4MXNGanNzSUNGY2ljQ1ZlMHBGUkdqSnNEVk8xTlNBMUtxa3RvQnNEUFVMMUZral9LQVNiRWc4TDZ4N0RJcGlvVGxERlJ2dGtPdlVoYTVZeDJubWtTdi1nSXEwRndrb2EtSnJnT1ROTlkxOGlDTVBGY1A2azdvMVFxVmFQZ2hTX2NESlo?oc=5 | 2026-12-24 20:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2pobHBPR2ZDSXZVZkY5Q1JlNVhtT2dOQ0ZVb3drZGJIbnc3cUo5Mk5QQ0RBeDVfaWpHdVdEQ25CQ3NzTDdyNnlpV01DRFNFMXRldFdyaGVQb0kwNVkzdXdrSUpPaDFEVmZ3Wm9CbHVHTzI1UVRNTldLVGhXQ0RPZXBxVXFwX291ZDJxR1VwN0dHTm1ORk5mUGJXc252SnllRC1MRUU2S1N1TEdra05aeFpCd3FIdTVXdmc?oc=5 | 2026-12-24 19:29:45 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHdtMGNyalB5cC12R3lPRnZqaWdXcTZJZzdrQUFEVVczMlA5SVNBZFhaU0ROQ2xqYi1BQzlyR3NMQnVHSXpuaFNCWW8tTlFpMUlrcWR5NGVGMjRYM0R4YnZrdjBqcjVCU2lBMGJHUmdmNFA5TjZKOW1ZZVJQYlZFTTdmbjVPTGt6S3RLWVVhdHg0VFdfZGdRaUJDMHhtX28zVHdMbWE3UjFPTTR2UW1zVk1tOHE4QlI4eEFpaC1mbXFkSkE?oc=5 | 2026-12-24 18:29:56 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0VYR29ZWlkyeUhaM0h0dnVXbTZmWEgxQktCU2NMYkttbXJOQnZFVnZoLUF5aU1IdTNoT1l3aktZTEN5MGtUTlA4Ni05Sm1jdllaMXdyd1FQWjlJbWFrc0N1OFNmazVZUE9ZdWZZTzRodU9aV0tBdnZjb29VVzY5SzByWQ?oc=5 | 2026-12-24 15:26:32 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMigwFBVV95cUxOZGJiQ0RnSXVrOGE1V0lOM0JPbkZEVzRtSEs3bUszaGtRYUczc2tfeWZJRzUzTGtVY0ZmZHM5MUhYbkVlbHJob2FBS2VPXy1wV3U2Y2FxWUtxMUhVOWdVQWtEMmo4QzFpeHdkcmZ2SDVVOXFGUk44VEpzcFdQcUNzek1td9IBgwFBVV95cUxPQ2FsVXBiR1RYaVBqMXloTmFOWDVCZGFyWGpyRXgwT0VxYWtVa0dzNTNLbzN1UjFfdXh2RTd3VGlVaWZvUzR5a0tBa3hQUlE4TU5FdWRtWG9OUFpWSnpVVE01ZFlpT0QxV2tIM3F5eDZZRlBqY3duWmFKNndvVFE3WTQtOA?oc=5 | 2026-12-26 18:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZSXcyN2k2YVJTd2x5Vm1kVTVHOGx6ZjNVZnlpNXJwN0JGazhXZHI3bDlybTctT2NxcHRXRzJJc0xYVTQ2U1pydFBjMFVfc3RZa3J5ZDFMaElYMGctMjdycGhmMnNadTctTnZ1dllXVFFyVUVYM3c?oc=5 | 2026-12-26 15:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMif0FVX3lxTFBCX2lCN1N3S1c1QjlPTE0yVTktSFRFYjJXd2ZZTDhMczBYMGE3M2xmOUhVSW9yaHVlY0tqblFTSVBYWDdGU25TYnFyTnlkUzduMFJ5ci1tS1puSUcteGRSMnJVRlg4dVdVT2Jkdzl0OGhCSS1fV1MyS3pLYkpFWFE?oc=5 | 2026-12-26 12:34:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjRlUTkyRkw1NWw5Q25fNlZyZmRxeGIzdGhZUVRHQmlFc0QxRklFTG94QVhsV0VrZV9QRmtTMnpwM0RLMmU3ZEZJZldpLUdiQnZfU2RzRnFsTGVOVDZBTUxWUDVvUGZxdzk3bFk4WEZudWNLX1E2eS1VQUxVRk5ybHFuRDZXdDBqYWhkWkFIazlPeG9aa2NyMTQ5NjktSlkyTEhILVZGTVh4M01vaWFXSGpvanRibi1UY3pCX2dfbndsd2l0WFhyMHIwR0ROQk5hQ3VXQQ?oc=5 | 2026-12-26 10:59:22 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcDRQMFEzbGFZRGF6ZnBScEFmY3I0eFRnRzRobkJTa1IzdktiYU90SFFsODRNY2w5MndnT2stTndYYWFOWFdWSzlsNWNBLTJvWFNmanltTm9VTldJX0ZVUzRGTEEzZjhBYTFCYy1fT2EyYnd2X0t6LV8yMkxkYlJlS2lBdmZLNm1QZWwwZHNicC05UXJEalRlN0kyck9Ha296cFROOURpSnJWR2lhVFF2YWhTSnpENWdBTzRYVU1mcG1VbnVxMERWVGtVOGNZb1dKUlFPWHBDUm5qWnl3TnZyTVJn?oc=5 | 2026-12-26 09:18:14 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 26 — Service Unavailable (could not fetch article)
-- Article 27 — Service Unavailable (could not fetch article)
-- Article 28 — Service Unavailable (could not fetch article)
-- Article 29 — Service Unavailable (could not fetch article)
-- Article 30 — Service Unavailable (could not fetch article)
+- Article 11 — Reason: 503 Server Error: Service Unavailable
+- Article 12 — Reason: 503 Server Error: Service Unavailable
+- Article 13 — Reason: 503 Server Error: Service Unavailable
+- Article 14 — Reason: 503 Server Error: Service Unavailable
+- Article 15 — Reason: 503 Server Error: Service Unavailable
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMixgFBVV95cUxPVERQZlVHT0pRdTI3eXlyS2VEQ25wb0o5aGh4ZWpQaHo0clZUOHNOaFhBTkJQN0kySjlqdEFUdUJOdFhxRnFkdF83Wll3MkR3dE8tRTVPclZBdXpEYmFvcXVwbjktMWpzbHFzSzRGQnkyQWNFa3FHTzJiQ1dZaVE0Q3phSzVPUDZTejlxR1NydTVHMWl1OHJqUklibHhtXzJOVlRHU0VEUHVCcF84OGF5VXJ5R0NuaFdQbDlnQzlEMG9vX25NSXc?oc=5 | 2026-12-24 15:25:07 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbnhWUzZpaWN6Wmtsb2I2OFYtTkdTQmQyaUxuZWN2WDBBMDItQXNQQi05cjBQRkppMUVxdGJEYVBUVG5CZzZieXNWY2RySHJpNEY0ellCRGk3cXBNc1FSeU5WcDc1VkxIeFExT05rQU5EWTd5ODNGMkUzNlF5ZXBGN29WM09pY3lHVk9NSDBDWkd0dmVnb0FaQnJUbkp4cV9LMUtFekh5WTRHbkg2cXZ1XzBkN0ZRTVFG0gHaAUFVX3lxTFBJZ3RnT2FrZENyZUMzMGQ3ZXJwb2lSUGgyaUZGMU1Vc01xb21YZkVlejVELVBMMWpXS3ZKNjk3d0tyZ3VqRVg0c0xTZ3RncVVMRk5oc2poY0oxYWtwdkp0Ty00MWtfVUx4c2FhemxaYUdLYzQ0ejlBSFhBMFBIV2Z0Tm4zYnZmS2taZkl5Y09aYTdyXzlxSUR2SnZUZ0g1S3hEZjB5MnFBWng4bjJMcWJxeld3N2ktMk1nTGExbzJoZzluTzYtVTZJZFlZcUR4Q25oYW93ZTcwTjBn?oc=5 | 2026-12-24 14:46:30 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXJLNGp6WlI4eEtaaGU4NzN1OXpzNHRFQmdmZlduWUw4aGZLVWtyTG9hXzJ0cGVUUGdzYjA3UFAxNGxfSUZnYXpSSWtKTEVYczFBbDRYU2FCNFdXS3hUUE1hbXNJRWZWb0I1UXNFOXFGUnhLcFVaSHdsa1hhTjRvQlN3N2MyTlFwLTJEYnZSYjBmTVc5N0dqallsT2NXdUVJNUM5WkRNdFNwSUpMWGpSUzNuZw?oc=5 | 2026-12-24 14:17:03 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMGJHdE84SHJaSlpYUXNNNnNwZU15ck1XMDVoYV9GTjY0M2dOWTdqVGJtVWx2MFlMWTZkbGRaZ1RMd2NHcnpSQUZDbk5RUjU0T1p6N2IzRWVBaDRqZXRMZ21XODRPWm1RMG9RREpPMEFWSV9ZdnBUUEJkZHdMZ2h4eGJVNUZRdDRWREdxQW9mMXdQYTVTejBGT0ZqV29Rejgzc2dJd0Vka2NCQ3pxMFJpS2xUS1EyYndNNGxiZUE4NV9sNEU?oc=5 | 2026-12-24 11:24:38 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzFvMWlvOURtdHFYN1hoTm9CcGxqOGF2UERTZU43Vlo2RGFyWUVMMUZ4UEM0X3VNbjl4cDgxa2xjUnVMcTFUWGxSeUVWSWlxekRoZGJncUlqWWM4aU9XdkNSS3ExUTlRUUNQT25pZDFQTGJFRFJtS2FuOWxscUhzeHpERU84MEtWdmpqRG9jRWlOdWprY2F0b2M1Y0ttVzZPOHZXTFFZbm1ZWXp3LWpZT1ZXY24?oc=5 | 2026-12-24 09:21:26 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiggJBVV95cUxORmo3U3k0OG5XOXo5VTJUUG5NZWtIcHc0dVkyemxsdzhRWkVETURZOXpwQnowRGJrNDBIZGJta0U5WWtuYkxrNDNVenVwX2VkVUV1THVDUktMQ1ZuRlQyUFpSNEFNbUFsMnBuTkZTcTdGRnZ2NTBqX1BPYnJxcTBEcDgzeFhhOUM3X242d2NhQUJfM3RSZnlLUkpQSUhmYVZDSXNYeE4yc1kxeTByV082bGUxVUR3WnVIUGcxYTJxblVTeVZnTXFONUZGVlJOR1FwNHRNWmNQQ3BfSGEtVlUzT2VENlF0Rk5OMHhmSVlUT0M3WjhZLWZWcmp1NmZwTWhEV0E?oc=5 | 2026-12-26 09:07:45 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVFyVHdhNnFQZUNBT25qcmRVNzZFT0gwUDY5azRZRzNHd1ZLYXdHUUk4b1VfX0VKUFd4dXU2VkYzNlhQcS1Rem1OTVY2dF9MLVFna184QmwxWXk3b1NKLVJkdWd3NDNETzZPY1NLYTlPR0dSRmJYb1ItUWJwT2lDNnZlOEhmeEQxR3c0UkZ1X0lSRGp1c09Zdnc4ZmlDTTlmdUVUWnJDcEpVTnJvNmpzbkcwTFl0NE94RjBkTTJmZF8?oc=5 | 2026-12-26 07:11:52 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVXdyaHRSc0wwS2VTdlE3cmJQWlF1LWtaMG1xTUVFWWNrWXFvZWo0T2pNSVpzd2lmSU5CQ1hYcjJpU3I5YWsxcG56VlRfZ3N3bTJ6RG4xVDEzR19jUjUwWXVyWGc3dlNzYndvdGNOYlh5NHMya3Z2RGpWaWNBYWhEejN3eUkzejR2QWVoT1FrOVFZeDBuaTNqQWlvQWJEWC1GMXd5OFBsLWk1b0FDUGJyRldJQ0lZMGQ4cFVtYmIzSS1hRnBNVWU2dVpGSDFSNTFoSFN4d280V1dyMjBBczlZMV93XzV3b25uSHVv?oc=5 | 2026-12-26 05:45:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IaHJRS21hRlBnakZpNjNqMTZrcGJkbWk0a2hwN1V2dHgyVEFSX1dlcHJOZ0dKVjI4MWRNU2dGNHVkTG54aUFtWnV3TkRpcjRYZVFGVXkydExnQUVUcW9FM2xqV1lielhS?oc=5 | 2026-12-25 13:48:07 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wb2JHbmtneHJsd2NnQVg3aFkweF9iNkZUNzVzZjZVeEpndFowa0VZLW9qeDVZeEdWRnZkZlFrZXZyZ2RHeWZEUHRLd2pkSXdkSnZPQUlIXzhwZUQtbHYyejl3?oc=5 | 2026-12-25 13:33:58 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 31 — Reason: text missing (fetch error)
-- Article 32 — Reason: text missing (fetch error)
-- Article 33 — Reason: text missing (fetch error)
-- Article 34 — Reason: text missing (fetch error)
-- Article 35 — Reason: text missing (fetch error)
+- Article 16 — Reason: text missing / could not fetch article
+- Article 17 — Reason: text missing / could not fetch article
+- Article 18 — Reason: text missing / could not fetch article
+- Article 19 — Reason: text missing / could not fetch article
+- Article 20 — Reason: text missing / could not fetch article
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikAFBVV95cUxON2RwUzhpV2Y1TkllN1lGclB0TWd4a3dDQk9pYzYwMWt6SzFSTlZNMzY0bXdoYUpPRXE3R3JOY3BPQ3lYdXJKLUVTZHVZTVdYWFJZV0htMDJSLS1sQ1ZLRTdfZEVLemVCVVhGcVRSUDFERG1nWldaTEV5RE5EWE9CY0JSUWRGdlhVRXZMNk9fMl8?oc=5 | 2026-12-24 06:51:04 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEFRSGxqZGhZM1JtUXJhMmRZVjl4eTlFLWxBV3RLUkpad3hLN09sTVBGSjVLdldRVUxhTHVibFBaZTlmdVQwVjFVNWhmSFVRek8xSGFrZmw4d1VNMHpyV0JOcWxyZ2Y2OUc2b1ZtdVRVdnBoZXYtV0o3NndwNWJNZ3RiNGNGWmxRU0Z3MGhyTXA1Mk1sSU56Wg?oc=5 | 2026-12-24 04:14:46 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2N6b2ZoRXNudmhWMjNTOW51YU9JcWluUlp2U0NWNHlOXzhkbElRUUdEcF9wT2swMWFaT3pZcTRtTjNOWGdnQTRwTE5zSWt0VDFtT1pzMDZZX3NlQXUyNENoZEpnZjJqMjVRNWVWY2o1M1BxOEZqT2xNUGhLT2RNQWJ2eTZ5MGppaG1maXJKQ25PVzVrOWM0VlFjZTNqVlNDcHIyY0pSbWZPZ3V2VnBmYW01VWZkZmNlYlVDWDB5cw?oc=5 | 2026-12-25 23:41:07 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHY1aGZER3VaMVRNaW4xdjZfOXhzd0FBZ3pVY3Y0M2hvVjNrWEpab291c2daX1JXQVlsaGVnXzVHa0VFY3pEM0lnMUxvLWpDZ1FsdGk5S3ZpakQzZ2M1cjJ5SWJWcVhzRl9aa00tQmpReVJTN2ZaQ
-
-**Extracted Data**
-
-| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
-|---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2FmRjhHOUpOc3gxLXRUb3djc05RYWJxaU5GUjdQRl9YRG9saFBUOGEyQUpkUHJuMHlUd0JBY1hFSVdmcUExTXo1MTctcEMtQUowb1VMS09oMTZOaVNKanBxWXh0czZkaHR2QnZfQk9odjVOOEs0dWI1bFBRMGVfWEVaUEk3NkNmZ2xobXRrNGxRRFRMWTNnN2hTZk9lNHZIRUNVMWo0bUFsa2c?oc=5 | 2026-12-25 21:15:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxQODJyRGZiOFotNmNySjNlOTFvUUM0VXlsUFJ4RmlvS1JIeHlCZHNOZHc0QXVpOXpJVkJ6V3YzMktsM1JMTG1oZXRPdkFRTWRZSHV5R3hRX3M1RmZaSkt2U08zcUZuUjJTZWtOclhudHFnNUoyblFWVzNyaWVXaThZbUFMeElHY0c5Wi1YOUR5MzBVdw?oc=5 | 2026-12-25 21:06:24 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWJFdWtUT0dNYXlaZUdtT2dYTloxc1ZabVA3Y1VFbnZtaC0tMlZDSDV1NF8wdXRORkNSbnpJaHYtSU81MFZXSkplSG1DVHJ2VGgzWkw5WEdad01ad2hrUnRRM0ZNbThaT3B4blQwWFI0Umh2ZlVVemxqYi0xRTdyUjFOQzdpMWNOSHpheUhxQWRvNExv?oc=5 | 2026-12-25 19:30:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifkFVX3lxTFBLMl9KTEtZVnVoRm1aWUNXelNuZ1lHdExGTm5FTmJPeHl3OFJWeHVhM1RWTWRkT2hwNkU1RTFJNGhoMEhreUpkZWUzaWxBbmhvc0wtZlVvSDhza05vQlpWOEVfT0tvRWM2cDJTTDVicTVfclNLY2FiVTUyUHFBUQ?oc=5 | 2026-12-25 18:00:53 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGFrNzAxUXNJMVdaeS1WTVFyb21fZDI0ZjN1RWpsc1pzX1dsbkJXQ1BuYm1Pa0Z5cFdCZ0JpUGpIYVlfMVRfdWxyNmYyRmFYaFU4UTNxTGNzcjh3eFJ1TEtpUUZOVXFhSTlCdm5WaXpObkFBU1Z6UEFaVm1SQjNudl83SW0yN21zNld3U0wwZlc5QQ?oc=5 | 2026-12-25 15:57:02 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXExclltQ3U0VmVORjdjQmZydFU3bTRFeF92eEhveVNVQnExNFR3bU0zcG1ONXBFVlhUREZYcFJldUt0Y2NBRFVabDFLM0hpZzJjc0ZacnBtN1dRRTM5NExreGoybjkwNm9TMHJTdFNsY3d6UUh4cVpRMWpqZE5hbk1wNmpXU0pldEVGVXI1LU9wS3pwN1BxdzJfVko1cWpTc1o5a3FrVG5QaXVRLTJ2VWlETHRfRjdwdndOXzN3?oc=5 | 2026-12-27 01:21:15 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMickFVX3lxTE1UOS1YQUZWNEl6U1R4RW1TQ2M4UWF2eF9HOWZsaG00YkYyeFA5MHRBVWIxdUxkWmo2MlI3dmFvSUFSZjBrX1o3VVMtY0l1MjZqQ3ZCYVNYTmc5RG5fNGUtdlVhYUdQS1FpMU4xR2pHN05Idw?oc=5 | 2026-12-27 00:56:12 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivwFBVV95cUxOX19zamw0SERYQlp0NVpEeXJsT1dOdmNhRlN3Vm1UYU5zT0VFN0hVSldVN1RBM2ZfbWlxdHl4VVpXV0ZRVzBWdVdOQUZVSGhtbTltRVM2ZC0xcVJuaDJnT1B1bUtfMVFTMWJybjhPelhHaEN1M2lZcFlOb293dEhhZ2F3bFBRRUpwaVN2RGNTajRVclpURUhtTzdTeE5QbzJnZTdGajlsNlBINVhQdUt3RXg0dlg1aXEzSEJoQTlhQQ?oc=5 | 2026-12-26 23:51:40 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3JqVzVCSEQyNTFpVGpfYnhfOGd4Ml9mV3hHM3FpNktFdU1QYWlrbE1SOFp5REtNY2lvQWhBYkNDWF8yVUtnajRmeVNfaE9qbk1TV3YzWWxJRDcwMy1zb1hiejFHOGhKTjBjWmxZQ0FMYS1uMkx4c2dNN2w2b054ZjFxaFhuVUhsa3d1RUJYNWVQUTVvejBn?oc=5 | 2026-12-26 23:30:37 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihgFBVV95cUxPelVrcWU0SER1SE1Ec3N0cG55Wl95YzB0a2Y1S1FpT2xIUWJwUjdDREpWMndJbnRDN0FOZ1FWU1RGLURPSkhVcVZ0c3N5SDJSYlU4OW10dDZteHhPek80dlVTQmdEQXpWdy1WYXhhNnlENkpwUDY3bnVoVFY5TWMtakdveU5aZw?oc=5 | 2026-12-26 22:06:25 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 41 — Reason: 503 Server Error: Service Unavailable
-- Article 42 — Reason: 503 Server Error: Service Unavailable
-- Article 43 — Reason: 503 Server Error: Service Unavailable
-- Article 44 — Reason: 503 Server Error: Service Unavailable
-- Article 45 — Reason: 503 Server Error: Service Unavailable
+- Article 21 — Reason: text missing / fetch error (503 Service Unavailable)  
+- Article 22 — Reason: text missing / fetch error (503 Service Unavailable)  
+- Article 23 — Reason: text missing / fetch error (503 Service Unavailable)  
+- Article 24 — Reason: text missing / fetch error (503 Service Unavailable)  
+- Article 25 — Reason: text missing / fetch error (503 Service Unavailable)  
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzJ6MVV4V3RFT0dEaGp4bmlFSkRkQXlIUEwtbnVUZy16dVZWcDllSDRHWHZrQzVZbW1wc3lvOXhSYTlVNmltd0pjQ291ZHk1UGpObWZpaFZjajJCN2hndVRQWEk0Szd5ZDNsZXN3VG1WU1g4dEhIOUpjVExZQWV3eW1KR2s5ODNS?oc=5 | 2026-12-25 15:51:35 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiakFVX3lxTE1EbktmUmlYT253SzBQVkRkZHROTkp2RWE1MDM0bjVYLThXbWRmYmNRU3ZXSHZpdndOQXFzcVVKNFBKZ1UwVWczdDhzZnUzdHFKUVlaS0MtX3FpSHJzWnZqbVp0aTM4QWlGLUE?oc=5 | 2026-12-25 15:23:06 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2RMVkQ5WmRXa2hieTZBU3VRWmFTWnRldXZ4SHh1UGZodnNxcXFDUTZHTzNmOXhyYnVHNC11cnpLT1o0alZNN0xDUlR1N2tZdkppVG1vUVR1NWdjU20wQ25ON2lEZUxIeUdPUEJqZWFPVVNFd0c4cmEybzFjOFZURkRieUFHQkF0ZVUxX1lud1RKcTZuRXRZYnctaDFPWXdmQVhTQWZXZWhYYXpqUXZtOTV5bTQxV3FDSmgxZE5iUmdqWFFyMVE?oc=5 | 2026-12-25 15:20:48 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMibEFVX3lxTE44NzJ1MVFnbkJUYU5nQWlEVHZZbVlhNWdZMFVZcmhCejNrMmNFWmNDNnU5eFVUOG80a1lmMndRUTMwTWNxMUs5OUgta2ozNDFFYXUtaTRtSlJ2VFBRVFRTa3F3amdlMTJvS0NqdA?oc=5 | 2026-12-25 15:17:24 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsQVlGLV91MDl5akhIejBLaHJ1czhzWHJKVVcxa0tmT0xHWm5iSUFuWHhTdVA5cEtPSGF4MGxaRUlzdGk3WllKM3BSNldSN0hvcjdoNkVJWjN3eHBMQU9wSFFB?oc=5 | 2026-12-25 15:17:21 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitgFBVV95cUxQYi1Pb2tJeGV2aW4wM2dSOU1ScnRFclBpWnZ5VWRNb24yNjVUV3lPSENBazNOTkZFMzVSWTdBLVZjVmQ3WTJ3Y1FSUXhXUjBVZEI5NHlpZXJZMktqTjlnMzRMSmFlVFFuSTB3cHIzSzBGc1FCdDhzYllvM3lEQ3Ywb1J5cWFiVHVDcWZ4Yzd1dDZXbjMwX0twbGdEU1hKT3k4OG12eXRiYTVLX1NVczVVT1QzOGdBQQ?oc=5 | 2026-12-26 21:55:18 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMickFVX3lxTE5USktqUFlWNmFsaGluRXpEOW90SzZLR1ZQcXhEWm1Md0VkY19PcUVpMHJqTUlzS1VNVFdLNFdST29YbG1qRWJzTVZ3aDZTRmRvQlpkR0w1ZFU5V2xPWDh5OFhHYzdscTNGMjVtM01KVzMzZw?oc=5 | 2026-12-26 21:07:56 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMizwFBVV95cUxOajMyMGlISVBTYzJjSTR6dWNyZkItMWFMWV9ldGxyMkdRZFpzcHNxRFdoU0xLd2t3NzNtdXlFTzJSQkZJRGs1ZmphcUlSYnpmMUw0X1BKemFCYzJaa2ZtYkdNSTcwRXFYR2tsRERIVlZoZzF3a1NwQUdJS3IyMm1icTZLMmZiUkJieS1lTl9QYUNiSC10OTFQbGZ3b2xvVXZjNXdwbnFEXzNoT3N6WFlfdFgxT1NMVXpVOVN4TGxGYkZsTWs3b2xsYUlSNlc2Z2s?oc=5 | 2026-12-26 19:11:43 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUdBMldtUW9XYVhfQ2NaSGJHZ2pja1d2cVlVZnNFLXZSOHVMeC1kR2U1T2QzZ25ZTlZ2OFd2dDRyZWFhM0NDd1VJNFQxRVI3YVl0NVB5U2xJTXNkWjRySEM3U0l1WmNTMmR5X3BfYU9wRlZZVEphN2dSa09SdElYN3pSa0hiOEczdUVv0gGTAUFVX3lxTE9nQ1E4dmFkTnYtWTdJS3ZtYWhzRzgwVkdOTFpyMlZTUXVQYkdUbHBuMDdhd08tYTN6RGR2NENqTEJtUWNPRkNzSmstWFIzSmRVUDlLdnZSNklDazg1X2Q1ODV6a1dxZk1RSXp3b3dsV3pTTG9Nd2Q2MTlQZmM4aGg5RVl5aHVrRTJzNkNlX1ZURURwTQ?oc=5 | 2026-12-26 18:33:36 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVpSUW1Eczd6M01Ld002V0x0bWM4cUMzb2FJSktDODZHZW9xQVhpZkJwTnlfblpoS0ttWlFSb2ZWbE9ENUUtZUFRQ3VqQnVPWmtRS1pZbWlzTEdFOWxsQzYzcWQ3M291QVBSWjRQQW96NGhjQ0NiWmVLUkZsNXl0OW1YRDFxVkV0MjlYV3ZtQnNkOXY3S1NPU01sSnF1ek9uYktNSFBjaGxNaW03QXRsbS1wUDd5TF9zai1QTFFULTBTNF9RdzVv?oc=5 | 2026-12-26 16:40:40 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 46 — Reason: text missing (503 fetch error)  
-- Article 47 — Reason: text missing (503 fetch error)  
-- Article 48 — Reason: text missing (503 fetch error)  
-- Article 49 — Reason: text missing (503 fetch error)  
-- Article 50 — Reason: text missing (503 fetch error)  
+- Article 26 — 503 Server Error: Service Unavailable
+- Article 27 — 503 Server Error: Service Unavailable
+- Article 28 — 503 Server Error: Service Unavailable
+- Article 29 — 503 Server Error: Service Unavailable
+- Article 30 — 503 Server Error: Service Unavailable
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMioAFBVV95cUxOX09teFNwaDVDZlpzWlptdmd2QllObExjLW51cE5QTGZ1NGNDSmV3Qk5kaU9OU0hEN2Zwc2NkX0hMQ2wyclJnOFNvNXhJTzlsVHl4RUJBSnlmNnpsNFpGWXNmUUx1MTZBMlJLVlFNTy1jajRhVGhqMDVkMGZlN0dGbkVGVi1QaXQ0SHlzSnUxWEozM1lJVXlPSWYyQVB2R2Js?oc=5 | 2026-12-25 15:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvTTZUQS1uY0gtZzludDM0YVI2MVdxdDEyU3cyWEF5VC1zM1VPQURyT1RLbUtOVVhCTGxhM2hGN3phSUs4YWNxR2RXcEtMQVpTcTV1a3pnSnc?oc=5 | 2026-12-25 14:48:05 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimAFBVV95cUxPMU9obVRad2NXOWc4THRZbzVyQ096WTRrcVRCd0dKa2lDOWdmaTdxbGx5VXZGeUxvQ2VTaU1HbGpBeVY4bF8ybWczcDB0NWZuZ1BuSVllQ18xcWR3ZFVqcEhEYlFVZGcwTVJiQTdvWmJiWjItRkhfTExzLXRYdE5raTliYVg1RmNhaWVfdHgyRWc1aTNTaVg3Tw?oc=5 | 2026-12-25 13:53:10 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkgzajhEbVZqWWxBbWFzS0prOEswN0hxc2dHdVd4RzQ0MUtnZXBzSzdNYjhZMVRkZEJ2VDQ4NXJSZDYtNnhmaFd6QXVqNWVjcF8zdFJpekZMRXcxQjZibHNCWVVjbWxWckFBYS1uTGFRTXUxN2tMOGZ4Tkt5eXhkMThGYXQ3enhFSzk0aTJ2LWlPaVdWSS1uSGRR?oc=5 | 2026-12-25 13:36:37 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMickFVX3lxTE4taEV6bWpTT1hVVDhVcGYxVkNHMUUzemdNRUl1OE5vRFRud0dfV0hEemZlVXZhY210TVR6RWV3NllnMVVMUGh2X2FwQU5Ib0ZzTTZPRzFQWXFyWk81RFpaNTFVcExFMTc3WGx0eXVhVkhiZw?oc=5 | 2026-12-25 13:33:27 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMidkFVX3lxTFBmaE9kMzFrZDZzQjB0U2ZhOE5FV2hINHVjRVlqaWU5NDNYS3FsUU44Qmx0bHphVUVhc001M3ZuOUFPQUJycHV6OFNxQ3NtR1FNT0I5dUxONzVFaVltNl9sbjhSV2JlaGE0bXQyeHh5X3VYNU5qZUE?oc=5 | 2026-12-26 16:32:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE5UNmFZaDRWRXltQlFTMXVKbGtzdTN4bnFNTjduVjQwYmhGSEV2cmsyMHJwWWhEOWFETjQwSjdyM25ORTktN25lYS1yM0F4T3ZFR3NQMDEwbXJPNndnM1c2OXFqWEpVSTR6ZzYxazZuYnpITGczTzFxMkNzWjhGaTl5ZmJfdmdyUFVIRGx4NmU4ckNBWUE0SldMRlhsWkpsMXAzNUZiZExzeDAyOXpnajRqSlpYM0tzeWR0TmI0bUg?oc=5 | 2026-12-26 16:26:29 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaHRraFlfVTE4Ql8wUWJnQ0x1aFVxd1AzTGIzS0JWRDRLQnQ1dzlXSWE0bnNCZ1AzMXVYcVlPNkhiMElwOUpvenBnSHVVeU9zQVlubEhqNHNFRy1MN2FzTWxxQUpHTTZRZUoxOTdMQXVJS1FBQlN3SjUwdjQzaE1vSmgyTkJXaUcycDctbWI0N0NGOURwTjRMekFPNS02cVVybHNmN1FxOU55RHpfUmU3YlhISnNxNUNBT1A0Q3VyQ01OaUZzVXdYN1ZBLTloTFdsVTlZUEdwbVRjeU8zbFNEMVFnSTZpU0VHV29YRnFZd1VwS0QzVGx3aXRScENRVFBycVRiQW8xQldVMVRPdVVPMWxUYV94R1psaUFHUXRwWkxxeU00SlM2Mk5EdU1HVm9mdjFGVkpocDVHTHB3X3hVNWRn?oc=5 | 2026-12-26 16:04:35 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnRSWWZCU1ZTWE11a1FSTFlWTEEwRFpScUwtWEYzTFowSGRWVFpxdzFneDBYTzNQQVV0VjdKWTh3YnJtYjJ1bDEzOXJtRExPNlQ5VHBVRzdocU4zWlZ2UzV5Tm1tcU1pRVZJOGEwb1dSTHJmU29jVzg2bjRkMkc1bHU1QnlNSlFHdjN3SFJn?oc=5 | 2026-12-26 14:59:04 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0IzUkVEcm1XRnlVdnZOaU9hY2ZaemJXeGlqRFRnZmU2dmdnb0FHWXVaRDZFR2JIMllRTlI0SXoxdkoySWcwTDRzR1lPWFRPSjFJQVB2U25BdF85cHFRckFtX2g4eUFVTmNSUHFYNWZNVm90UEM0dXhrS2lYSE84X2dZT2xFa2dIampVaE9zSF84ODg4RHFzRlFPdDI?oc=5 | 2026-12-26 14:28:38 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 51 — Reason: text missing (503 Server Error)
-- Article 52 — Reason: text missing (503 Server Error)
-- Article 53 — Reason: text missing (503 Server Error)
-- Article 54 — Reason: text missing (503 Server Error)
-- Article 55 — Reason: text missing (503 Server Error)
+- Article 31 — 503 Server Error: Service Unavailable
+- Article 32 — 503 Server Error: Service Unavailable
+- Article 33 — 503 Server Error: Service Unavailable
+- Article 34 — 503 Server Error: Service Unavailable
+- Article 35 — 503 Server Error: Service Unavailable
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHRvanpkcGlNNS1BTmtueV9meEYya1lZdDVNSHc2UVc4NXZzZndmVk5fLXJSMEtrbzNWWHJSeFJuM1k2bXZrRG5pUDRHNng2U0lYdUw2VldWVnZlaHRkdDM4blFpZVJhSTNPSEVJMzUxOWVhT3VZZTVQN0oyOGh4T3NZcmlvd0xiMUxaSHMxb0hPUV9wd0ZFdUFKR1dkSWpZSVQ0ZmVmdHgydGc?oc=5 | 2026-12-25 12:14:57 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFVxWDJNa3ViZVppa0NpSkZCbVh4SG9GdXRMXzZKemhnT1JhcjcyX2sxb2tFNVJiX3lyZmRBV2tUdGhKRjJjV2lCY29ibVBESTUwUFdLaksyQ0hlLUdsXzJ4enNOMHdLVW1mZmFuVk9ZMFNGdmhSMEV4WnZRY3dGTEpFeGk3cllnQUd6QVJ5dzc4V3ZPU1NSMmlmclVXWVJpaEVUOG93?oc=5 | 2026-12-25 12:00:16 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihgFBVV95cUxOakNoRjVQbllmZm5yejhZNlVrbXJwT05PYkNFZTNfYS1IMklhR3RUSFROXzNkNDdTM2xzU1RTZmt0d0l3ZmRvQlpPVXQ2b191bnBGb1pVdWh3b05yM1pNb3FHcmNwX2dJZkYtdDNzNGxRdWU0WnkybkVoZEFFbHB4eHE4RmZpUQ?oc=5 | 2026-12-25 11:31:48 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRlZIWDNPY3BzTGM3Y21kekNNVjdDNDZMUzhVNHU1UTlrTFR6T1VDQkRqbkVWSDdXQl9vbDVORktEcXRUYWt2ZHc0bmh0NjJJZE51YzRVckRhYzg3SDVER3ZJc25VTllBczNtd2dJMEJFbTMxcFlnblQwYkxiN1NmVHhkV0pkWlVmUDFJZjViSlBHVFZySUJFOE5aeG5zdy1Cb09aZlNqblJKUEROSHRJVFIyUmNVSjN3VnQtSVpSRWF5UVVpRDhkYXJkRC1od3JmckFoSkYzSQ?oc=5 | 2026-12-25 11:31:31 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMibkFVX3lxTE1SZG52TldtQmdCdmF3bXRINWF5N2dZdkRzQ1RpU3ZJV2x3R0NRRDg0SVJJZGRaek9LUGR0M3VVMW1QbGlLM0RpMk41Q1FfdE0tZmpEWDhSMHZDVmwzNm5zYVVhWGZTVGpFTFpPeXFB?oc=5 | 2026-12-25 11:25:58 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMif0FVX3lxTE9rTFFaOUt1eXNFbG9rSFF6NEtvWlBETUlCbl9sSEo3aE5WNXMxYXpBRmhINEJwZllINGJ3Skx5MGlWdGx3ay03V082Qm1vRlFVQU9RV3dfcFBQNDB5azdBR05ra0VFUWZSbER6NV9acE9ZZ3R4cWQ2TzVUVC1SMUU?oc=5 | 2026-12-26 14:01:17 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTRhdGhuNXRvRG9YLVJvZnVDZ1FmWGk0Z0l5dmlrVndXQm41eWFOc3ZTMGszek1mOGJvMnBpdWdUZ1VFUDVHZGtTYTFXWkF3eHlTck1TMUVtMmpoSjAxRGg2WnJsc3dOZlBjSDk0YUxjY0s0Yk9SRlFDaHhKR3g1d0s3azlDNVlvOU9fZ1l3eXQ0Q0x0LU44Zw?oc=5 | 2026-12-26 13:59:30 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiggFBVV95cUxNREp3cnoxVDlaaGFMdWd1cUhOV2pfeFBnZkt3TFdORjRzbGRxNUV2ZkRuWVc2S0lvazJVUVg2RlNyLXlkV3JKRnRfNTR1Tjd6NFBGdkN1ek9WQ1BPUXF4WkpWdFItMU1kR29lemIycHh0LXotUGlkTm5VaG5XdTBjTnlR?oc=5 | 2026-12-26 13:00:29 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMidEFVX3lxTE0xUWtlalpQeTFXZGVBX2FUUTJJU21RRS1WVXJGRHdjMXNxVnMtR2FwTmRMZ1dkVVktUzhJTWt3bkZLc0pONXJRWDN0dVpVa3liUDM1Y09OMDE2WGRrRV9Qd0xvZUp2aW92b0hfcjFjQzFoaVdF?oc=5 | 2026-12-26 13:00:06 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivwFBVV95cUxPY3k2OUVJZHRUYkVxUlZNT3N2Q1d2elA5SlU1N0dTLTRkUUhlcVlXTDZSR3NGcHBIMTdXR09BMTdSLWI2UW0zWkZRcUs3ZzdRRURXM0pGeTcyQmloQ01KSThEM1IyaUdGN2NBTk1PR2U4TEZzcFN1cE1hcDB1Y3VqTnVxSm9aVzZUNnBGSVBubEE2ZzJOZktBOG52M1VoZG1DaTl0MUFBWG5xdThJYl9SZjdMZ19hd3kxUkFnZjRrWQ?oc=5 | 2026-12-26 12:07:20 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 56 — Service unavailable (503 error, could not fetch article)
-- Article 57 — Service unavailable (503 error, could not fetch article)
-- Article 58 — Service unavailable (503 error, could not fetch article)
-- Article 59 — Service unavailable (503 error, could not fetch article)
-- Article 60 — Service unavailable (503 error, could not fetch article)
+- Article 36 — Service Unavailable (503)
+- Article 37 — Service Unavailable (503)
+- Article 38 — Service Unavailable (503)
+- Article 39 — Service Unavailable (503)
+- Article 40 — Service Unavailable (503)
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxPX2F1ZzVFd0kwdDg2NFIxRjNMY09EUGtTSlpSVzU2eXlwb0NLT2NkUmo0cEo3dHhMUWkwV3V0aEtIN1gzSjFIblp4VVhyM04wQmY5ZExITVo2c3BoMTVJSXIzNUZJeEF3TFVKVDRGNGkxRHRJRUE0eTEtQzAweC1xOWxaQUltT1ZmaktWUlZ4LW5Zd9IBlwFBVV95cUxNNmFveExHWE9sU1lzSUxoV1BaZkJRTlA3YUYzdGRSRjluRk40QkxBamh1TGJqM2s4WmlEbjhRbng2ZGdKZEc3d1RxemthLUFoNkxYdEhfMDlUTVJOR253aUM2aS16MVFRbG9iSnd3dVVaTy1IeERSaDJ1YkxmM3I5bFdodjZWU3llTERfcUdLck5rNWRqZklN?oc=5 | 2026-12-25 11:09:03 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMinAFBVV95cUxPcC1kV0tvd0dWRmxEcTd0dTVNc1hTSGtGdTk0b05SU3dfeHhhXzVhNDNtcVhrcUp2ekdGZ0VOcW9CNWpqd0RKcGsxbDl0cEcwdlk3a2dLZ2F5aDdYZE5ZeWRFYlloZUFtVUJYcG5rOXJMek8yanFGd3JlbE83bzlCOHc3LTRybnlycU05WjcybHR0WHZKa2tUNkdDRFY?oc=5 | 2026-12-25 10:35:49 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFEwLTdsY3hlX2FfbkJVOFM0d2VDRzZPWWN4Z3R4UEZ2S3FFN2xZOHd5aElUMUJKUXJacFRzUXdreXZSWjRzalV5dXRBWjFFMTF3Z2JuWEMtYU5FaFg4QnNPWVNMaEVTMGg4TEdZSHNrMG9ZZ1VpVVdFRGpKX25yM2RoNWo2cnpJclpLalY3bWJrQmhPTzQwRmRmWkRkdUdQRXN2WA?oc=5 | 2026-12-25 07:04:11 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMivwFBVV95cUxQRXRQUWNhRlVGbE9pNENlSkxyb1JMUHhDWUU1QnluWDZSMEtadzNiR1dOVXFtcWdVQ1kzdTZqbmVjei1IX2JhTWdKWmZwWmRLYWJFdndvRF9qVDlsek9jRGIzWWlxSm1fQVhRQm8yVGVvemxzQUoxczRGV0EtcVFfcUpwNnJxYktKNUZvNDRoSXBvT2VpLXdwb29KV01YMjF2RFNMSTJEZXJwNEZWWUlNWDJOREIwMUJPU3V3c0tMMA?oc=5 | 2026-12-25 05:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxPemhtUTJHZ2VYYzdfd2xBY2FST25neEdnaDZmSkxtZ1RQWkRYY1NmR273MGtpX0hKTlRiekRKUkRpSmtCZFFQSVZFV29Kd2JqRFVrc1QxcUFuWE5fdGJocTMyazMzN095QU5mTTM5NmJnOHlmTjJPWVVaTVNoTWU4WE13NzJrSGh1Y1c1aQ?oc=5 | 2026-12-25 04:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifkFVX3lxTE1DdXhEZXZCQWIxV2ttTHRCbnIyVU0tUElPNmNsRDVPT0hESnhuZEVMNW5CMDRDVEJlQW1RLU00SGtzZFlCTWlKWjVqZGZ4UER3M0FLNXEwOUlhRk1zX5fdmd4c045VUE4a0lkQmIzNXVuaFVzNUI5STZ3UVRDQQ?oc=5 | 2026-12-26 11:30:19 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1RwU1kzZXdlbWpqUUpYMmxyT04tc3UxOC1tZnFUZTNYWkFpNWMzbkNta01rWEhuZTJ2VnhIbHljTFQ2dzdGa1BBREVrUC1fbldiWmMwS0dCSWJTeTBrN0h1Tjdfdko5VzdCZGxuZ3Zoek1sQUJsUXhoRVViM184SFBycEg1Uzg1b092QVpqLVYxVUxjcHlfS0h3QTdLTHBpWTRPbklTOGxkMnNyQU5TUnJnSlNERnRFU3c?oc=5 | 2026-12-26 10:21:35 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMifkFVX3lxTFBRblJwQklRMXhwTjJlS1JsNW8wbERKLXp3NEJ4WUFrOHFBN3RKSnFYckJDSzkxbUV0UkYwR21QcC0yZERPcm4ySzNrS1lGd0tuRzlhV1ZxaTRBdU9qTlRVenoyVEtuNEpjTVBtNGNnUERWa0xMYTZuVUtVbUdFZw?oc=5 | 2026-12-26 10:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMitgFBVV95cUxPNlNxaE1waUY1Ukk0cVRacUZKWGJtSDIzZnNlUTVWYkdXUVhMSVVmdkk0cE00eG9ZVnJSempVX1ZtRENmLWJkT3RrV01WVUMtS1A5RFhwdDJKMzdwdHJRajl2bUhEUTg5V3hIMVVtQnBOMGlrVVY5YUxKRjdwNjVFdTZ1Y09FYlkyN01lX3ZWWVFpN1VTUGhMOWJtelBlMVo4MnRBcEFkcUtlNEhGakNaZEhiUHJXdw?oc=5 | 2026-12-26 09:21:01 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0pqeWVtNmFQWXBaZ0RFYTJXOVRVcGtUNXZKdlhzMm9MX0FNVGIyNUVyM2dsYW1GejZSanJDSlVUUFNnNnVpQnk4b0RFaEpmVzVLVkMxcFJkbFVlRXFzbnJBTjFhOTdQNVhkS2o4V0xPTUVzVk1vcHlqbi1wMXVzenhjSmZFTTBScldZajIweUhGeHlk?oc=5 | 2026-12-26 09:00:31 |
 
 ---
 
 **Non-working or unusable articles List:**
-- Article 61 — Service Unavailable (could not fetch article)
-- Article 62 — Service Unavailable (could not fetch article)
-- Article 63 — Service Unavailable (could not fetch article)
-- Article 64 — Service Unavailable (could not fetch article)
-- Article 65 — Service Unavailable (could not fetch article)
+- Article 41 — Reason: text missing (503 Service Unavailable)
+- Article 42 — Reason: text missing (503 Service Unavailable)
+- Article 43 — Reason: text missing (503 Service Unavailable)
+- Article 44 — Reason: text missing (503 Service Unavailable)
+- Article 45 — Reason: text missing (503 Service Unavailable)
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiggFBVV95cUxOcDRfY3FmS1Vub2djWU9wM2FyRkNBVnM0NFczMDJRbmRKRGpqb3Bia0JhTTFTYkZ4ZzdPNmQ5SFhwUDZtZW1HTzFVSVBCN0hlQXFfSjRTQjJXZ2pLUTZONV96QUFxemJRSUNJX21hVldYZ01hRzBaY3pYb3F4YVR3YU1R?oc=5 | 2026-12-25 01:46:44 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1c5VVR2RUV2cDVwSWxiMWZ3ZHFpZDJBZ1djckYzbFNNRW5wQkxqTDhFcmEzRGVxd2JBZ1BQdWwxcGdtMkE1R25Hc0J1dWlSYW0yOTJXNEo0a2FhT3RJNUYwaFVCSlNoRlBXZ2tCSHJpWHpwdG1pWEZoOVJGbE5UYjNseE9DWGo4?oc=5 | 2026-12-24 22:20:49 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR2hIUmtSSWxzSktnank4ZDV5V0NqVkdQcWRBUWtBRXhUbFpRZzJpSDZIS0NpSDVuZzNEZkhFakRwZjdiam5VWWhXcUtYNkJoS3l6a0sybGhpNDg3cnVsWDVmUUJyVzkwRGhCaVVpeWVNa2JISXJZbjFZZjNoMEpaU19fWGtLekhnazFJa0xuTnZrYzZxRFdrWGlxbVIzLVphT0xXYkRWSjZVdWRHcUxfRGJ3M25OazN6RXZ4R01SN2V1RUlTTlhjZnFlZXdxODFCaC0zM0tYRzBwMVdiM3VmUkVTbk9tNWo2SWc?oc=5 | 2026-12-24 14:32:06 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMikgFBVV95cUxQbG9WNERWZmtsU3cxM3kxTGMyVks1ajJ4Mi1JTW8tWXpfWG83S3B5d0NKeVRoaWJBV19ncl9kZlpYTzFKcHZIR0ljeWNaMGJSTTh5eW92Uy15bkRlTDA0TXVNYy1kNXljUDNySm9kXzdlcVUxb1hYRGpk
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEM4ekVXb3ROMklySW5COVNmZG51aDZ4TnBVckNoVGFTQjAyYU0ycTV2WTJ4YkRpU0U0SHNVSUJHbkpiLWE1WHE2S3FVNFFDUkpwaEVKdXdzbFE3ZFJhTVYybmlOaGJIQVRSQU5VV0tOcU1USFBIcEJSTWZlem14aDNTNUNHMGhQR25BRVMxSm53VHljNmp3Z19xcGNibFlreDRZTkJFRDFUU05FTG5WQmFadm9ld2toM1dvLTVxT1Y2ZE9sQ3fSAcsBQVVfeXFMT3dqLUU2ZUxDNUd3djQyZkZBblFYS01wYnU3Qm9iWDRqRFlwX0dqRVl5aXlwQl85STVnREN1MGJLM0FUSVZZNk9KVXktc19LS2FxQzU0UlBfdDlrSVpqSlpnMW5DZDBnYV9WUV9rbW9CN2RCNVZMZWU0VTh6Mlp3OGlWRXNLVHZJVTZERnY2Y2trdnRzZ0ZDU1FYSGJxSTY4RkJRVENJbEtzeEpCTHVhWmRnRWREX1JkcjRyUXV4Wl96bHktaDBwVnprYVk?oc=5 | 2026-12-26 08:53:09 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1ZkdGp2REZlUDVtamZaM24tN1BsdE9NamxPOTF2VmNPOU9hcnU5U3gtSENMbkJZbXF4OUtHOVFjU2xTYy15RkRFd3JuNHYxcjRKM3ZRNTl2bkRyY2hldDlhbFFvOFN2TWFDNGxWelZic05sX1pSejN6UW9UMmFoaFdVY0pQbndFNW5ULWZKT3dWb045ZWpKYi05ZG91QWZ2bmc?oc=5 | 2026-12-26 05:57:16 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMisAFBVV95cUxORHpQRTZtWGYzdTNGUXdNQm9PNTFnMmRfa21ycjRzcnRRd0R3TEhXb2djbEdPcHQ4VWV0S19XU2xSc1hqbWFyRTNxZk9ydENXZkRQVjFWY3AxdUNySVU4M1E3bzRuelBsZ1N0dm9tN2RnQzg4NmwwN3VxOFhMSUhCV3lha2NjNEZEQm9QSFBfa1MxREtLaXdxUlFVSUlNVkc4NGg5eEFzSllaUExmcG5pYg?oc=5 | 2026-12-26 05:35:42 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1IwanhTQmZ1LS0wTXpDLUtZV1VIbUxkTVVpM3lLaU82NWRTRXdUaGZPYkxvTzh0aU9Ya212eVpFOUlvc3Y5TnprUzRYMF9jSnU4STFLUHhXX0RtT1k1OUs1eXFDZXZWMHF3eE5pWVpXdWtGSnNyYWc5UU5VNE5YWW9zWllQVXg3TGVIM0VGOEtsOFVPRzFGeDdsei1TeVhXaHQ0cjhocGdoX1VMOXFxVV90TGhmaUxqWHpOb2lRMjY4cERVX09VMTUtT2VYN0V6Nm1uNHFtYUEwUzFNNnRURXhja1pFcVlw?oc=5 | 2026-12-26 05:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkF4QVVLU0JFYjBlUUF6MDVHOWR1cVpmTThIbjdrSkxlSFlmMjY2NlBRSW0ybENnTWI1Y19ZekZLSTlWcEIya21MUUFJS2o3MnIwMjRsZE0xVHEtODB5UU54TjdzY0NRS0Fvc2tJZG16Z2dKbW50OGFFTWxFdVdGdDVoNE1kUldXMDItZjBGbXdlR0JuX1E?oc=5 | 2026-12-26 05:00:00 |
+
+---
+
+**Non-working or unusable articles List:**
+- Article 46 — 503 Server Error: Service Unavailable (could not fetch article)
+- Article 47 — 503 Server Error: Service Unavailable (could not fetch article)
+- Article 48 — 503 Server Error: Service Unavailable (could not fetch article)
+- Article 49 — 503 Server Error: Service Unavailable (could not fetch article)
+- Article 50 — 503 Server Error: Service Unavailable (could not fetch article)
 
 **Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMizwFBVV95cUxOTlpZZmdhYl9GaHVQdXJkMkNGejZZcEV1MGxuNm12ZC0zenZidVdlMXV2c3FENzFROE1hNzdCQnMyRHZzZFZYamFmcngzWEFZLVNWVmxHZVZnOEZGQzRKU0ppcDFOZ2FWYmFMNkpEcmItZS1NT1JOUWh2RFZWX0NFS3pJS1V3X1o1SmVkZzBHUzYxQzRrZlRkc0J4RG5QQ3ZVcm8xVzVtcUdJUmRxQk9yUmk3ZWRBQ1cxdWxvZVFTM01UUUx2UVpBZjl2WWtRQjA?oc=5 | 2026-12-24 12:01:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnQ5WVQ4SUxxbXE1VHJocnFFQmE2Vkd6QTMtdU1ja0FuOXFVaXg1Nzd2eFJCdTlHeFNjbDNzVkNJUW1ka1hTVmthTFJuNG5mRzBPZHI3TVNPLWdRY0NYWTRKZzUxWkFHZW9kNkJzbDk5cnFFTmJsQ0FCakVsVUh4WjVXTDBGb3hIWDFrbDFuTWRKNENPZzh5M2t2Uy0zVVd2ckJ2dzZ3?oc=5 | 2026-12-24 08:31:27 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTV3NWJIbWJDOWhiYUt5R0lnQ3ZkV3I0Mllxd1hUcUtrOHE4RHQ3bno2RmZ2QUZLMDkwV0pxc3dNXzMyaEItWmRQRTNzVV8wRVpWSEtBZ294VDc1THQzSVZpMlBoZTlFWDNrRmh3UlRYU0hyMVF3UFk0dmF5TGM0WW0tamh3RmQ1SFFLSGpjZG80Y1dVOEFsOGM1eHRoUVVaekw5bFVDRXltWVh1TFVXYTNHWnAxcHhjWGM2MUhtUjgwalc5UC1BNkU1ZGpiRGp2ek5LQnh4T1VqOUJxVks3Q3ZQV3c?oc=5 | 2026-12-24 08:00:00 |
-| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTlzMldjdHRjZ1BMa0VWVGsxeTFaRWtKT
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFBTWVRaSzY2cElJZzRDWEd5UUFLMUM3ZlFfNUxFWlQ5RkpHdDRnX2doYzdTQTZuMDRoMVd5eG1laTZuUV9rWU10U2NrbEtsdHl6WnlDS3VmdTJVcExCM1ZkNTdzRlZGd1pCMlY1ME1zNDhNMzBJSkxtNV8xYWUxRVVGd1gwVUNaX0stSmFIanFCbUFJd3A0R2UybklKTXRDdnppOVd4ZEJTZw?oc=5 | 2026-12-26 05:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZk9jZ2IwMmtIaU9vdHVFNlA5R0xDMkIyN1RoX2N6Mm5TdDdtWURXZWZITHdUMC16TU03YVBEWVByWEszRFNKWjhKM0RpeFlLU241NFh5enZxNXdIUkp0VVVMRm5vNUQxWkNKQnNteEY3d3FQNkxETnVZQ2tmbXVfakZ2bFdRTUZiR3dTT3JvLXN0T2Y4WkRBcnJCQXpFWlprREJsZ0k1SDluR2tfWlhwa2UwZC14cG1pdVE5a21oVTA?oc=5 | 2026-12-26 04:30:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiggFBVV95cUxNclR6eGxyTl9XTU91M1NrVllnNWdJQWRRVlZ3X1o4RW1IcVQ3dUxlM25XYUJpUVZLb2c2OHVSY2xYRXotcXRuakV4emhGSGhuMUN4M1JFeFFkbUxmSGYzUGsxakxfbjFleFA0dXYyWmlqTkowVUFZOFFPZ2tFQk54Z3p3?oc=5 | 2026-12-26 04:05:28 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVBxV0p0UFRTS0pmNGk3N0s1YlRiaVNiVEFiMTBsTmNKYUtoR05mQmFwZ3l5TFlYRVVUMGdrS3U3d0Rid0NfTTlRSUpKZndXdWJ5NEMtZXJiVmlyUGd0QU9TaW9LeU1fWkwyckIzYzNUbTNNWVRRNlJRTmFsS3BiOC0zUjlCQVVycG5FRGp4a0lfUWIzSzZGQlMtaVliYzZ2eUExbmpqVDQwZFFxMWlpZWp0dE1JZ203bW5TSU81OFllQQ?oc=5 | 2026-12-25 16:21:52 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiowFBVV95cUxPY181RFNXZ0V5bVhMN3dESWNhUVJkU2xuOGZyYWlDRGdjTnJmQm03a0MzYzR2Smxha1lja3JZY0E5XzlTMERyUjhSRnozRzhaTldrMEtPcm9iNDZCVE0yOEdidWFmREVzM25QRDlGclBOQ1hPZWtwZVlWckszeDZWRnAzT1A5dXFhd0lFUUhUT3NVenYwX2dPVmI1cnRaSjVhcndj0gGoAUFVX3lxTE55QzJWM1R6bFdPUWdYbFd6Qi1PckN4X0lBYl9CZnVFX1ZiYUVZTzNyMGg3Rmk1YUk1ZldtbDZ3dmtEd2I2VFNOODVqVVd5a2NqUU0xYnN5eXNNZVFiUC1aeF9zSkxlajdiX0V3ZFAzYndhYW9sWGJDS3JRRTFBQXVseXR4OENwWkFUeTdLNm9adE1yaWNjMDlOVUpWNzVkcDlwckl3SVdIcw?oc=5 | 2026-12-25 15:54:00 |
+
+---
+
+**Non-working or unusable articles List:**
+- Article 51 — Reason: fetch error (503 Service Unavailable)  
+- Article 52 — Reason: fetch error (503 Service Unavailable)  
+- Article 53 — Reason: fetch error (503 Service Unavailable)  
+- Article 54 — Reason: fetch error (503 Service Unavailable)  
+- Article 55 — Reason: fetch error (503 Service Unavailable)  
+
+**Extracted Data**
+
+| Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
+|---|---|---|---|---|---|---|---|
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMihAJBVV95cUxNSkJFQm9uZDlEak04OFMtd2x6WHVfc1oyclJIcG1Dd3ZnZmNoQzFFaDU1ZDlGTzlnM2t2czdEeVlaVFg4NDl3S1k4S19LLUxwWEZPd2dvT2N0d1dFNkJVZnJoUFFUMHZPelNaQUxkLU5XTmswMDlrYVlkdVFvMGg3Rj... | 2026-12-25 15:40:53 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXJmeXpuclJDd2pHaU52bXlfQzNtRjlGLXVzUHcySkdvM1RCVDkxOC1PN01RbnhpTjhoWEViYnZHS0lBTG1halpGOURWNENVLVQ5NThQZllvSDdacl82YWhEYlVNVXBNNG1QWkVIanJrSVpOUjhfQWZDbEZ2dkJhSGRKdmg4TjAyc01WWHV4QS1Yb0NoY2t6eGJLVVNEZnAwY2c?oc=5 | 2026-12-25 15:08:47 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJjTXNtQVpSYVdrOTc4cjRrTk9Mb3VaSEVsRnYtNnE4cUVTLXdtXzR4c2hOLXhJcGdGUm5kZmE4N0I1N0dsZ0tiamQ4SUNBM0xWVXJPa2J2T3NHZVJKbmFrWWJQbVZIWTRuTFJvbDJOT1hOTEhqVlZQTkZtYkxvOGNnSXRNZjJQeHJuZA?oc=5 | 2026-12-25 14:00:00 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeVEtSzVPalJFWHByMkQxU29WTldoc2xnbnNCS0JhQUY4UElQdGUwZzk3cUNNM0tHR1dVRkozMm80N0FXWWdXbndGdmFQeXlZTHNFbXZiUDJHem1GTHp4OGtreTZ1S2M2bDVfV1pjZUVyVk84QWF3NHFiWEd5cm5qUnVwOE45R1dvZDAtY1FiSUlJRndpVTJMNmtfNC01T1dzMk51bEg3Vm0?oc=5 | 2026-12-25 11:37:02 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmVZXzNiVkxUY0lELUFYWHhfRFpUUTNZQ2hIemRiV0pOVTM3RzN4d2pWdUNFcWs0anhMeDJSWlpBSE9Rc01reVZuM3BHaEZyUERWeUw0d0tMY2RHQmJhc0ZfSC10dTJJQ05tT0p5REhIOUJ2elpEZm03RjlzVmYtd2JGbDc3a0RfODVjM1ZVd2FOWWF6akxENVIyWTk5N09HSE5YbmpfSS1wYW5HUkFvN0Y1dzRYX1pCZlE?oc=5 | 2026-12-25 08:00:00 |
+
+---
+
+**Non-working or unusable articles List:**
+- Article 56 — Reason: text missing / could not fetch article (503 error)  
+- Article 57 — Reason: text missing / could not fetch article (503 error)  
+- Article 58 — Reason: text missing / could not fetch article (503 error)  
+- Article 59 — Reason: text missing / could not fetch article (503 error)  
+- Article 60 — Reason: text missing / could not fetch article (503 error)  
