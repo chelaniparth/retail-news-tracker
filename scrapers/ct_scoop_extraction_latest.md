@@ -1,9 +1,18 @@
-**Extracted Information**
+**Extracted Data**
 
 | Store/Shop/Restaurant Name | Location or Full Address with zip code | Event Type | Event Date | Status | Short Description | Article Link | Published Date |
 |---|---|---|---|---|---|---|---|
-| honeygrow | Mason's Row development in South Windsor | Opening | Not specified | coming to | The article announces that honeygrow will be coming to the Mason's Row development in South Windsor. No further details are provided. | https://www.theconnecticutscoop.com/all-hartford-county-posts/south-windsor-scoop-honeygrow-coming-to-masons-row-development-in-south-windsor | 2026-12-29 |
-| Miniso | Ridgeway Shopping Center | Opening | Not specified | coming soon | The article reports that Miniso is slated to open soon at the Ridgeway Shopping Center. No additional information is given. | https://www.theconnecticutscoop.com/all-fairfield-county-posts/stamford-scoop-miniso-coming-soon-to-ridgeway-shopping-center | 2026-12-29 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-hartford-county-posts/avon-scoop-progression-brewing-company-closing-avon-taproom-after-5-months-of-business | 2026-12-30 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-hartford-county-posts/manchester-scoop-ninja-kidz-action-park-coming-soon | 2026-12-30 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-new-haven-county-posts/waterbury-scoop-papa-johns-coming-back-to-waterbury | 2026-12-30 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-new-london-county-posts/mystic-scoop-new-taco-shop-coming-soon-to-mystic | 2026-12-30 |
+| No qualifying business found | N/A | N/A | N/A | N/A | N/A | https://www.theconnecticutscoop.com/all-middlesex-county-posts/updated-old-saybrook-clinton-scoop-members-voice-frustration-with-planet-fitness-transition | 2026-12-30 |
 
-**Non-working or unusable articles List:**  
-None
+---
+
+**Non-working or unusable articles List:**
+- Article 1 — no business details  
+- Article 2 — no business details  
+- Article 3 — no business details  
+- Article 4 — no business details  
+- Article 5 — no business details
