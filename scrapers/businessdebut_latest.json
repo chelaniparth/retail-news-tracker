@@ -1,10 +1,20 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "data": [
     {
-      "title": "The Whimsy Kitty Café Opening in Richmond. Here are Details",
-      "link": "https://www.businessdebut.com/the-whimsy-kitty-cafe-opening-in-richmond-here-are-details/",
-      "date": "2026-12-29"
+      "title": "Lemonicious Opening a Brick and Mortar in Winter Haven",
+      "link": "https://www.businessdebut.com/lemonicious-opening-a-brick-and-mortar-in-winter-haven/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Focused Fitness Bringing a Pilates and Strength Studio to Fort Worth",
+      "link": "https://www.businessdebut.com/focused-fitness-bringing-a-pilates-and-strength-studio-to-fort-worth/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Anna's Canteen Brings Authentic South Indian Cuisine to North Charlotte",
+      "link": "https://www.businessdebut.com/annas-canteen-brings-authentic-south-indian-cuisine-to-north-charlotte/",
+      "date": "2026-12-30"
     },
     {
       "title": "The Coffee Collective Opening in Sharpsburg",
@@ -12,13 +22,18 @@
       "date": "2026-12-29"
     },
     {
-      "title": "Halika Coffee + Kitchen to Debut in Savannah's TRYP by Wyndham Hotel",
-      "link": "https://www.businessdebut.com/halika-coffee-kitchen-to-debut-in-savannahs-tryp-by-wyndham-hotel/",
+      "title": "Dip N Crepe Opening in Richmond With Viral Desserts and Drinks",
+      "link": "https://www.businessdebut.com/dip-n-crepe-opening-in-richmond-with-viral-desserts-and-drinks/",
       "date": "2026-12-29"
     },
     {
-      "title": "Dip N Crepe Opening in Richmond With Viral Desserts and Drinks",
-      "link": "https://www.businessdebut.com/dip-n-crepe-opening-in-richmond-with-viral-desserts-and-drinks/",
+      "title": "The Whimsy Kitty Café Opening in Richmond. Here are Details",
+      "link": "https://www.businessdebut.com/the-whimsy-kitty-cafe-opening-in-richmond-here-are-details/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Halika Coffee + Kitchen to Debut in Savannah's TRYP by Wyndham Hotel",
+      "link": "https://www.businessdebut.com/halika-coffee-kitchen-to-debut-in-savannahs-tryp-by-wyndham-hotel/",
       "date": "2026-12-29"
     },
     {
@@ -30,31 +45,6 @@
       "title": "10 New Businesses Opening Across Georgia",
       "link": "https://www.businessdebut.com/10-new-businesses-opening-across-georgia/",
       "date": "2026-12-23"
-    },
-    {
-      "title": "Possum Belly Biscuits + Coffee Opening in Ormond Beach. Here are the Details",
-      "link": "https://www.businessdebut.com/possum-belly-biscuits-coffee-opening-in-ormond-beach-here-are-the-details/",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Drippy Smash Burger & Wings Opening in Orlando",
-      "link": "https://www.businessdebut.com/drippy-smash-burger-wings-opening-in-orlando/",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Uncle John's Jawns Food Truck Bringing Authentic Philly Cheesesteaks to Nashville",
-      "link": "https://www.businessdebut.com/uncle-johns-jawns-food-truck-bringing-authentic-philly-cheesesteaks-to-nashville/",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Irie Beauté Opening a Beauty Salon in Beltsville",
-      "link": "https://www.businessdebut.com/irie-beaute-opening-a-beauty-salon-in-beltsville/",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Crown Point Ice Cream & Candy Shoppe Opening in West Deptford",
-      "link": "https://www.businessdebut.com/crown-point-ice-cream-candy-shoppe-opening-in-west-deptford/",
-      "date": "2026-12-22"
     },
     {
       "title": "21 New Businesses Opening Across 8 States",
@@ -69,6 +59,31 @@
     {
       "title": "Splash of Class Car Wash Opening in Macon",
       "link": "https://www.businessdebut.com/splash-of-class-car-wash-opening-in-macon/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Crown Point Ice Cream & Candy Shoppe Opening in West Deptford",
+      "link": "https://www.businessdebut.com/crown-point-ice-cream-candy-shoppe-opening-in-west-deptford/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Irie Beauté Opening a Beauty Salon in Beltsville",
+      "link": "https://www.businessdebut.com/irie-beaute-opening-a-beauty-salon-in-beltsville/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Uncle John's Jawns Food Truck Bringing Authentic Philly Cheesesteaks to Nashville",
+      "link": "https://www.businessdebut.com/uncle-johns-jawns-food-truck-bringing-authentic-philly-cheesesteaks-to-nashville/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Drippy Smash Burger & Wings Opening in Orlando",
+      "link": "https://www.businessdebut.com/drippy-smash-burger-wings-opening-in-orlando/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Possum Belly Biscuits + Coffee Opening in Ormond Beach. Here are the Details",
+      "link": "https://www.businessdebut.com/possum-belly-biscuits-coffee-opening-in-ormond-beach-here-are-the-details/",
       "date": "2026-12-22"
     },
     {
@@ -99,11 +114,6 @@
     {
       "title": "Olive and Thorn Dog Salon Bringing One-on-One Grooming to Fairburn",
       "link": "https://www.businessdebut.com/olive-and-thorn-dog-salon-bringing-one-on-one-grooming-to-fairburn/",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "XTC Salon Suites Bringing Luxury Beauty Facility to St. Johns",
-      "link": "https://www.businessdebut.com/xtc-salon-suites-bringing-luxury-beauty-facility-to-st-johns/",
       "date": "2026-12-15"
     },
     {
@@ -142,11 +152,6 @@
       "date": "2026-11-17"
     },
     {
-      "title": "Longtime Employee Re-Opening Spinner's Pizza in Same Location",
-      "link": "https://www.businessdebut.com/longtime-employee-re-opening-spinners-pizza-in-same-location/",
-      "date": "2026-10-14"
-    },
-    {
       "title": "Coming Soon to Homewood: NY Deli & Juice Bar",
       "link": "https://www.businessdebut.com/coming-soon-to-homewood-ny-deli-juice-bar/",
       "date": "2026-07-09"
@@ -169,6 +174,11 @@
     {
       "title": "Hogg Daddy's Island Bar & Grill Opening in Key West. Here are Details.",
       "link": "https://www.businessdebut.com/hogg-daddys-island-bar-grill-opening-in-key-west-here-are-details/",
+      "date": ""
+    },
+    {
+      "title": "XTC Salon Suites Bringing Luxury Beauty Facility to St. Johns",
+      "link": "https://www.businessdebut.com/xtc-salon-suites-bringing-luxury-beauty-facility-to-st-johns/",
       "date": ""
     },
     {
