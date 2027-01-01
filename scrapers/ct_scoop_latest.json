@@ -1,6 +1,21 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "data": [
+    {
+      "heading": "TRUMBULL SCOOP: Trumbull Mall officially sold to trio of new owners",
+      "date": "2026-12-31",
+      "link": "https://www.theconnecticutscoop.com/all-fairfield-county-posts/trumbull-scoop-trumbull-mall-officially-sold-to-trio-of-new-owners"
+    },
+    {
+      "heading": "NORWICH SCOOP: Wingstop now under construction in Norwich",
+      "date": "2026-12-31",
+      "link": "https://www.theconnecticutscoop.com/all-new-london-county-posts/norwich-scoop-wingstop-now-under-construction-in-norwich"
+    },
+    {
+      "heading": "OLD SAYBROOK SCOOP: Ben & Jerry's closes after 10 years",
+      "date": "2026-12-31",
+      "link": "https://www.theconnecticutscoop.com/all-middlesex-county-posts/old-saybrook-scoop-ben-jerrys-closes-after-10-years"
+    },
     {
       "heading": "AVON SCOOP: Progression Brewing Company closing Avon taproom after 5 months of business",
       "date": "2026-12-30",
@@ -25,16 +40,6 @@
       "heading": "UPDATED OLD SAYBROOK & CLINTON SCOOP: Members voice frustration with Planet Fitness transition",
       "date": "2026-12-30",
       "link": "https://www.theconnecticutscoop.com/all-middlesex-county-posts/updated-old-saybrook-clinton-scoop-members-voice-frustration-with-planet-fitness-transition"
-    },
-    {
-      "heading": "SOUTH WINDSOR SCOOP: honeygrow coming to Mason's Row development in South Windsor",
-      "date": "2026-12-29",
-      "link": "https://www.theconnecticutscoop.com/all-hartford-county-posts/south-windsor-scoop-honeygrow-coming-to-masons-row-development-in-south-windsor"
-    },
-    {
-      "heading": "STAMFORD SCOOP: Miniso coming soon to Ridgeway Shopping Center",
-      "date": "2026-12-29",
-      "link": "https://www.theconnecticutscoop.com/all-fairfield-county-posts/stamford-scoop-miniso-coming-soon-to-ridgeway-shopping-center"
     }
   ]
 }
